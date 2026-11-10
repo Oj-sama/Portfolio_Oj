@@ -1,0 +1,1 @@
+var e=1.75;function t(t){return e+Math.max(0,Math.min(1,t||0))**1.15*32}export{t as n,e as t};

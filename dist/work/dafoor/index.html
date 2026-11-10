@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en" class="no-js" data-world="dafoor" data-page="case" data-base="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dafoor — Oussama Jebri, Game Designer</title>
+<meta name="description" content="Mobile quiz battles: ten 15-second questions where speed and difficulty set the score. I was the game designer on a four-person team: I designed the core quiz loop (ten questions, 15 seconds each, and the scoring) and co-wrote the GDD with my supervisor.">
+<meta name="theme-color" content="#7354FD">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dafoor — Oussama Jebri, Game Designer">
+<meta property="og:description" content="Mobile quiz battles: ten 15-second questions where speed and difficulty set the score. I was the game designer on a four-person team: I designed the core quiz loop (ten questions, 15 seconds each, and the scoring) and co-wrote the GDD with my supervisor.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>(function(){var d=document.documentElement;d.classList.remove('no-js');d.classList.add('js');try{if(localStorage.getItem('oj-motion')==='off'||(!localStorage.getItem('oj-motion')&&matchMedia('(prefers-reduced-motion: reduce)').matches))d.dataset.motion='off';}catch(e){}})();</script>
+<link rel="stylesheet" href="/assets/main-DMVs6X1O.css">
+
+<link rel="preload" as="image" imagesrcset="/media/dafoor/quiz-question-timer-12s-480.webp 480w, /media/dafoor/quiz-question-timer-12s-960.webp 960w, /media/dafoor/quiz-question-timer-12s-1600.webp 1600w, /media/dafoor/quiz-question-timer-12s-1943.webp 1943w" imagesizes="(min-width: 1100px) 58vw, 100vw" fetchpriority="high">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="stage" aria-hidden="true"><canvas class="stage-canvas" id="stage-canvas"></canvas><div class="stage-fallback"></div></div>
+<div class="world-fx" id="world-fx" aria-hidden="true"></div>
+<header class="chrome" id="chrome">
+  <a class="brand" href="/" aria-label="Oussama Jebri, home">
+    <span class="brand-mark" aria-hidden="true"><span>O</span><span>J</span></span>
+    <span class="brand-text"><span class="brand-name">Oussama Jebri</span><span class="brand-title">Game Designer</span></span>
+  </a>
+  <nav class="chrome-nav" aria-label="Main">
+    <a href="/#work" data-nav="work">Work</a>
+    <a href="/about/" data-nav="about">About</a>
+    <a href="mailto:jebri.oussama.formal@gmail.com" class="chrome-email" data-nav="email">Email</a>
+    <a href="/cv/Oussama-Jebri-CV.pdf" data-nav="cv" data-cv data-no-router>CV</a>
+  </nav>
+  <div class="chrome-tools">
+    <button class="tool" type="button" data-tool="sound" aria-pressed="false" title="Sound effects">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="tool-ico-on" d="M4 9h4l5-4v14l-5-4H4zM16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="tool-ico-off" d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg>
+      <span class="sr-only">Sound</span>
+    </button>
+    <button class="tool" type="button" data-tool="motion" aria-pressed="true" title="Animations">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="tool-ico-on" d="M8 5v14M16 5v14"/><path class="tool-ico-off" d="M7 5l12 7-12 7z"/></svg>
+      <span class="sr-only">Pause animations</span>
+    </button>
+  </div>
+</header>
+<main id="main" class="page page--case" tabindex="-1" data-slug="dafoor">
+  <nav class="pager" aria-label="Projects">
+    <a class="pager-btn pager-prev" href="/work/work-at-heights/" data-world-target="work-at-heights" aria-label="Previous project: Work at Heights"><span aria-hidden="true">←</span></a>
+    <span class="pager-count"><span class="pager-now">03</span>/05</span>
+    <a class="pager-btn pager-next" href="/work/eco-rescue/" data-world-target="eco-rescue" aria-label="Next project: Eco Rescue"><span aria-hidden="true">→</span></a>
+  </nav>
+  <header class="case-hero" data-section="top">
+    <div class="case-hero-text">
+      <p class="case-kicker"><span class="case-num">03</span><span class="case-kicker-text">Professional · Mobile quiz</span><span class="status-chip status-chip--live">MVP</span></p>
+      <h1 class="case-title" data-split>Dafoor</h1>
+      <p class="case-pitch">Mobile quiz battles: ten 15-second questions where speed and difficulty set the score.</p>
+    </div>
+    <div class="case-hero-media"><figure class="media media--hero media--framed case-hero-figure">
+  <div class="media-frame frame--phone"><img src="/media/dafoor/quiz-question-timer-12s-960.webp" srcset="/media/dafoor/quiz-question-timer-12s-480.webp 480w, /media/dafoor/quiz-question-timer-12s-960.webp 960w, /media/dafoor/quiz-question-timer-12s-1600.webp 1600w, /media/dafoor/quiz-question-timer-12s-1943.webp 1943w" sizes="(min-width: 1100px) 58vw, 100vw" width="1943" height="4320" alt="A Dafoor question on a phone: four answer pills, a 12-second timer and two player scores." decoding="async"></div>
+  
+</figure></div>
+    <div class="case-role">
+      <p class="case-role-label">My role</p>
+      <p class="case-role-text">I was the game designer on a four-person team: I designed the core quiz loop (ten questions, 15 seconds each, and the scoring) and co-wrote the GDD with my supervisor.</p>
+    </div>
+  </header>
+  <section class="facts" aria-label="Quick facts"><dl class="facts-grid"><div class="fact"><dt>Role</dt><dd>Game Designer</dd></div><div class="fact"><dt>Team</dt><dd>4: UI designer, two developers, me</dd></div><div class="fact"><dt>Context</dt><dd>Professional: a commercial mobile game</dd></div><div class="fact"><dt>Studio</dt><dd>Dannana Gaming Studio</dd></div><div class="fact"><dt>Platform</dt><dd>Android & iOS, portrait</dd></div><div class="fact"><dt>Engine</dt><dd>Unity 6 · Photon Fusion · Unity Gaming Services</dd></div><div class="fact"><dt>Timeline</dt><dd>2025, about five months</dd></div><div class="fact"><dt>Status</dt><dd>MVP (“production ready” commit, Oct 2025)</dd></div></dl></section>
+  <section class="case-stats" aria-label="Key numbers"><ul class="stats stats--hero"><li class="stat"><span class="stat-value" data-count>10</span><span class="stat-label">questions per match</span></li><li class="stat"><span class="stat-value" data-count>15 s</span><span class="stat-label">per question</span></li><li class="stat"><span class="stat-value" data-count>21</span><span class="stat-label">points for the best answer to a hard question</span></li><li class="stat"><span class="stat-value" data-count>11</span><span class="stat-label">rank tiers, from Beginner to Dafoor</span></li></ul></section>
+  <nav class="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol><li><a href="#what-i-did" data-toc="what-i-did"><span class="toc-dot" aria-hidden="true"></span><span>What I did</span></a></li><li><a href="#in-60-seconds" data-toc="in-60-seconds"><span class="toc-dot" aria-hidden="true"></span><span>In 60 seconds</span></a></li><li><a href="#dive-loop" data-toc="dive-loop"><span class="toc-dot" aria-hidden="true"></span><span>The quiz loop</span></a></li><li><a href="#dive-scoring" data-toc="dive-scoring"><span class="toc-dot" aria-hidden="true"></span><span>Scoring</span></a></li><li><a href="#dive-gdd" data-toc="dive-gdd"><span class="toc-dot" aria-hidden="true"></span><span>GDD & ranks</span></a></li><li><a href="#dive-hints" data-toc="dive-hints"><span class="toc-dot" aria-hidden="true"></span><span>Hint economy</span></a></li><li><a href="#timeline" data-toc="timeline"><span class="toc-dot" aria-hidden="true"></span><span>Timeline</span></a></li><li><a href="#results" data-toc="results"><span class="toc-dot" aria-hidden="true"></span><span>Results</span></a></li></ol></nav>
+  <section class="block" id="what-i-did" data-section="what-i-did" aria-labelledby="what-i-did-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">My contribution</p>
+      <h2 class="block-title" id="what-i-did-h" data-split>What I did</h2>
+      
+      
+      
+    </header>
+    <div class="block-body">
+<div class="contribs contribs--grouped"><div class="contrib-group"><h3 class="contrib-group-title">Design</h3><ul class="contrib"><li><strong class="verb">Designed</strong> the core quiz loop: a match is ten questions drawn from one theme, one question type and one difficulty, with 15 seconds per question, ending on a ranked results screen.</li><li><strong class="verb">Designed</strong> the scoring model: base points of 5, 10 or 15 by difficulty, a speed bonus across six time bands that peaks between 0.75 and 1.5 seconds, and a penalty of −4, −3 or −2 for a wrong answer. The developer’s commit that built it says it was “implemented exactly from your spec”.</li><li><strong class="verb">Co-wrote</strong> the game design document with my supervisor, and worked on the game’s design from the start of the project to the end. The developers cite the GDD in code for the trophies per placement, the 11-tier rank ladder and the seasonal reset.</li></ul></div><div class="contrib-group"><h3 class="contrib-group-title">Implementation</h3><ul class="contrib"><li><strong class="verb">Implemented</strong> the hint economy: hints went from a 10-coin charge per use to a cloud-saved inventory, sold in packs of 1, 5, 10 or 15 for 200, 500, 1,000 or 1,200 coins, one per question.</li><li><strong class="verb">Resolved</strong> the merge of the avatar branch into the quiz screen. The branch brought a 5-second solo timer and a flat 100 points per answer; I kept the avatars, the 15-second timer and the new scoring.</li><li><strong class="verb">Implemented</strong> the post-match profile update for online matches (games played and won, trophies, XP and level, synced to the cloud) and the online leaderboard, a top-20 list by trophies.</li><li><strong class="verb">Cut</strong> typed answers from match setup, leaving multiple choice and true/false.</li><li><strong class="verb">Brought</strong> the UI designer’s art into Unity (106 files) and wired the navigation: the nav bar, the shop and profile buttons, back buttons and avatar editing.</li></ul></div></div>
+<aside class="others"><p class="others-title">Built by others</p><p><strong>The gameplay and networking developer</strong> built online play on Photon Fusion (rooms, lobby, waiting room and the host-run match), the question data layer, the first playable quiz and the code for the loop and the scoring, solo play against an AI, tap-to-answer and early advance, the first hint effects, rewards, daily rewards, coins and sounds.</p><p><strong>The second developer</strong> built the rank ladder and trophy table from the GDD, the XP curve, profiles and avatars, the shop and in-app purchases, Google Play and Game Center sign-in, answer shuffling, UI animation and the iPad layout. <strong>The UI designer</strong> made the interface and art in Figma.</p><p>Early sign-in and an admin tool for writing questions came from another developer. Questions come from the studio’s server. Third-party: Photon Fusion, Unity Gaming Services, Unity IAP, DOTween, and the Digitalt font by gluk.</p></aside>
+    </div>
+  </div>
+</section>
+<section class="breather" id="one-line" data-section="one-line">
+  <div class="breather-inner">
+    <p class="breather-kicker">The whole game in one line</p>
+    <p class="breather-text" data-split>Ten questions. Fifteen seconds each. Know more, answer faster, climb to Dafoor.</p>
+    
+    
+  </div>
+</section>
+<section class="block" id="in-60-seconds" data-section="in-60-seconds" aria-labelledby="in-60-seconds-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">The game in 60 seconds</p>
+      <h2 class="block-title" id="in-60-seconds-h" data-split>Pick a theme. Beat the clock. Climb the ladder.</h2>
+      
+      
+      
+    </header>
+    <div class="block-body">
+<p class="lead">Dafoor is a portrait quiz game for Android and iOS. You pick a theme, a question type and a difficulty, then play ten 15-second questions against an AI or up to nine other players online. Points depend on difficulty and speed, placements pay coins, trophies and XP, and trophies climb an 11-tier ladder whose top rank carries the game’s name.</p>
+<blockquote class="pull"><p>Find the best quiz for your intelligence.</p><cite>Dafoor’s onboarding screen</cite></blockquote>
+<h3>What the numbers reward</h3>
+<ol class="pillars"><li class="pillar"><span class="pillar-n">01</span><h4>Knowing beats tapping fast</h4><p>Base points (5 to 15) outweigh the speed bonus (0 to 6), and a wrong answer costs points.</p></li><li class="pillar"><span class="pillar-n">02</span><h4>Harder questions pay</h4><p>A correct hard answer earns 15 to 21 points against 5 to 9 for easy, and a wrong hard answer costs 2 points against 4 for easy.</p></li><li class="pillar"><span class="pillar-n">03</span><h4>Every match counts</h4><p>Each placement moves coins, trophies and XP, and XP is the match score itself.</p></li></ol>
+<figure class="diagram" data-diagram>
+  <figcaption class="diagram-title">The core loop</figcaption>
+  <div class="diagram-scroll" data-lenis-prevent tabindex="0" aria-label="The core loop (scrolls sideways on small screens)">
+    <svg class="dg" viewBox="0 0 1000 560" style="min-width:720px" role="img" aria-labelledby="dg1-t dg1-d" preserveAspectRatio="xMidYMid meet">
+      <title id="dg1-t">The core loop</title>
+      <desc id="dg1-d">From the main menu, choose solo or online. Solo goes to a setup screen; online goes to a room of 2 to 10 players and a waiting room. Both play ten 15-second questions, then a results screen pays coins and trophies by placement, and XP equal to the score. Between matches players buy hints, check their profile and rank, then return to the menu.</desc>
+      <defs><marker id="dg1-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path class="dg-arrow" d="M0,0.8 L9.2,5 L0,9.2 z"/></marker></defs>
+      <g class="dg-groups"></g>
+      <g class="dg-edges"><g class="dg-edge" data-order="0.5"><path d="M165.0,230.0 C191.0,230.0 138.0,230.0 167.0,230.0" pathLength="1" marker-end="url(#dg1-arrow)"/></g><g class="dg-edge" data-order="1.5"><path d="M270.0,182.0 C270.0,117.8 325.5,95.0 392.8,95.0" pathLength="1" marker-end="url(#dg1-arrow)"/><g class="dg-elabel"><rect x="284.0" y="102.4" width="44.4" height="24" rx="10"/><text x="306.2" y="119.4">solo</text></g></g><g class="dg-edge" data-order="2.5"><path d="M270.0,278.0 C270.0,349.0 338.0,365.0 412.0,365.0" pathLength="1" marker-end="url(#dg1-arrow)"/><g class="dg-elabel"><rect x="283.9" y="336.1" width="58.6" height="24" rx="10"/><text x="313.2" y="353.1">online</text></g></g><g class="dg-edge" data-order="4.5"><path d="M604.3,95.0 C630.3,95.0 618.0,95.0 647.0,95.0" pathLength="1" marker-end="url(#dg1-arrow)"/></g><g class="dg-edge" data-order="3.5"><path d="M585.0,365.0 C611.0,365.0 612.5,365.0 641.5,365.0" pathLength="1" marker-end="url(#dg1-arrow)"/></g><g class="dg-edge" data-order="4.5"><path d="M735.0,328.5 C735.0,242.4 735.0,215.6 735.0,126.5" pathLength="1" marker-end="url(#dg1-arrow)"/><g class="dg-elabel"><rect x="677.3" y="216.6" width="115.4" height="24" rx="10"/><text x="735.0" y="233.6">everyone ready</text></g></g><g class="dg-edge" data-order="5.5"><path d="M820.0,95.0 C876.0,95.0 910.0,131.5 910.0,190.5" pathLength="1" marker-end="url(#dg1-arrow)"/></g><g class="dg-edge" data-order="6.5"><path d="M910.0,266.5 C910.0,426.9 774.1,500.0 610.7,500.0" pathLength="1" marker-end="url(#dg1-arrow)"/></g><g class="dg-edge" data-order="6.5"><path d="M392.3,500.0 C229.1,500.0 90.0,425.2 90.0,259.0" pathLength="1" marker-end="url(#dg1-arrow)"/><g class="dg-elabel"><rect x="136.5" y="429.8" width="87.0" height="24" rx="10"/><text x="180.0" y="446.8">play again</text></g></g></g>
+      <g class="dg-nodes"><g class="dg-node dg-node--pill" data-order="0" style="transform-origin:90px 230px"><rect class="dg-shape" x="15" y="204" width="150" height="52" rx="26"/><text class="dg-label" x="90" y="234.2">Main menu</text></g><g class="dg-node dg-node--diamond" data-order="1" style="transform-origin:270px 230px"><polygon class="dg-shape" points="270,182 370,230 270,278 170,230"/><text class="dg-label" x="270" y="224.7">Solo or</text><text class="dg-label" x="270" y="243.7">online?</text></g><g class="dg-node dg-node--box" data-order="2" style="transform-origin:500px 95px"><rect class="dg-shape" x="395.75" y="58.5" width="208.5" height="73" rx="12"/><text class="dg-label" x="500" y="83.2">Solo setup</text><text class="dg-sub" x="500" y="100.2">theme · type · difficulty</text><text class="dg-sub" x="500" y="116.2">+ the AI’s level</text></g><g class="dg-node dg-node--box" data-order="3" style="transform-origin:500px 365px"><rect class="dg-shape" x="415" y="328.5" width="170" height="73" rx="12"/><text class="dg-label" x="500" y="353.2">Online room</text><text class="dg-sub" x="500" y="370.2">create or join</text><text class="dg-sub" x="500" y="386.2">2–10 players</text></g><g class="dg-node dg-node--box" data-order="4" style="transform-origin:735px 365px"><rect class="dg-shape" x="644.55" y="328.5" width="180.9" height="73" rx="12"/><text class="dg-label" x="735" y="353.2">Waiting room</text><text class="dg-sub" x="735" y="370.2">5 s countdown</text><text class="dg-sub" x="735" y="386.2">once the room is full</text></g><g class="dg-node dg-node--box dg-node--accent" data-order="5" style="transform-origin:735px 95px"><rect class="dg-shape" x="650" y="66.5" width="170" height="57" rx="12"/><text class="dg-label" x="735" y="91.2">Play</text><text class="dg-sub" x="735" y="108.2">10 questions × 15 s</text></g><g class="dg-node dg-node--box" data-order="6" style="transform-origin:910px 230px"><rect class="dg-shape" x="825" y="193.5" width="170" height="73" rx="12"/><text class="dg-label" x="910" y="218.2">Results</text><text class="dg-sub" x="910" y="235.2">coins · trophies by placement</text><text class="dg-sub" x="910" y="251.2">XP = the score</text></g><g class="dg-node dg-node--box dg-node--soft" data-order="7" style="transform-origin:500px 500px"><rect class="dg-shape" x="392.3" y="463.5" width="215.4" height="73" rx="12"/><text class="dg-label" x="500" y="488.2">Between matches</text><text class="dg-sub" x="500" y="505.2">hint shop · profile · rank</text><text class="dg-sub" x="500" y="521.2">leaderboard · daily reward</text></g></g>
+    </svg>
+  </div>
+  
+  <p class="diagram-caption">Solo play is against an AI; online rooms hold 2 to 10 players and share one question order.</p>
+  <details class="as-text"><summary>Read the diagram as text</summary><ul><li>Main menu → Solo or online?</li><li>Solo or online? → Solo setup (solo)</li><li>Solo or online? → Online room (online)</li><li>Solo setup → Play</li><li>Online room → Waiting room</li><li>Waiting room → Play (everyone ready)</li><li>Play → Results</li><li>Results → Between matches</li><li>Between matches → Main menu (play again)</li></ul></details>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="block block--dive" id="dive-loop" data-section="dive-loop" aria-labelledby="dive-loop-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">Deep dive 01</p>
+      <h2 class="block-title" id="dive-loop-h" data-split>Ten questions, fifteen seconds</h2>
+      <p class="block-goal"><span class="block-goal-label">Goal</span> Every player gets the same questions, the same clock and a clear finish: ten questions, then a ranked result.</p>
+      
+      <div class="constraints"><p class="constraints-label">Constraints</p><ul class="chips"><li>Portrait touch screens</li><li>Online on Photon Fusion: one client hosts the clock and the official scores</li><li>Room settings travel as one packed string and a seed</li><li>About a month from the first playable to the last commit</li></ul></div>
+    </header>
+    <div class="block-body">
+<h3>How a match runs</h3>
+<ul class="list"><li>Setup asks for a quiz name, a theme, a type (multiple choice or true/false) and a difficulty. Solo adds the AI’s level; online adds a room size from 2 to 10.</li><li>The question catalog is filtered by type, theme and difficulty, shuffled with one shared seed and cut to ten, so every player gets the same questions in the same order.</li><li>Online, a full room counts down “Starting in 5…”, and the host sends question 1 one second after every player is ready.</li><li>Each question gets 15 seconds on the host’s clock. Answer options are shuffled per player, the first tap locks the answer, one hint is allowed, and a bar shows how many players have answered.</li><li>When everyone has answered, the next question comes half a second later. Otherwise it comes when the clock runs out, after a 2-second pause, and anyone who didn’t answer scores 0. The early advance and the answered bar were the developers’ additions.</li></ul>
+<figure class="diagram" data-diagram>
+  <figcaption class="diagram-title">One full round, from match start to results</figcaption>
+  <div class="diagram-scroll" data-lenis-prevent tabindex="0" aria-label="One full round, from match start to results (scrolls sideways on small screens)">
+    <svg class="dg" viewBox="0 0 1000 760" style="min-width:720px" role="img" aria-labelledby="dg2-t dg2-d" preserveAspectRatio="xMidYMid meet">
+      <title id="dg2-t">One full round, from match start to results</title>
+      <desc id="dg2-d">Flowchart of a round: the match starts with ten questions from one shared seed. Each question runs a 15-second clock. If the player taps an answer, a correct answer earns base points plus a speed bonus and a wrong one costs a penalty; if the clock runs out, they score 0. After question 10 the results screen ranks players by score and pays rewards by placement; otherwise the next question starts.</desc>
+      <defs><marker id="dg2-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path class="dg-arrow" d="M0,0.8 L9.2,5 L0,9.2 z"/></marker></defs>
+      <g class="dg-groups"></g>
+      <g class="dg-edges"><g class="dg-edge" data-order="0.5"><path d="M500.0,78.5 C500.0,104.5 500.0,107.5 500.0,136.5" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="1.5"><path d="M500.0,196.5 C500.0,222.5 500.0,225.0 500.0,254.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="2.5"><path d="M400.0,305.0 C358.0,305.0 348.0,305.0 303.0,305.0" pathLength="1" marker-end="url(#dg2-arrow)"/><g class="dg-elabel"><rect x="294.9" y="269.0" width="115.4" height="24" rx="10"/><text x="352.6" y="286.0">taps an answer</text></g></g><g class="dg-edge" data-order="3.5"><path d="M600.0,305.0 C644.1,305.0 654.9,305.0 702.0,305.0" pathLength="1" marker-end="url(#dg2-arrow)"/><g class="dg-elabel"><rect x="609.9" y="269.0" width="79.9" height="24" rx="10"/><text x="649.9" y="286.0">no answer</text></g></g><g class="dg-edge" data-order="4.5"><path d="M200.0,353.0 C200.0,406.8 95.0,366.7 95.0,423.5" pathLength="1" marker-end="url(#dg2-arrow)"/><g class="dg-elabel"><rect x="128.8" y="375.1" width="37.3" height="24" rx="10"/><text x="147.5" y="392.1">yes</text></g></g><g class="dg-edge" data-order="5.5"><path d="M200.0,353.0 C200.0,412.1 320.0,361.4 320.0,423.5" pathLength="1" marker-end="url(#dg2-arrow)"/><g class="dg-elabel"><rect x="244.9" y="375.1" width="30.2" height="24" rx="10"/><text x="260.0" y="392.1">no</text></g></g><g class="dg-edge" data-order="6.5"><path d="M95.0,483.5 C95.0,619.2 258.3,590.0 397.0,590.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="6.5"><path d="M320.0,483.5 C320.0,563.0 500.0,456.5 500.0,539.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="6.5"><path d="M790.0,333.5 C790.0,483.5 500.0,386.0 500.0,539.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge dg-edge--dashed" data-order="6.5"><path d="M600.0,590.0 C1050.0,590.0 1066.0,168.0 613.0,168.0" pathLength="1" marker-end="url(#dg2-arrow)"/><g class="dg-elabel"><rect x="840.8" y="367.0" width="136.7" height="24" rx="10"/><text x="909.1" y="384.0">no: next question</text></g></g><g class="dg-edge" data-order="7.5"><path d="M500.0,638.0 C500.0,664.0 500.0,651.5 500.0,680.5" pathLength="1" marker-end="url(#dg2-arrow)"/><g class="dg-elabel"><rect x="515.4" y="646.1" width="37.3" height="24" rx="10"/><text x="534.0" y="663.1">yes</text></g></g></g>
+      <g class="dg-nodes"><g class="dg-node dg-node--pill" data-order="0" style="transform-origin:500px 50px"><rect class="dg-shape" x="370" y="21.5" width="260" height="57" rx="28.5"/><text class="dg-label" x="500" y="46.2">Match start</text><text class="dg-sub" x="500" y="63.2">10 questions · one shared seed</text></g><g class="dg-node dg-node--box" data-order="1" style="transform-origin:500px 168px"><rect class="dg-shape" x="390" y="139.5" width="220" height="57" rx="12"/><text class="dg-label" x="500" y="164.2">Question N</text><text class="dg-sub" x="500" y="181.2">15 s on the host’s clock</text></g><g class="dg-node dg-node--diamond" data-order="2" style="transform-origin:500px 305px"><polygon class="dg-shape" points="500,257 600,305 500,353 400,305"/><text class="dg-label" x="500" y="301.2">Player</text><text class="dg-sub" x="500" y="318.2">1 hint allowed</text></g><g class="dg-node dg-node--diamond" data-order="3" style="transform-origin:200px 305px"><polygon class="dg-shape" points="200,257 300,305 200,353 100,305"/><text class="dg-label" x="200" y="309.2">Correct?</text></g><g class="dg-node dg-node--box" data-order="4" style="transform-origin:790px 305px"><rect class="dg-shape" x="705" y="276.5" width="170" height="57" rx="12"/><text class="dg-label" x="790" y="301.2">Clock hits 0</text><text class="dg-sub" x="790" y="318.2">0 points</text></g><g class="dg-node dg-node--box dg-node--accent" data-order="5" style="transform-origin:95px 455px"><rect class="dg-shape" x="15" y="426.5" width="160" height="57" rx="12"/><text class="dg-label" x="95" y="451.2">Base + speed</text><text class="dg-sub" x="95" y="468.2">5–15 + 0–6</text></g><g class="dg-node dg-node--box dg-node--bad" data-order="6" style="transform-origin:320px 455px"><rect class="dg-shape" x="245" y="426.5" width="150" height="57" rx="12"/><text class="dg-label" x="320" y="451.2">Penalty</text><text class="dg-sub" x="320" y="468.2">−4 · −3 · −2</text></g><g class="dg-node dg-node--diamond" data-order="7" style="transform-origin:500px 590px"><polygon class="dg-shape" points="500,542 600,590 500,638 400,590"/><text class="dg-label" x="500" y="594.2">Question 10?</text></g><g class="dg-node dg-node--pill" data-order="8" style="transform-origin:500px 712px"><rect class="dg-shape" x="350.9" y="683.5" width="298.2" height="57" rx="28.5"/><text class="dg-label" x="500" y="708.2">Results</text><text class="dg-sub" x="500" y="725.2">sorted by score · rewards by placement</text></g></g>
+    </svg>
+  </div>
+  
+  <p class="diagram-caption">Online, the next question comes 0.5 s after everyone has answered, or 2 s after the clock runs out. In solo, it comes at once.</p>
+  <details class="as-text"><summary>Read the diagram as text</summary><ul><li>Match start → Question N</li><li>Question N → Player</li><li>Player → Correct? (taps an answer)</li><li>Player → Clock hits 0 (no answer)</li><li>Correct? → Base + speed (yes)</li><li>Correct? → Penalty (no)</li><li>Base + speed → Question 10?</li><li>Penalty → Question 10?</li><li>Clock hits 0 → Question 10?</li><li>Question 10? → Question N (no: next question)</li><li>Question 10? → Results (yes)</li></ul></details>
+</figure>
+<h3>The merge that kept the rules</h3>
+<p>October moved fast. On 8 October the new scoring landed, together with tap-to-answer and moving on early once everyone has answered. The same day, the avatar branch rewrote the quiz screen with a 5-second solo timer and a flat 100 points per answer. When I merged that branch on 9 October, I kept the avatars and held on to the 15-second clock and the new scoring. Around the same days I took typed answers out of match setup, leaving the two answer types that work with a single tap.</p>
+<section class="demo" data-demo="dafoor-quiz" aria-label="Play a round with the real scoring">
+  <header class="demo-head"><p class="demo-kicker">Play the system</p><h3 class="demo-title">Play a round with the real scoring</h3><p class="demo-intro">Five questions, 15 seconds each, scored with the game’s exact table: difficulty sets the base, speed adds a bonus, and a wrong answer costs points. You play against an AI that answers after 5 to 7 seconds.</p></header>
+  <div class="demo-stage" data-demo-stage><div class="demo-fallback"><p>Interactive demo: a five-question round with a 15-second clock, one hint per question and Dafoor’s points table. It needs JavaScript.</p></div></div>
+</section>
+<div class="gallery gallery--3 gallery--phones"><figure class="media media--framed" data-zoom>
+  <div class="media-frame frame--phone"><img src="/media/dafoor/create-session-setup-960.webp" srcset="/media/dafoor/create-session-setup-480.webp 480w, /media/dafoor/create-session-setup-960.webp 960w, /media/dafoor/create-session-setup-1600.webp 1600w, /media/dafoor/create-session-setup-1943.webp 1943w" sizes="(min-width: 900px) 260px, 45vw" width="1943" height="4320" alt="Match setup screen with a theme, a difficulty, the AI’s level and the question type." loading="lazy" decoding="async"></div>
+  <figcaption>Match setup: theme (here, riddles), difficulty, AI level and type.</figcaption>
+</figure><figure class="media media--framed" data-zoom>
+  <div class="media-frame frame--phone"><img src="/media/dafoor/quiz-answer-selected-960.webp" srcset="/media/dafoor/quiz-answer-selected-480.webp 480w, /media/dafoor/quiz-answer-selected-960.webp 960w, /media/dafoor/quiz-answer-selected-1600.webp 1600w, /media/dafoor/quiz-answer-selected-1943.webp 1943w" sizes="(min-width: 900px) 260px, 45vw" width="1943" height="4320" alt="A question with one answer pill selected and its green dot filled; the answered bar reads 1 of 2." loading="lazy" decoding="async"></div>
+  <figcaption>The first tap locks the answer; the bar shows 1 of 2 players answered.</figcaption>
+</figure><figure class="media media--framed" data-zoom>
+  <div class="media-frame frame--phone"><img src="/media/dafoor/quiz-second-question-score-960.webp" srcset="/media/dafoor/quiz-second-question-score-480.webp 480w, /media/dafoor/quiz-second-question-score-960.webp 960w, /media/dafoor/quiz-second-question-score-1600.webp 1600w, /media/dafoor/quiz-second-question-score-1943.webp 1943w" sizes="(min-width: 900px) 260px, 45vw" width="1943" height="4320" alt="The next question on screen, with an answer selected and the player’s score chip showing 6." loading="lazy" decoding="async"></div>
+  <figcaption>The next question: scores update on the chips at the top.</figcaption>
+</figure></div>
+    </div>
+  </div>
+</section>
+<section class="block block--dive" id="dive-scoring" data-section="dive-scoring" aria-labelledby="dive-scoring-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">Deep dive 02</p>
+      <h2 class="block-title" id="dive-scoring-h" data-split>Difficulty, speed and a cost for mistakes</h2>
+      <p class="block-goal"><span class="block-goal-label">Goal</span> Let difficulty, speed and mistakes all move the score, where the first playable paid a flat 100 points for any correct answer.</p>
+      
+      <div class="constraints"><p class="constraints-label">Constraints</p><ul class="chips"><li>The same rules run on the phone in solo and on the host online</li><li>A player’s score is one number on a small chip</li><li>XP equals the match score, so the scale also sets how fast players level up</li><li>Three difficulties, 15 seconds a question</li></ul></div>
+    </header>
+    <div class="block-body">
+<ul class="cards cards--2 score-before-after"><li class="card card--muted"><p class="card-meta">Before · first playable, 29 Sep</p><h4 class="card-title">+100 for any correct answer</h4><div class="card-body"><p>Wrong answers cost nothing. An easy question answered after 14 seconds paid the same as a hard one answered in one.</p></div></li><li class="card card--accent"><p class="card-meta">After · my spec, built 8–15 Oct</p><h4 class="card-title">5 to 21 points, or a penalty</h4><div class="card-body"><p>Difficulty sets the base, speed adds up to 6, and a wrong answer costs 2 to 4 points. No answer scores 0.</p></div></li></ul>
+<figure class="table table--heat">
+  <figcaption class="table-title">Points per answer: base by difficulty plus a bonus for speed</figcaption>
+  <div class="table-wrap" data-lenis-prevent tabindex="0"><table><thead><tr><th scope="col">Answer time</th><th scope="col">Easy (base 5)</th><th scope="col">Medium (base 10)</th><th scope="col">Hard (base 15)</th></tr></thead><tbody><tr><th scope="row">Under 0.75 s</th><td class="heat-pos" style="--heat:0.333">7</td><td class="heat-pos" style="--heat:0.619">13</td><td class="heat-pos heat-strong" style="--heat:0.905">19</td></tr><tr><th scope="row">0.75–1.5 s</th><td class="heat-pos" style="--heat:0.429">9</td><td class="heat-pos heat-strong" style="--heat:0.714">15</td><td class="heat-pos heat-strong is-peak" style="--heat:1.000">21</td></tr><tr><th scope="row">1.5–2.5 s</th><td class="heat-pos" style="--heat:0.381">8</td><td class="heat-pos heat-strong" style="--heat:0.667">14</td><td class="heat-pos heat-strong" style="--heat:0.952">20</td></tr><tr><th scope="row">2.5–4 s</th><td class="heat-pos" style="--heat:0.333">7</td><td class="heat-pos" style="--heat:0.619">13</td><td class="heat-pos heat-strong" style="--heat:0.905">19</td></tr><tr><th scope="row">4–5 s</th><td class="heat-pos" style="--heat:0.286">6</td><td class="heat-pos" style="--heat:0.571">12</td><td class="heat-pos heat-strong" style="--heat:0.857">18</td></tr><tr><th scope="row">5–15 s</th><td class="heat-pos" style="--heat:0.238">5</td><td class="heat-pos" style="--heat:0.524">11</td><td class="heat-pos heat-strong" style="--heat:0.714">15</td></tr><tr><th scope="row">Wrong answer</th><td class="heat-neg" style="--heat:0.550">−4</td><td class="heat-neg" style="--heat:0.413">−3</td><td class="heat-neg" style="--heat:0.275">−2</td></tr><tr><th scope="row">No answer</th><td>0</td><td>0</td><td>0</td></tr></tbody></table></div>
+  <p class="table-source">From the quiz screen and the online match service in the Unity project. A total never drops below 0.</p>
+</figure>
+<ul class="stats"><li class="stat"><span class="stat-value" data-count>9 · 15 · 21</span><span class="stat-label">the best single answer on easy, medium and hard</span></li><li class="stat"><span class="stat-value" data-count>90 · 150 · 210</span><span class="stat-label">a perfect match of ten</span></li><li class="stat"><span class="stat-value" data-count>XP = score</span><span class="stat-label">so the points scale also sets how fast players level up</span></li></ul>
+<div class="decisions"><article class="decision"><h4>Difficulty sets the base</h4><p>A correct hard answer is worth 15 to 21 points against 5 to 9 on easy, so choosing harder questions is how you score big.</p></article><article class="decision"><h4>Speed is a bonus, not the score</h4><p>The bonus tops out at +6 against bases of 5 to 15, so knowing the answer matters more than tapping first. It peaks between 0.75 and 1.5 seconds, not at the instant tap.</p></article><article class="decision"><h4>Mistakes cost something</h4><p>A wrong answer costs 4 points on easy, 3 on medium and 2 on hard, so a blind tap is no longer free. The AI earns its points from the same table.</p></article></div>
+<figure class="table table--compact">
+  <figcaption class="table-title">How the scoring changed, Sep–Oct 2025</figcaption>
+  <div class="table-wrap" data-lenis-prevent tabindex="0"><table><thead><tr><th scope="col">Date (2025)</th><th scope="col">Correct answer</th><th scope="col">Wrong answer</th></tr></thead><tbody><tr><th scope="row">29 Sep</th><td>+100, first playable</td><td>0</td></tr><tr><th scope="row">8 Oct</th><td>Base + speed bonus, built “exactly from your spec”</td><td>Partial credit: +1 / +7 / +13</td></tr><tr><th scope="row">8 Oct, avatar branch</th><td>+100 again</td><td>0</td></tr><tr><th scope="row">9 Oct, my merge</th><td>Base + speed bonus kept</td><td>+4 / +3 / +2</td></tr><tr class="is-hl"><th scope="row">15 Oct</th><td>Base + speed bonus</td><td>−4 / −3 / −2, as specified</td></tr></tbody></table></div>
+  <p class="table-source">From the git history. The sign on wrong answers was flipped on 15 October, a week after the spec landed.</p>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="block block--dive" id="dive-gdd" data-section="dive-gdd" aria-labelledby="dive-gdd-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">Deep dive 03</p>
+      <h2 class="block-title" id="dive-gdd-h" data-split>One document the code cites by name</h2>
+      <p class="block-goal"><span class="block-goal-label">Goal</span> Give a team working on parallel branches one shared reference for the game’s rules and numbers.</p>
+      
+      <div class="constraints"><p class="constraints-label">Constraints</p><ul class="chips"><li>Co-written with my supervisor</li><li>Read by developers building features in parallel</li></ul></div>
+    </header>
+    <div class="block-body">
+<p>I co-wrote the game design document with my supervisor. The code cites it by name: the trophy table is commented “trophy delta per GDD” and the rank bands “Trophy ranges from GDD”.</p>
+<figure class="table table--heat table--compact table--trophies">
+  <figcaption class="table-title">Trophies per placement, from the GDD</figcaption>
+  <div class="table-wrap" data-lenis-prevent tabindex="0"><table><thead><tr><th scope="col">Placement</th><th scope="col">1st</th><th scope="col">2nd</th><th scope="col">3rd</th><th scope="col">4th</th><th scope="col">5th</th><th scope="col">6th</th><th scope="col">7th</th><th scope="col">8th</th></tr></thead><tbody><tr><th scope="row">Trophies</th><td class="heat-pos heat-strong" style="--heat:1.000">+10</td><td class="heat-pos heat-strong" style="--heat:0.700">+7</td><td class="heat-pos" style="--heat:0.500">+5</td><td class="heat-pos" style="--heat:0.200">+2</td><td class="heat-neg" style="--heat:0.120">−1</td><td class="heat-neg" style="--heat:0.260">−3</td><td class="heat-neg" style="--heat:0.400">−5</td><td class="heat-neg" style="--heat:0.550">−8</td></tr></tbody></table></div>
+  
+</figure>
+<h3>An 11-tier ladder to a rank called Dafoor</h3>
+<p>Trophies climb a ladder of eleven tiers. Bronze to Diamond split into three divisions each, and Master to Legend are single bands of 500 trophies, and Dafoor starts at 4,000.</p>
+<ul class="cards cards--4 rank-ladder"><li class="card" data-tier="0"><p class="card-meta">0–99 trophies</p><h4 class="card-title">Beginner</h4><div class="card-body"><p>One band</p></div></li><li class="card" data-tier="1"><p class="card-meta">100–299 trophies</p><h4 class="card-title">Bronze</h4><div class="card-body"><p>III 100 · II 166 · I 232</p></div></li><li class="card" data-tier="2"><p class="card-meta">300–599 trophies</p><h4 class="card-title">Silver</h4><div class="card-body"><p>III 300 · II 400 · I 500</p></div></li><li class="card" data-tier="3"><p class="card-meta">600–999 trophies</p><h4 class="card-title">Gold</h4><div class="card-body"><p>III 600 · II 733 · I 866</p></div></li><li class="card" data-tier="4"><p class="card-meta">1,000–1,499 trophies</p><h4 class="card-title">Platinum</h4><div class="card-body"><p>III 1,000 · II 1,166 · I 1,332</p></div></li><li class="card" data-tier="5"><p class="card-meta">1,500–1,999 trophies</p><h4 class="card-title">Diamond</h4><div class="card-body"><p>III 1,500 · II 1,666 · I 1,832</p></div></li><li class="card" data-tier="6"><p class="card-meta">2,000–2,499 trophies</p><h4 class="card-title">Master</h4><div class="card-body"><p>One band</p></div></li><li class="card" data-tier="7"><p class="card-meta">2,500–2,999 trophies</p><h4 class="card-title">Grandmaster</h4><div class="card-body"><p>One band</p></div></li><li class="card" data-tier="8"><p class="card-meta">3,000–3,499 trophies</p><h4 class="card-title">Champion</h4><div class="card-body"><p>One band</p></div></li><li class="card" data-tier="9"><p class="card-meta">3,500–3,999 trophies</p><h4 class="card-title">Legend</h4><div class="card-body"><p>One band</p></div></li><li class="card" data-tier="10"><span class="card-badge">Top</span><p class="card-meta">4,000+ trophies</p><h4 class="card-title">Dafoor</h4><div class="card-body"><p>The top rank</p></div></li></ul>
+<div class="split split--wide-a split--center"><div class="split-a"><p>The GDD also set a seasonal reset back to each player’s division floor.</p>
+<p>Trophies also feed the leaderboard, which I implemented: after each online match the player’s trophies are submitted, and the board shows the top 20.</p></div><div class="split-b"><figure class="media media--phone media--framed" data-zoom>
+  <div class="media-frame frame--phone"><img src="/media/dafoor/profile-trophies-and-rank-960.webp" srcset="/media/dafoor/profile-trophies-and-rank-480.webp 480w, /media/dafoor/profile-trophies-and-rank-960.webp 960w, /media/dafoor/profile-trophies-and-rank-1600.webp 1600w, /media/dafoor/profile-trophies-and-rank-1943.webp 1943w" sizes="(min-width: 900px) 260px, 45vw" width="1943" height="4320" alt="Profile screen showing level 2, 27 trophies and the rank Beginner." loading="lazy" decoding="async"></div>
+  <figcaption>Profile: level, trophies and rank.</figcaption>
+</figure></div></div>
+    </div>
+  </div>
+</section>
+<section class="block block--dive" id="dive-hints" data-section="dive-hints" aria-labelledby="dive-hints-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">Deep dive 04</p>
+      <h2 class="block-title" id="dive-hints-h" data-split>A hint you hold</h2>
+      <p class="block-goal"><span class="block-goal-label">Goal</span> Turn a hint from a coin charge at the moment of use into something you own and choose when to spend, once per question.</p>
+      
+      <div class="constraints"><p class="constraints-label">Constraints</p><ul class="chips"><li>The count must show instantly and follow the player across devices</li><li>Built in one day, on top of hint effects that already existed</li><li>The shop reads each price from its pack</li></ul></div>
+    </header>
+    <div class="block-body">
+<p>Hints went through three versions in five days. On 5 October they were free. On 6 October each use cost 10 coins. On 9 October I turned them into an inventory: hints you buy in packs, keep in your cloud profile and spend one per question.</p>
+<ul class="list"><li>A hint manager shows the saved count at once, syncs it with the cloud profile (the newer copy wins), and updates the quiz screen and the nav bar.</li><li>Using a hint takes one. The button locks after one use, and as soon as an answer locks.</li><li>Each question type has its own hint, built by the developer: multiple choice hides a wrong option and true/false shows a 60/40 split.</li><li>The quiz screen’s coin counter became a hint counter.</li></ul>
+<figure class="diagram" data-diagram>
+  <figcaption class="diagram-title">Where coins come from, and how they become hints</figcaption>
+  <div class="diagram-scroll" data-lenis-prevent tabindex="0" aria-label="Where coins come from, and how they become hints (scrolls sideways on small screens)">
+    <svg class="dg" viewBox="0 0 1000 470" style="min-width:720px" role="img" aria-labelledby="dg3-t dg3-d" preserveAspectRatio="xMidYMid meet">
+      <title id="dg3-t">Where coins come from, and how they become hints</title>
+      <desc id="dg3-d">Four coin sources (100 coins for a new player, placement rewards from 100 to 10, a daily streak from 10 to 100, and real-money coin packs) flow into coins, which buy hint packs in the shop. Hints are spent in the quiz, at most one per question and before answering.</desc>
+      <defs><marker id="dg3-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path class="dg-arrow" d="M0,0.8 L9.2,5 L0,9.2 z"/></marker></defs>
+      <g class="dg-groups"></g>
+      <g class="dg-edges"><g class="dg-edge" data-order="3.5"><path d="M280.0,60.0 C363.5,60.0 301.5,225.0 388.0,225.0" pathLength="1" marker-end="url(#dg3-arrow)"/></g><g class="dg-edge" data-order="3.5"><path d="M324.1,170.0 C360.5,170.0 348.6,225.0 388.0,225.0" pathLength="1" marker-end="url(#dg3-arrow)"/></g><g class="dg-edge" data-order="3.5"><path d="M306.9,280.0 C349.1,280.0 342.8,225.0 388.0,225.0" pathLength="1" marker-end="url(#dg3-arrow)"/></g><g class="dg-edge dg-edge--dashed" data-order="3.5"><path d="M306.9,390.0 C384.6,390.0 307.2,225.0 388.0,225.0" pathLength="1" marker-end="url(#dg3-arrow)"/></g><g class="dg-edge" data-order="4.5"><path d="M519.0,225.0 C545.0,225.0 511.0,225.0 540.0,225.0" pathLength="1" marker-end="url(#dg3-arrow)"/></g><g class="dg-edge" data-order="5.5"><path d="M793.0,225.0 C819.0,225.0 800.0,225.0 829.0,225.0" pathLength="1" marker-end="url(#dg3-arrow)"/></g><g class="dg-edge" data-order="6.5"><path d="M888.0,281.0 C888.0,315.6 888.0,322.9 888.0,360.5" pathLength="1" marker-end="url(#dg3-arrow)"/></g></g>
+      <g class="dg-nodes"><g class="dg-node dg-node--box" data-order="0" style="transform-origin:175px 60px"><rect class="dg-shape" x="70" y="31.5" width="210" height="57" rx="12"/><text class="dg-label" x="175" y="56.2">New player</text><text class="dg-sub" x="175" y="73.2">100 coins</text></g><g class="dg-node dg-node--box" data-order="1" style="transform-origin:175px 170px"><rect class="dg-shape" x="25.900000000000006" y="141.5" width="298.2" height="57" rx="12"/><text class="dg-label" x="175" y="166.2">Placement</text><text class="dg-sub" x="175" y="183.2">100 · 70 · 60 · 50 · 40 · 30 · 20 · 10</text></g><g class="dg-node dg-node--box" data-order="2" style="transform-origin:175px 280px"><rect class="dg-shape" x="43.14999999999998" y="251.5" width="263.70000000000005" height="57" rx="12"/><text class="dg-label" x="175" y="276.2">Daily streak</text><text class="dg-sub" x="175" y="293.2">10 · 20 · 30 · 40 · 50 · 60 · 100</text></g><g class="dg-node dg-node--box dg-node--soft" data-order="3" style="transform-origin:175px 390px"><rect class="dg-shape" x="43.14999999999998" y="361.5" width="263.70000000000005" height="57" rx="12"/><text class="dg-label" x="175" y="386.2">Coin packs</text><text class="dg-sub" x="175" y="403.2">500 · 5,000 · 10,000 (real money)</text></g><g class="dg-node dg-node--circle dg-node--accent" data-order="4" style="transform-origin:455px 225px"><circle class="dg-shape" cx="455" cy="225" r="64"/><text class="dg-label" x="455" y="229.2">Coins</text></g><g class="dg-node dg-node--box" data-order="5" style="transform-origin:668px 225px"><rect class="dg-shape" x="543.05" y="188.5" width="249.9" height="73" rx="12"/><text class="dg-label" x="668" y="213.2">Hint shop</text><text class="dg-sub" x="668" y="230.2">1 · 5 · 10 · 15 hints</text><text class="dg-sub" x="668" y="246.2">200 · 500 · 1,000 · 1,200 coins</text></g><g class="dg-node dg-node--circle dg-node--accent" data-order="6" style="transform-origin:888px 225px"><circle class="dg-shape" cx="888" cy="225" r="56"/><text class="dg-label" x="888" y="229.2">Hints</text></g><g class="dg-node dg-node--box" data-order="7" style="transform-origin:888px 400px"><rect class="dg-shape" x="783" y="363.5" width="210" height="73" rx="12"/><text class="dg-label" x="888" y="388.2">Quiz</text><text class="dg-sub" x="888" y="405.2">1 per question</text><text class="dg-sub" x="888" y="421.2">before answering</text></g></g>
+    </svg>
+  </div>
+  
+  
+  <details class="as-text"><summary>Read the diagram as text</summary><ul><li>New player → Coins</li><li>Placement → Coins</li><li>Daily streak → Coins</li><li>Coin packs → Coins</li><li>Coins → Hint shop</li><li>Hint shop → Hints</li><li>Hints → Quiz</li></ul></details>
+</figure>
+<figure class="chart chart--bars" data-bars>
+  <figcaption class="chart-head"><span class="chart-title">What a hint costs, by pack</span><span class="chart-sub">Coins per hint</span></figcaption>
+  <ol class="bars" aria-label="What a hint costs, by pack"><li class="bar-row" tabindex="0" title="1 hint · 200 coins: 200">
+      <span class="bar-label">1 hint · 200 coins</span>
+      <span class="bar-track"><span class="bar-fill" style="--w:100.00%"></span><span class="bar-value">200</span></span>
+      
+    </li><li class="bar-row" tabindex="0" title="5 hints · 500 coins: 100">
+      <span class="bar-label">5 hints · 500 coins</span>
+      <span class="bar-track"><span class="bar-fill" style="--w:50.00%"></span><span class="bar-value">100</span></span>
+      
+    </li><li class="bar-row" tabindex="0" title="10 hints · 1,000 coins: 100">
+      <span class="bar-label">10 hints · 1,000 coins</span>
+      <span class="bar-track"><span class="bar-fill" style="--w:50.00%"></span><span class="bar-value">100</span></span>
+      
+    </li><li class="bar-row is-hl" tabindex="0" title="15 hints · 1,200 coins: 80">
+      <span class="bar-label">15 hints · 1,200 coins</span>
+      <span class="bar-track"><span class="bar-fill" style="--w:40.00%"></span><span class="bar-value">80</span></span>
+      
+    </li></ol>
+  <p class="chart-caption">A new player starts with 0 hints and 100 coins; a first place pays 100 coins. The Buy button stays disabled until a pack is affordable.</p>
+</figure>
+<div class="gallery gallery--3 gallery--phones"><figure class="media media--framed" data-zoom>
+  <div class="media-frame frame--phone"><img src="/media/dafoor/hint-shop-packs-960.webp" srcset="/media/dafoor/hint-shop-packs-480.webp 480w, /media/dafoor/hint-shop-packs-960.webp 960w, /media/dafoor/hint-shop-packs-1600.webp 1600w, /media/dafoor/hint-shop-packs-1943.webp 1943w" sizes="(min-width: 900px) 260px, 45vw" width="1943" height="4320" alt="The hint shop with four packs: 1, 5, 10 and 15 hints for 200, 500, 1,000 and 1,200 coins." loading="lazy" decoding="async"></div>
+  <figcaption>The hint shop: four packs.</figcaption>
+</figure><figure class="media media--framed" data-zoom>
+  <div class="media-frame frame--phone"><img src="/media/dafoor/hint-purchase-success-960.webp" srcset="/media/dafoor/hint-purchase-success-480.webp 480w, /media/dafoor/hint-purchase-success-960.webp 960w, /media/dafoor/hint-purchase-success-1600.webp 1600w, /media/dafoor/hint-purchase-success-1943.webp 1943w" sizes="(min-width: 900px) 260px, 45vw" width="1943" height="4320" alt="A success popup after buying one hint: coins go down by 200 and hints go from 3 to 4." loading="lazy" decoding="async"></div>
+  <figcaption>Buying one hint: 15,580 coins and 3 hints become 15,380 and 4.</figcaption>
+</figure><figure class="media media--framed" data-zoom>
+  <div class="media-frame frame--phone"><img src="/media/dafoor/daily-rewards-popup-960.webp" srcset="/media/dafoor/daily-rewards-popup-480.webp 480w, /media/dafoor/daily-rewards-popup-960.webp 960w, /media/dafoor/daily-rewards-popup-1600.webp 1600w, /media/dafoor/daily-rewards-popup-1943.webp 1943w" sizes="(min-width: 900px) 260px, 45vw" width="1943" height="4320" alt="A seven-day reward strip paying 10 to 100 coins." loading="lazy" decoding="async"></div>
+  <figcaption>The seven-day streak: 10 to 100 coins.</figcaption>
+</figure></div>
+    </div>
+  </div>
+</section>
+<section class="block" id="timeline" data-section="timeline" aria-labelledby="timeline-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">Timeline</p>
+      <h2 class="block-title" id="timeline-h" data-split>Five months to an MVP</h2>
+      
+      
+      
+    </header>
+    <div class="block-body">
+<figure class="table table--compact">
+  <figcaption class="table-title">Milestones (2025)</figcaption>
+  <div class="table-wrap" data-lenis-prevent tabindex="0"><table><thead><tr><th scope="col">When</th><th scope="col">What landed</th></tr></thead><tbody><tr><th scope="row">10 Jun – 4 Jul</th><td>Repository, sign-in, an admin tool for writing questions</td></tr><tr><th scope="row">2–10 Sep</th><td>My first screens: quiz creation, on my own branch</td></tr><tr><th scope="row">22–24 Sep</th><td>Question data layer, the MVP scene, online rooms</td></tr><tr><th scope="row">29 Sep</th><td>First playable quiz; solo against the AI</td></tr><tr><th scope="row">5–7 Oct</th><td>Host-run online match, first hints, rewards, the UI art in Unity, ranks from the GDD, shop and purchases</td></tr><tr><th scope="row">8 Oct</th><td>Tap-to-answer, my scoring model, moving on early</td></tr><tr class="is-hl"><th scope="row">9 Oct</th><td>My hint inventory and shop; my merge keeps 15 s and the scoring</td></tr><tr><th scope="row">13–15 Oct</th><td>My online profile update, answer shuffling, wrong answers subtract</td></tr><tr><th scope="row">21–23 Oct</th><td>“Production ready”, iOS sign-in, iPad layout</td></tr><tr><th scope="row">28–30 Oct</th><td>Screenshots, my leaderboard, friends; last commit</td></tr></tbody></table></div>
+  
+</figure>
+<figure class="table table--iteration">
+  
+  <div class="table-wrap" data-lenis-prevent tabindex="0"><table><thead><tr><th scope="col">2025</th><th scope="col">Before</th><th scope="col">What changed</th><th scope="col">What happened next</th></tr></thead><tbody><tr><th scope="row">5 Oct</th><td>Online players could get stuck in the waiting room</td><td>The host runs the match</td><td>“Multiplayer finalized”</td></tr><tr><th scope="row">8 Oct</th><td>Every answer needed a Submit press</td><td>Tap-to-answer for multiple choice and true/false</td><td>Typed answers kept Submit, then left setup</td></tr><tr><th scope="row">8 Oct</th><td>Rounds always ran the full 15 s</td><td>The next question comes 0.5 s after everyone answers</td><td>An answered bar shows who’s done</td></tr><tr><th scope="row">8 Oct</th><td>A flat +100 per correct answer</td><td>Difficulty-and-speed scoring from my spec</td><td>Wrong answers became −4 / −3 / −2 on 15 Oct</td></tr><tr><th scope="row">9 Oct</th><td>The avatar branch: a 5 s timer, flat 100 points</td><td>My merge kept 15 s and the new scoring</td><td>Penalties became −4 / −3 / −2 on 15 Oct</td></tr><tr><th scope="row">9 Oct</th><td>Hints free, then 10 coins per use</td><td>My hint inventory and coin packs</td><td>The quiz screen counts hints, not coins</td></tr></tbody></table></div>
+  
+</figure>
+    </div>
+  </div>
+</section>
+<section class="block" id="results" data-section="results" aria-labelledby="results-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">Where it stands</p>
+      <h2 class="block-title" id="results-h" data-split>An MVP on two platforms</h2>
+      
+      
+      
+    </header>
+    <div class="block-body">
+<p>The team reached an MVP: a “production ready” build on 21 October 2025, then iOS sign-in and an iPad layout two days later. Every screenshot comes from a test account in the MVP.</p>
+<div class="gallery gallery--4 gallery--phones"><figure class="media media--framed" data-zoom>
+  <div class="media-frame frame--phone"><img src="/media/dafoor/onboarding-960.webp" srcset="/media/dafoor/onboarding-480.webp 480w, /media/dafoor/onboarding-960.webp 960w, /media/dafoor/onboarding-1600.webp 1600w, /media/dafoor/onboarding-1943.webp 1943w" sizes="(min-width: 900px) 260px, 45vw" width="1943" height="4320" alt="Onboarding screen reading: Find the best quiz for your intelligence." loading="lazy" decoding="async"></div>
+  <figcaption>Onboarding.</figcaption>
+</figure><figure class="media media--framed" data-zoom>
+  <div class="media-frame frame--phone"><img src="/media/dafoor/main-menu-dashboard-960.webp" srcset="/media/dafoor/main-menu-dashboard-480.webp 480w, /media/dafoor/main-menu-dashboard-960.webp 960w, /media/dafoor/main-menu-dashboard-1600.webp 1600w, /media/dafoor/main-menu-dashboard-1943.webp 1943w" sizes="(min-width: 900px) 260px, 45vw" width="1943" height="4320" alt="The main menu: player bar with coins and hints, the mascot and logo, feature tiles, and offline and online buttons." loading="lazy" decoding="async"></div>
+  <figcaption>The main menu.</figcaption>
+</figure><figure class="media media--framed" data-zoom>
+  <div class="media-frame frame--phone"><img src="/media/dafoor/online-create-or-join-lobby-960.webp" srcset="/media/dafoor/online-create-or-join-lobby-480.webp 480w, /media/dafoor/online-create-or-join-lobby-960.webp 960w, /media/dafoor/online-create-or-join-lobby-1600.webp 1600w, /media/dafoor/online-create-or-join-lobby-1943.webp 1943w" sizes="(min-width: 900px) 260px, 45vw" width="1943" height="4320" alt="A popup offering Create Lobby or Join Lobby." loading="lazy" decoding="async"></div>
+  <figcaption>Online: create or join.</figcaption>
+</figure><figure class="media media--framed" data-zoom>
+  <div class="media-frame frame--phone"><img src="/media/dafoor/avatar-picker-960.webp" srcset="/media/dafoor/avatar-picker-480.webp 480w, /media/dafoor/avatar-picker-960.webp 960w, /media/dafoor/avatar-picker-1600.webp 1600w, /media/dafoor/avatar-picker-1943.webp 1943w" sizes="(min-width: 900px) 260px, 45vw" width="1943" height="4320" alt="A grid of ten 3D avatars to choose from." loading="lazy" decoding="async"></div>
+  <figcaption>Ten avatars.</figcaption>
+</figure></div>
+    </div>
+  </div>
+</section>
+  <section class="case-end" aria-label="Next project">
+    <a class="case-next" href="/work/eco-rescue/" data-world-target="eco-rescue">
+      <span class="case-next-label">Roll to the next world</span>
+      <span class="case-next-title" data-font="eco-rescue">Eco Rescue</span>
+      <span class="case-next-pitch">Crash-land on a volcanic island, survive with friends, and rebuild a helicopter to escape.</span>
+      <span class="case-next-arrow" aria-hidden="true">→</span>
+    </a>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-cta">Want to talk design? <a href="mailto:jebri.oussama.formal@gmail.com" class="footer-email">jebri.oussama.formal@gmail.com</a></p>
+    <p class="footer-meta"><span>© Oussama Jebri</span><a href="https://www.linkedin.com/in/jebri-oussama-86080621b/" rel="me noopener" target="_blank">LinkedIn</a><a href="/credits/">Credits</a><span>Last updated November 2026</span></p>
+  </div>
+</footer>
+<div class="hud" id="hud" aria-hidden="true"></div>
+<div class="transition-layer" id="transition-layer" aria-hidden="true"></div>
+<div class="sr-only" id="announcer" aria-live="polite"></div>
+<script type="application/json" id="site-data">{"projects":[{"slug":"cleaning-simulator-vr","title":"Cleaning Simulator VR","url":"/work/cleaning-simulator-vr/","index":0,"pitch":"Run a VR cleaning business across 20 jobs, from a living-room floor to a Moon base.","short":"Cleaning Simulator"},{"slug":"work-at-heights","title":"Work at Heights","url":"/work/work-at-heights/","index":1,"pitch":"VR fall-protection training where an on-device AI checks the hazards you photograph.","short":"Work at Heights"},{"slug":"dafoor","title":"Dafoor","url":"/work/dafoor/","index":2,"pitch":"Mobile quiz battles: ten 15-second questions where speed and difficulty set the score.","short":"Dafoor"},{"slug":"eco-rescue","title":"Eco Rescue","url":"/work/eco-rescue/","index":3,"pitch":"Crash-land on a volcanic island, survive with friends, and rebuild a helicopter to escape.","short":"Eco Rescue"},{"slug":"shadow-links","title":"Shadow Links","url":"/work/shadow-links/","index":4,"pitch":"Top-down 4v1 horror: four Survivors are the only light, one Killer owns the dark.","short":"Shadow Links"}],"email":"jebri.oussama.formal@gmail.com"}</script>
+<script type="module" src="/assets/main-DOcWPvcg.js"></script>
+</body>
+</html>

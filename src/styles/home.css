@@ -1,0 +1,190 @@
+/* ---------------- Home: the world reel ---------------- */
+.page { position: relative; z-index: 2; }
+.page--home { padding-top: 0; }
+
+.reel { position: relative; }
+.js .reel { height: calc((var(--count) - 1) * 72svh + 100svh); }
+.reel-sticky {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(320px, .95fr);
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas: "intro intro" "drum card" "ui ui";
+  gap: 18px clamp(24px, 4vw, 64px);
+  max-width: var(--maxw-wide); margin: 0 auto;
+  padding: calc(var(--chrome-h) + clamp(16px, 4vh, 48px)) var(--gutter) clamp(18px, 4vh, 40px);
+}
+.js .reel-sticky { position: sticky; top: 0; height: 100svh; }
+.reel-steps { display: none; }
+
+.reel-intro { grid-area: intro; max-width: 60ch; }
+.reel-intro .eyebrow { color: var(--ink-2); margin-bottom: .7rem; }
+.reel-headline { font-size: clamp(1.25rem, 1rem + 1.1vw, 2rem); font-weight: 500; line-height: 1.25; letter-spacing: -.01em; text-wrap: balance; }
+.reel-who { font-family: var(--font-display); font-weight: var(--display-weight); text-transform: var(--display-case); letter-spacing: var(--display-tracking); color: var(--ink-accent); }
+.reel-what { color: var(--ink); }
+.reel-headline, .reel-intro .eyebrow { text-shadow: 0 1px 18px var(--scrim), 0 0 2px var(--scrim); }
+
+/* Drum: titles on the front of a turning cylinder */
+.reel-machine { grid-area: drum; position: relative; display: flex; align-items: center; min-height: 0; perspective: 1100px; }
+.js .reel-machine { -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 16%, #000 84%, transparent 100%); mask-image: linear-gradient(180deg, transparent 0%, #000 16%, #000 84%, transparent 100%); }
+.reel-drum { position: relative; width: 100%; }
+.js .reel-drum { height: 100%; min-height: 320px; transform-style: preserve-3d; }
+.reel-item { position: relative; }
+.js .reel-item {
+  position: absolute; left: 0; right: 0; top: 50%;
+  transform-origin: 0 50% -420px;
+  backface-visibility: hidden;
+  will-change: transform, opacity;
+}
+.reel-link {
+  display: flex; align-items: baseline; gap: .55em;
+  padding: .12em 0; text-decoration: none;
+  color: var(--ink);
+}
+.reel-num { font-family: var(--font-mono); font-size: clamp(.8rem, .7rem + .3vw, 1rem); letter-spacing: .08em; opacity: .7; min-width: 2.4em; transform: translateY(-.4em); }
+.reel-title {
+  font-size: clamp(2.3rem, 1.2rem + 5.2vw, 6.6rem);
+  font-size: calc(clamp(2.3rem, 1.2rem + 5.2vw, 6.6rem) * var(--title-scale));
+  text-shadow: 0 2px 30px var(--scrim);
+  white-space: nowrap;
+}
+.js .reel-title { transition: color .4s; }
+.reel-item.is-active .reel-title { color: var(--ink); }
+.reel-item:not(.is-active) .reel-link { color: color-mix(in srgb, var(--ink) 70%, transparent); }
+.reel-link:hover .reel-title { text-decoration: underline; text-decoration-thickness: .05em; text-underline-offset: .12em; }
+.reel-item .reel-link:focus-visible { outline-offset: 6px; }
+
+/* Card for the selected world: each card carries its own world's tokens */
+.reel-cards { grid-area: card; position: relative; align-self: center; min-height: 0; }
+.reel-card {
+  position: relative;
+  padding: clamp(20px, 2.4vw, 34px);
+  border-radius: var(--radius-lg);
+  background: var(--panel); color: var(--panel-ink);
+  border: 1px solid var(--panel-line);
+  box-shadow: var(--shadow);
+  font-family: var(--font-body); font-weight: var(--body-weight);
+  margin-bottom: 18px;
+}
+.js .reel-cards { display: grid; }
+.js .reel-card { grid-area: 1 / 1; align-self: center; margin: 0; visibility: hidden; opacity: 0; }
+.js .reel-card.is-active { visibility: visible; opacity: 1; }
+.reel-card-kicker { font-family: var(--font-label); font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--panel-ink-2); font-weight: 600; }
+.reel-card-title { margin-top: .5rem; font-family: var(--font-display); font-weight: var(--display-weight); text-transform: var(--display-case); letter-spacing: var(--display-tracking); font-size: calc(clamp(1.7rem, 1.2rem + 1.4vw, 2.5rem) * var(--title-scale)); line-height: 1; }
+.reel-card-title a { text-decoration: none; }
+.reel-card-pitch { margin-top: .8rem; font-size: 1.06rem; line-height: 1.5; }
+.reel-card-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1rem 0 1.3rem; }
+.reel-card-tags li { padding: .28em .7em; border-radius: var(--radius-pill); background: var(--panel-2); border: 1px solid var(--panel-line); font-size: .82rem; color: var(--panel-ink-2); }
+
+.reel-ui { grid-area: ui; display: flex; align-items: center; justify-content: space-between; gap: 16px; color: var(--ink-2); text-shadow: 0 1px 12px var(--scrim); }
+.reel-count { font-family: var(--font-mono); font-size: .95rem; letter-spacing: .1em; }
+.reel-count-now { color: var(--ink); font-weight: 700; font-size: 1.4em; }
+.reel-count-sep { margin: 0 .35em; opacity: .6; }
+.reel-hint { display: flex; align-items: center; gap: .7em; font-size: .9rem; }
+.reel-hint-icon { width: 18px; height: 28px; border-radius: 10px; border: 2px solid currentColor; position: relative; }
+.reel-hint-icon::after { content: ''; position: absolute; left: 50%; top: 5px; width: 3px; height: 6px; margin-left: -1.5px; border-radius: 2px; background: currentColor; animation: hint-wheel 1.6s var(--ease-in-out) infinite; }
+@keyframes hint-wheel { 0% { transform: translateY(0); opacity: 1; } 70% { transform: translateY(9px); opacity: 0; } 100% { opacity: 0; } }
+.no-js .reel-ui { display: none; }
+.reel-roll {
+  display: inline-flex; align-items: center; gap: .55em; margin-right: auto; margin-left: clamp(12px, 3vw, 40px);
+  padding: .6em 1.1em .6em .8em; border: 0; border-radius: var(--radius-pill); cursor: pointer;
+  background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: .95rem;
+  box-shadow: 0 10px 26px -12px rgba(0,0,0,.5); transition: transform .25s var(--ease-out);
+}
+.reel-roll:hover { transform: translateY(-2px) rotate(-2deg); }
+.reel-roll svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.reel-roll circle { fill: currentColor; stroke: none; }
+.reel-roll.is-rolling svg { animation: dice-spin .5s linear infinite; }
+@keyframes dice-spin { to { transform: rotate(360deg); } }
+
+@media (max-width: 900px) {
+  .reel-sticky {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+    grid-template-areas: "intro" "drum" "card" "ui";
+    gap: 10px;
+  }
+  .reel-headline { font-size: 1.05rem; }
+  .js .reel-drum { min-height: 200px; }
+  .reel-title { font-size: calc(clamp(1.9rem, 1rem + 6vw, 3.4rem) * var(--title-scale)); white-space: normal; }
+  .reel-card { padding: 18px; }
+  .js .reel-card { align-self: end; }
+  .reel-card-pitch { font-size: .98rem; }
+  .reel-card-tags { margin: .7rem 0 .9rem; }
+  .reel-hint { font-size: .8rem; }
+}
+@media (max-width: 900px) and (max-height: 760px) {
+  .reel-intro .eyebrow { display: none; }
+  .reel-card-tags { display: none; }
+}
+
+/* ---------------- Home: about + contact ---------------- */
+.home-about, .contact { position: relative; max-width: var(--maxw); margin: clamp(64px, 12vw, 160px) auto; padding: 0 var(--gutter); }
+.home-about-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
+.home-about .lead { margin: 1.2rem 0 1.6rem; }
+.skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.skill { padding: 18px 20px; border-radius: var(--radius); background: var(--panel-2); border: 1px solid var(--panel-line); }
+.skill h3 { font-size: 1.05rem; margin-bottom: .35rem; }
+.skill p { font-size: .95rem; color: var(--panel-ink-2); line-height: 1.5; }
+.skill-where { margin-top: .6rem; font-size: .88rem !important; }
+.skill-where a { color: var(--panel-accent); font-weight: 600; }
+@media (max-width: 900px) { .home-about-grid, .skills { grid-template-columns: 1fr; } }
+
+.contact { text-align: center; }
+.contact-inner { padding: clamp(32px, 6vw, 72px) var(--gutter); }
+.contact .block-kicker { color: var(--ink-2); }
+.contact-title { margin: .6rem auto 1.4rem; max-width: 16ch; font-size: calc(clamp(2.4rem, 1.4rem + 4.5vw, 5.4rem) * var(--title-scale)); text-shadow: 0 2px 30px var(--scrim); text-wrap: balance; }
+.contact-line { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 18px; }
+.contact-email { font-size: clamp(1.1rem, .9rem + 1.2vw, 1.9rem); font-weight: 700; color: var(--ink); text-shadow: 0 1px 18px var(--scrim); overflow-wrap: anywhere; }
+
+/* CV + profile buttons under the contact line */
+.contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 1.4rem; }
+.contact-actions .btn--ghost { color: var(--ink); text-shadow: 0 1px 12px var(--scrim); }
+
+/* ---------- Layout v2 (user request): the reel sits on the right; points and the selected card on the left ---------- */
+.reel-sticky {
+  grid-template-columns: minmax(320px, .9fr) minmax(0, 1.3fr);
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-areas: "intro drum" "card drum" "ui ui";
+  column-gap: clamp(28px, 4vw, 72px);
+}
+.reel-intro { align-self: start; }
+.reel-cards { align-self: start; margin-top: clamp(8px, 2vh, 24px); }
+.js .reel-card { align-self: start; }
+.reel-link { flex-direction: row-reverse; justify-content: flex-start; text-align: right; }
+.reel-num { min-width: 2.4em; text-align: left; }
+.reel-title { text-align: right; }
+.reel-item:not(.is-active) .reel-link { cursor: pointer; }
+
+.reel-points { display: grid; gap: .55rem; margin: 0; padding: 0; list-style: none; max-width: 36ch; }
+.reel-points li {
+  position: relative; padding-left: 1.5em;
+  font-size: clamp(1.02rem, .9rem + .45vw, 1.3rem); font-weight: 600; line-height: 1.3; color: var(--ink);
+  text-shadow: 0 1px 18px var(--scrim), 0 0 2px var(--scrim);
+}
+.reel-points li::before {
+  content: ''; position: absolute; left: .1em; top: .42em; width: .55em; height: .55em; border-radius: 3px;
+  background: var(--ink-accent); transform: rotate(45deg);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ink-accent) 25%, transparent);
+}
+.reel-intro .eyebrow { text-shadow: 0 1px 18px var(--scrim), 0 0 2px var(--scrim); }
+
+.reel-ui { justify-content: flex-end; }
+.reel-hint { order: 0; margin-right: auto; }
+.reel-roll { order: 1; margin: 0; }
+.reel-count { order: 2; }
+
+@media (max-width: 900px) {
+  .reel-sticky { grid-template-columns: minmax(0, 1fr); grid-template-areas: "intro" "drum" "card" "ui"; grid-template-rows: auto minmax(0, 1fr) auto auto; }
+  .reel-points { gap: .25rem; }
+  .reel-points li { font-size: .95rem; }
+  .reel-cards { margin-top: 0; }
+}
+@media (max-width: 900px) and (max-height: 820px) { .reel-points li:nth-child(n+3) { display: none; } }
+
+/* Small round photo in the home "About" strip */
+.home-about-photo { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; margin-bottom: 1.2rem; border: 3px solid var(--panel-line); box-shadow: 0 12px 30px -14px rgba(0, 0, 0, .55); }
+
+/* The drum's own (invisible) plane sits in front of titles tilted back in 3D and would swallow their clicks. */
+.js .reel-drum { pointer-events: none; }
+.js .reel-link { pointer-events: auto; }

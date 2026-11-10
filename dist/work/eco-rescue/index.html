@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en" class="no-js" data-world="eco-rescue" data-page="case" data-base="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eco Rescue — Oussama Jebri, Game Designer</title>
+<meta name="description" content="Crash-land on a volcanic island, survive with friends, and rebuild a helicopter to escape. I designed and programmed the inventory, item, crafting, shop and money systems on a team of five friends.">
+<meta name="theme-color" content="#1E1A16">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Eco Rescue — Oussama Jebri, Game Designer">
+<meta property="og:description" content="Crash-land on a volcanic island, survive with friends, and rebuild a helicopter to escape. I designed and programmed the inventory, item, crafting, shop and money systems on a team of five friends.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>(function(){var d=document.documentElement;d.classList.remove('no-js');d.classList.add('js');try{if(localStorage.getItem('oj-motion')==='off'||(!localStorage.getItem('oj-motion')&&matchMedia('(prefers-reduced-motion: reduce)').matches))d.dataset.motion='off';}catch(e){}})();</script>
+<link rel="stylesheet" href="/assets/main-DMVs6X1O.css">
+
+<link rel="preload" as="image" imagesrcset="/media/eco-rescue/island-map-topdown-480.webp 480w, /media/eco-rescue/island-map-topdown-960.webp 960w, /media/eco-rescue/island-map-topdown-1600.webp 1600w, /media/eco-rescue/island-map-topdown-2048.webp 2048w" imagesizes="(min-width: 1100px) 58vw, 100vw" fetchpriority="high">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="stage" aria-hidden="true"><canvas class="stage-canvas" id="stage-canvas"></canvas><div class="stage-fallback"></div></div>
+<div class="world-fx" id="world-fx" aria-hidden="true"></div>
+<header class="chrome" id="chrome">
+  <a class="brand" href="/" aria-label="Oussama Jebri, home">
+    <span class="brand-mark" aria-hidden="true"><span>O</span><span>J</span></span>
+    <span class="brand-text"><span class="brand-name">Oussama Jebri</span><span class="brand-title">Game Designer</span></span>
+  </a>
+  <nav class="chrome-nav" aria-label="Main">
+    <a href="/#work" data-nav="work">Work</a>
+    <a href="/about/" data-nav="about">About</a>
+    <a href="mailto:jebri.oussama.formal@gmail.com" class="chrome-email" data-nav="email">Email</a>
+    <a href="/cv/Oussama-Jebri-CV.pdf" data-nav="cv" data-cv data-no-router>CV</a>
+  </nav>
+  <div class="chrome-tools">
+    <button class="tool" type="button" data-tool="sound" aria-pressed="false" title="Sound effects">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="tool-ico-on" d="M4 9h4l5-4v14l-5-4H4zM16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="tool-ico-off" d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg>
+      <span class="sr-only">Sound</span>
+    </button>
+    <button class="tool" type="button" data-tool="motion" aria-pressed="true" title="Animations">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="tool-ico-on" d="M8 5v14M16 5v14"/><path class="tool-ico-off" d="M7 5l12 7-12 7z"/></svg>
+      <span class="sr-only">Pause animations</span>
+    </button>
+  </div>
+</header>
+<main id="main" class="page page--case" tabindex="-1" data-slug="eco-rescue">
+  <nav class="pager" aria-label="Projects">
+    <a class="pager-btn pager-prev" href="/work/dafoor/" data-world-target="dafoor" aria-label="Previous project: Dafoor"><span aria-hidden="true">←</span></a>
+    <span class="pager-count"><span class="pager-now">04</span>/05</span>
+    <a class="pager-btn pager-next" href="/work/shadow-links/" data-world-target="shadow-links" aria-label="Next project: Shadow Links"><span aria-hidden="true">→</span></a>
+  </nav>
+  <header class="case-hero" data-section="top">
+    <div class="case-hero-text">
+      <p class="case-kicker"><span class="case-num">04</span><span class="case-kicker-text">Team project · Co-op survival</span><span class="status-chip status-chip--live">Prototype</span></p>
+      <h1 class="case-title" data-split>Eco Rescue</h1>
+      <p class="case-pitch">Crash-land on a volcanic island, survive with friends, and rebuild a helicopter to escape.</p>
+    </div>
+    <div class="case-hero-media"><figure class="media media--hero case-hero-figure">
+  <div class="media-frame"><img src="/media/eco-rescue/island-map-topdown-960.webp" srcset="/media/eco-rescue/island-map-topdown-480.webp 480w, /media/eco-rescue/island-map-topdown-960.webp 960w, /media/eco-rescue/island-map-topdown-1600.webp 1600w, /media/eco-rescue/island-map-topdown-2048.webp 2048w" sizes="(min-width: 1100px) 58vw, 100vw" width="2048" height="2048" alt="Top-down render of the volcanic island: a beach ring, grassland, a ring of blue-grey mountains and a volcano with a red core." decoding="async"></div>
+  <figcaption>The island my four teammates built, rendered from above.</figcaption>
+</figure></div>
+    <div class="case-role">
+      <p class="case-role-label">My role</p>
+      <p class="case-role-text">I designed and programmed the inventory, item, crafting, shop and money systems on a team of five friends.</p>
+    </div>
+  </header>
+  <section class="facts" aria-label="Quick facts"><dl class="facts-grid"><div class="fact"><dt>Role</dt><dd>Systems Designer & Gameplay Programmer</dd></div><div class="fact"><dt>Team</dt><dd>5 friends (Green Waves Studio)</dd></div><div class="fact"><dt>Context</dt><dd>Personal team project</dd></div><div class="fact"><dt>Platform</dt><dd>PC, online co-op for 2–4</dd></div><div class="fact"><dt>Engine</dt><dd>Unity 6 · URP · Netcode for GameObjects</dd></div><div class="fact"><dt>Timeline</dt><dd>2025</dd></div><div class="fact"><dt>Status</dt><dd>Unreleased prototype</dd></div></dl></section>
+  <section class="case-stats" aria-label="Key numbers"><ul class="stats stats--hero"><li class="stat"><span class="stat-value" data-count>72</span><span class="stat-label">slots in three category bags</span></li><li class="stat"><span class="stat-value" data-count>24</span><span class="stat-label">item types (21 of them mine)</span></li><li class="stat"><span class="stat-value" data-count>11</span><span class="stat-label">crafting recipes</span></li><li class="stat"><span class="stat-value" data-count>75%</span><span class="stat-label">less money to craft an axe (buying its core) than to buy one</span></li></ul></section>
+  <nav class="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol><li><a href="#what-i-did" data-toc="what-i-did"><span class="toc-dot" aria-hidden="true"></span><span>What I did</span></a></li><li><a href="#in-60-seconds" data-toc="in-60-seconds"><span class="toc-dot" aria-hidden="true"></span><span>In 60 seconds</span></a></li><li><a href="#dive-bags" data-toc="dive-bags"><span class="toc-dot" aria-hidden="true"></span><span>Three bags</span></a></li><li><a href="#dive-crafting" data-toc="dive-crafting"><span class="toc-dot" aria-hidden="true"></span><span>Crafting</span></a></li><li><a href="#dive-shop" data-toc="dive-shop"><span class="toc-dot" aria-hidden="true"></span><span>Shop & money</span></a></li><li><a href="#added-up" data-toc="added-up"><span class="toc-dot" aria-hidden="true"></span><span>What it added up to</span></a></li></ol></nav>
+  <section class="block" id="what-i-did" data-section="what-i-did" aria-labelledby="what-i-did-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">My contribution</p>
+      <h2 class="block-title" id="what-i-did-h" data-split>What I did</h2>
+      
+      
+      
+    </header>
+    <div class="block-body">
+<div class="contribs contribs--grouped"><div class="contrib-group"><h3 class="contrib-group-title">Inventory & items</h3><ul class="contrib"><li><strong class="verb">Started</strong> from an inventory tutorial (slots, drag and drop, stacking, Shift and mouse-wheel splitting, walk-over pickups, throwing items back into the world, looking items up by name), then designed and built everything below on top of it.</li><li><strong class="verb">Designed</strong> and programmed three category bags (Items, Weapons, Clothes) of 24 slots each, 72 in total, with one routing rule: pickups, purchases and crafted items land in the bag that matches the item’s category.</li><li><strong class="verb">Designed</strong> the item set: 21 new item types on top of the tutorial’s Wood, Stone and Wooden Plank (five crafting cores, iron scrap, screws, door handles, meat, an axe, a bow, six clothing pieces in two tiers and four helicopter parts), and set every stack limit, from 1 for a helicopter part to 30 for iron scrap.</li><li><strong class="verb">Opened</strong> the inventory to my teammates’ systems through three calls, AddItem, HasItem and RemoveItem: building spends wood, the helicopter repair takes the matching part, and pickups and animal drops add items by name.</li><li><strong class="verb">Built</strong> it all in a test scene with my own movement controller, then moved it into the networked player and wrote the code that gives every joining player their own inventory.</li></ul></div><div class="contrib-group"><h3 class="contrib-group-title">Crafting, shop & money</h3><ul class="contrib"><li><strong class="verb">Designed</strong> the crafting around five cores and two material tiers, and built the four-slot crafting row: 11 recipes that check slot order and exact amounts, preview the result, return the ingredients on a miss and send the result to the right bag.</li><li><strong class="verb">Added</strong> three helicopter-part recipes for the rescue goal, with much heavier costs (the main rotor takes 5 screws, 10 iron scrap, 5 stone and a Shoe Core), and an in-game recipe sheet behind a “?” button.</li><li><strong class="verb">Designed</strong> and programmed the merchant shop: walk up, press E, browse 12 slots (8 stocked), confirm in a buy panel, and watch the stock count down until a slot empties.</li><li><strong class="verb">Set</strong> the prices, stock and starting money: axe and bow 1,000; iron shirt, pants and shoes 500 each; clothe and weapon cores 250; iron scrap 200; 5 of each in stock (10 scrap); 1,500 to start.</li><li><strong class="verb">Programmed</strong> the money system: one balance per player, spending on purchase, and a fixed +200 per loot point that my teammates’ looting code calls (+800 for a rabbit).</li></ul></div></div>
+<aside class="others"><p class="others-title">Built by others</p><p><strong>Four friends</strong> built the rest of the game: the island and level, the lobby and networking (Netcode, Unity Lobby, voice and text chat), the player controller and cameras, health, hunger, thirst and stamina, weapons and the weapon belt, seven animal species with their AI and loot drops, building, the helicopter repair, day and night, and the minimap.</p><p>The base inventory (slots, drag and drop, stacking, splitting, pickup and throw, and looking items up by name) and its first three items came from a tutorial. The merchant model, the cart and the environment packs are third-party. The item icons aren’t my art.</p></aside>
+    </div>
+  </div>
+</section>
+<section class="breather" id="one-place" data-section="one-place">
+  <div class="breather-inner">
+    <p class="breather-kicker">My job on the team</p>
+    <p class="breather-text" data-split>One place to put items. One place to take them from.</p>
+    <p class="breather-cite">Building, the helicopter repair, pickups and animal drops all go through the inventory I built.</p>
+    
+  </div>
+</section>
+<section class="block" id="in-60-seconds" data-section="in-60-seconds" aria-labelledby="in-60-seconds-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">The game in 60 seconds</p>
+      <h2 class="block-title" id="in-60-seconds-h" data-split>Crash on the island. Craft your way off it.</h2>
+      
+      
+      
+    </header>
+    <div class="block-body">
+<p class="lead">You crash on a volcanic island. With up to three friends, you hunt, scavenge and craft until you can fix a broken military helicopter and fly away. It’s made for groups of 2–4 friends who play survival-crafting games together online.</p>
+<ol class="pillars"><li class="pillar"><span class="pillar-n">01</span><h4>Scavenge to survive</h4><p>Everything useful comes off the island: trees, animals, wreckage and one merchant.</p></li><li class="pillar"><span class="pillar-n">02</span><h4>Craft your way up</h4><p>Five cores plus wood or stone become clothes, tools and helicopter parts. The material decides the tier.</p></li><li class="pillar"><span class="pillar-n">03</span><h4>One way off, together</h4><p>The four helicopter parts are a shared goal: a part installed by one player counts for everyone.</p></li></ol>
+<figure class="diagram" data-diagram>
+  <figcaption class="diagram-title">The core loop</figcaption>
+  <div class="diagram-scroll" data-lenis-prevent tabindex="0" aria-label="The core loop (scrolls sideways on small screens)">
+    <svg class="dg" viewBox="0 0 1080 480" style="min-width:778px" role="img" aria-labelledby="dg1-t dg1-d" preserveAspectRatio="xMidYMid meet">
+      <title id="dg1-t">The core loop</title>
+      <desc id="dg1-d">Join a lobby, gather and hunt, loot sorts itself into three bags, then buy what is missing, craft, or build shelter; crafted helicopter parts are installed, and when all four are in, the players fly away.</desc>
+      <defs><marker id="dg1-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path class="dg-arrow" d="M0,0.8 L9.2,5 L0,9.2 z"/></marker></defs>
+      <g class="dg-groups"></g>
+      <g class="dg-edges"><g class="dg-edge" data-order="0.5"><path d="M170.0,275.0 C196.0,275.0 173.0,275.0 202.0,275.0" pathLength="1" marker-end="url(#dg1-arrow)"/></g><g class="dg-edge" data-order="1.5"><path d="M375.0,275.0 C401.0,275.0 403.6,275.0 432.6,275.0" pathLength="1" marker-end="url(#dg1-arrow)"/></g><g class="dg-edge" data-order="2.5"><path d="M525.0,246.5 C525.0,207.4 525.0,198.6 525.0,156.5" pathLength="1" marker-end="url(#dg1-arrow)"/></g><g class="dg-edge" data-order="3.5"><path d="M618.6,125.0 C694.8,125.0 760.0,156.3 760.0,235.5" pathLength="1" marker-end="url(#dg1-arrow)"/></g><g class="dg-edge" data-order="3.5"><path d="M614.4,275.0 C640.4,275.0 643.0,275.0 672.0,275.0" pathLength="1" marker-end="url(#dg1-arrow)"/></g><g class="dg-edge" data-order="5.5"><path d="M525.0,303.5 C525.0,337.1 525.0,343.9 525.0,380.5" pathLength="1" marker-end="url(#dg1-arrow)"/></g><g class="dg-edge" data-order="5.5"><path d="M440.0,420.0 C362.2,420.0 290.0,395.3 290.0,314.5" pathLength="1" marker-end="url(#dg1-arrow)"/><g class="dg-elabel"><rect x="295.9" y="385.5" width="79.9" height="24" rx="10"/><text x="335.8" y="402.5">more wood</text></g></g><g class="dg-edge" data-order="4.5"><path d="M845.0,275.0 C871.0,275.0 848.0,275.0 877.0,275.0" pathLength="1" marker-end="url(#dg1-arrow)"/></g><g class="dg-edge" data-order="6.5"><path d="M965.0,303.5 C965.0,340.5 965.0,348.5 965.0,388.5" pathLength="1" marker-end="url(#dg1-arrow)"/><g class="dg-elabel"><rect x="939.3" y="332.9" width="51.5" height="24" rx="10"/><text x="965.0" y="349.9">all 4</text></g></g><g class="dg-edge dg-edge--dashed" data-order="4.5"><path d="M965.0,246.5 C965.0,16.5 290.0,2.5 290.0,235.5" pathLength="1" marker-end="url(#dg1-arrow)"/><g class="dg-elabel"><rect x="573.4" y="55.4" width="108.3" height="24" rx="10"/><text x="627.5" y="72.4">parts missing</text></g></g></g>
+      <g class="dg-nodes"><g class="dg-node dg-node--pill" data-order="0" style="transform-origin:95px 275px"><rect class="dg-shape" x="20" y="246.5" width="150" height="57" rx="28.5"/><text class="dg-label" x="95" y="271.2">Join a lobby</text><text class="dg-sub" x="95" y="288.2">2–4 players</text></g><g class="dg-node dg-node--box" data-order="1" style="transform-origin:290px 275px"><rect class="dg-shape" x="205" y="238.5" width="170" height="73" rx="12"/><text class="dg-label" x="290" y="263.2">Gather &amp; hunt</text><text class="dg-sub" x="290" y="280.2">wood · meat</text><text class="dg-sub" x="290" y="296.2">parts · money</text></g><g class="dg-node dg-node--box dg-node--accent" data-order="2" style="transform-origin:525px 275px"><rect class="dg-shape" x="435.6" y="246.5" width="178.8" height="57" rx="12"/><text class="dg-label" x="525" y="271.2">Loot sorts itself</text><text class="dg-sub" x="525" y="288.2">into 3 bags</text></g><g class="dg-node dg-node--box dg-node--accent" data-order="3" style="transform-origin:525px 125px"><rect class="dg-shape" x="431.4" y="96.5" width="187.20000000000002" height="57" rx="12"/><text class="dg-label" x="525" y="121.2">Buy what’s missing</text><text class="dg-sub" x="525" y="138.2">at the merchant</text></g><g class="dg-node dg-node--box dg-node--accent" data-order="4" style="transform-origin:760px 275px"><rect class="dg-shape" x="675" y="238.5" width="170" height="73" rx="12"/><text class="dg-label" x="760" y="263.2">Craft</text><text class="dg-sub" x="760" y="280.2">clothes · tools</text><text class="dg-sub" x="760" y="296.2">helicopter parts</text></g><g class="dg-node dg-node--box" data-order="5" style="transform-origin:965px 275px"><rect class="dg-shape" x="880" y="246.5" width="170" height="57" rx="12"/><text class="dg-label" x="965" y="271.2">Install parts</text><text class="dg-sub" x="965" y="288.2">on the helicopter</text></g><g class="dg-node dg-node--box" data-order="6" style="transform-origin:525px 420px"><rect class="dg-shape" x="440" y="383.5" width="170" height="73" rx="12"/><text class="dg-label" x="525" y="408.2">Build shelter</text><text class="dg-sub" x="525" y="425.2">6 wood a floor</text><text class="dg-sub" x="525" y="441.2">4 wood a wall</text></g><g class="dg-node dg-node--pill dg-node--good" data-order="7" style="transform-origin:965px 420px"><rect class="dg-shape" x="880" y="391.5" width="170" height="57" rx="28.5"/><text class="dg-label" x="965" y="416.2">Fly away</text><text class="dg-sub" x="965" y="433.2">all 4 parts in</text></g></g>
+    </svg>
+  </div>
+  <ul class="dg-legend"><li><span class="dg-swatch dg-swatch--accent"></span>My systems</li><li><span class="dg-swatch dg-swatch--plain"></span>My teammates’ systems</li></ul>
+  
+  <details class="as-text"><summary>Read the diagram as text</summary><ul><li>Join a lobby → Gather &amp; hunt</li><li>Gather &amp; hunt → Loot sorts itself</li><li>Loot sorts itself → Buy what’s missing</li><li>Buy what’s missing → Craft</li><li>Loot sorts itself → Craft</li><li>Loot sorts itself → Build shelter</li><li>Build shelter → Gather &amp; hunt (more wood)</li><li>Craft → Install parts</li><li>Install parts → Fly away (all 4)</li><li>Install parts → Gather &amp; hunt (parts missing)</li></ul></details>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="block block--dive" id="dive-bags" data-section="dive-bags" aria-labelledby="dive-bags-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">Deep dive 01</p>
+      <h2 class="block-title" id="dive-bags-h" data-split>Three bags, one rule</h2>
+      <p class="block-goal"><span class="block-goal-label">Goal</span> Survivors pick up logs, scrap, meat, tools, clothes and rotor blades. Players should see what they carry at a glance, and never lose room for resources because they’re carrying gear.</p>
+      
+      <div class="constraints"><p class="constraints-label">Constraints</p><ul class="chips"><li>PC, keyboard and mouse</li><li>Built on a tutorial’s inventory</li><li>Four teammates’ systems needed a simple way in</li><li>Each player’s inventory lives on their own networked player</li></ul></div>
+    </header>
+    <div class="block-body">
+<h3>How it works</h3>
+<ul class="list"><li>Three bags of 24 slots, each an 8 × 3 grid, 72 slots in total. Tab opens the inventory, tabs switch bags, and the crafting row sits inside the Items bag.</li><li>Every item declares a category, and the category picks the bag: Item goes to Items, Weapon to Weapons, Clothe to Clothes. E pickups, purchases and crafting results all follow that one rule; walk-over pickups always land in Items.</li><li>Adding items tops up existing stacks first, then fills empty slots, and hands back whatever didn’t fit; a walk-over pickup leaves that remainder on the ground.</li><li>Moving items: click a stack to hold it, Shift-click for half, the mouse wheel for any exact amount. Click an empty slot to place, a different item to swap, the same item to merge. Right-click cancels, and clicking outside the UI throws the held amount 5 m ahead as a pickup.</li></ul>
+<figure class="diagram" data-diagram>
+  <figcaption class="diagram-title">Where items go</figcaption>
+  <div class="diagram-scroll" data-lenis-prevent tabindex="0" aria-label="Where items go (scrolls sideways on small screens)">
+    <svg class="dg" viewBox="0 0 1060 520" style="min-width:763px" role="img" aria-labelledby="dg2-t dg2-d" preserveAspectRatio="xMidYMid meet">
+      <title id="dg2-t">Where items go</title>
+      <desc id="dg2-d">E pickups, merchant purchases and crafting results go through a category check into the Weapons, Clothes or Items bag; walk-over pickups always go to the Items bag. Building, the helicopter repair and the crafting row take items out of the Items bag.</desc>
+      <defs><marker id="dg2-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path class="dg-arrow" d="M0,0.8 L9.2,5 L0,9.2 z"/></marker></defs>
+      <g class="dg-groups"><g class="dg-group"><rect x="16" y="40" width="286" height="462" rx="18"/><text class="dg-group-label" x="32" y="64">Items come in</text></g><g class="dg-group"><rect x="800" y="196" width="248" height="306" rx="18"/><text class="dg-group-label" x="816" y="220">Items go out</text></g></g>
+      <g class="dg-edges"><g class="dg-edge" data-order="3.5"><path d="M249.4,120.0 C295.6,120.0 242.8,220.0 292.0,220.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="3.5"><path d="M252.6,220.0 C278.6,220.0 263.0,220.0 292.0,220.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="3.5"><path d="M244.2,320.0 C291.3,320.0 241.9,220.0 292.0,220.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="4.5"><path d="M495.0,220.0 C559.0,220.0 525.0,105.0 592.0,105.0" pathLength="1" marker-end="url(#dg2-arrow)"/><g class="dg-elabel"><rect x="519.2" y="130.2" width="58.6" height="24" rx="10"/><text x="548.5" y="147.2">Weapon</text></g></g><g class="dg-edge" data-order="5.5"><path d="M495.0,220.0 C537.0,220.0 547.0,220.0 592.0,220.0" pathLength="1" marker-end="url(#dg2-arrow)"/><g class="dg-elabel"><rect x="509.1" y="208.0" width="58.6" height="24" rx="10"/><text x="538.4" y="225.0">Clothe</text></g></g><g class="dg-edge" data-order="6.5"><path d="M495.0,220.0 C563.9,220.0 520.1,350.0 592.0,350.0" pathLength="1" marker-end="url(#dg2-arrow)"/><g class="dg-elabel"><rect x="525.4" y="296.0" width="44.4" height="24" rx="10"/><text x="547.6" y="313.0">Item</text></g></g><g class="dg-edge dg-edge--dashed" data-order="6.5"><path d="M248.4,432.0 C398.0,432.0 439.4,350.0 592.0,350.0" pathLength="1" marker-end="url(#dg2-arrow)"/><g class="dg-elabel"><rect x="389.8" y="379.0" width="58.6" height="24" rx="10"/><text x="419.1" y="396.0">always</text></g></g><g class="dg-edge" data-order="7.5"><path d="M765.0,350.0 C810.8,350.0 785.2,268.0 834.0,268.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="8.5"><path d="M765.0,350.0 C794.4,350.0 799.2,358.0 831.6,358.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="9.5"><path d="M765.0,350.0 C816.6,350.0 781.4,448.0 836.0,448.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g></g>
+      <g class="dg-nodes"><g class="dg-node dg-node--box" data-order="0" style="transform-origin:159px 120px"><rect class="dg-shape" x="68.55" y="91.5" width="180.9" height="57" rx="12"/><text class="dg-label" x="159" y="116.2">E pickups</text><text class="dg-sub" x="159" y="133.2">trees · tools · drops</text></g><g class="dg-node dg-node--box" data-order="1" style="transform-origin:159px 220px"><rect class="dg-shape" x="65.39999999999999" y="199.5" width="187.20000000000002" height="41" rx="12"/><text class="dg-label" x="159" y="224.2">Merchant purchases</text></g><g class="dg-node dg-node--box" data-order="2" style="transform-origin:159px 320px"><rect class="dg-shape" x="73.8" y="299.5" width="170.4" height="41" rx="12"/><text class="dg-label" x="159" y="324.2">Crafting results</text></g><g class="dg-node dg-node--box" data-order="3" style="transform-origin:159px 432px"><rect class="dg-shape" x="69.6" y="403.5" width="178.8" height="57" rx="12"/><text class="dg-label" x="159" y="428.2">Walk-over pickups</text><text class="dg-sub" x="159" y="445.2">and thrown items</text></g><g class="dg-node dg-node--diamond" data-order="4" style="transform-origin:395px 220px"><polygon class="dg-shape" points="395,172 495,220 395,268 295,220"/><text class="dg-label" x="395" y="224.2">Category?</text></g><g class="dg-node dg-node--box dg-node--accent" data-order="5" style="transform-origin:680px 105px"><rect class="dg-shape" x="595" y="76.5" width="170" height="57" rx="12"/><text class="dg-label" x="680" y="101.2">Weapons bag</text><text class="dg-sub" x="680" y="118.2">24 slots</text></g><g class="dg-node dg-node--box dg-node--accent" data-order="6" style="transform-origin:680px 220px"><rect class="dg-shape" x="595" y="191.5" width="170" height="57" rx="12"/><text class="dg-label" x="680" y="216.2">Clothes bag</text><text class="dg-sub" x="680" y="233.2">24 slots</text></g><g class="dg-node dg-node--box dg-node--accent" data-order="7" style="transform-origin:680px 350px"><rect class="dg-shape" x="595" y="321.5" width="170" height="57" rx="12"/><text class="dg-label" x="680" y="346.2">Items bag</text><text class="dg-sub" x="680" y="363.2">24 slots</text></g><g class="dg-node dg-node--box" data-order="8" style="transform-origin:924px 268px"><rect class="dg-shape" x="837" y="239.5" width="174" height="57" rx="12"/><text class="dg-label" x="924" y="264.2">Building</text><text class="dg-sub" x="924" y="281.2">HasItem + RemoveItem</text></g><g class="dg-node dg-node--box" data-order="9" style="transform-origin:924px 358px"><rect class="dg-shape" x="834.6" y="329.5" width="178.8" height="57" rx="12"/><text class="dg-label" x="924" y="354.2">Helicopter repair</text><text class="dg-sub" x="924" y="371.2">takes 1 part</text></g><g class="dg-node dg-node--box" data-order="10" style="transform-origin:924px 448px"><rect class="dg-shape" x="839" y="419.5" width="170" height="57" rx="12"/><text class="dg-label" x="924" y="444.2">Crafting row</text><text class="dg-sub" x="924" y="461.2">4 ingredients</text></g></g>
+    </svg>
+  </div>
+  
+  <p class="diagram-caption">One category per item decides where everything lands. The bags are 24 slots each; the Items bag is the one other systems take from.</p>
+  <details class="as-text"><summary>Read the diagram as text</summary><ul><li>E pickups → Category?</li><li>Merchant purchases → Category?</li><li>Crafting results → Category?</li><li>Category? → Weapons bag (Weapon)</li><li>Category? → Clothes bag (Clothe)</li><li>Category? → Items bag (Item)</li><li>Walk-over pickups → Items bag (always)</li><li>Items bag → Building</li><li>Items bag → Helicopter repair</li><li>Items bag → Crafting row</li></ul></details>
+</figure>
+<h3>One interface for the whole team</h3>
+<p>My teammates’ systems never touch my item assets. They talk to the inventory through three calls I wrote, using item names: the tutorial’s registry looks items up by name, so one string identifies an item everywhere and nobody needs shared references to my data.</p>
+<figure class="code"><pre data-lenis-prevent tabindex="0"><code class="lang-csharp">// Building a floor (a teammate&#39;s system) asks my inventory:
+if (inventory.HasItem(&quot;Wood&quot;, 6))
+    inventory.RemoveItem(&quot;Wood&quot;, 6);   // a wall costs 4
+
+// The helicopter repair takes the part it needs:
+inventory.RemoveItem(&quot;MainRotor&quot;, 1);
+
+// Pickups and animal drops add by name; the category picks the bag:
+inventory.AddItem(&quot;Meat&quot;, 1);</code></pre><figcaption>Simplified from the calls my teammates’ code made into the inventory.</figcaption></figure>
+<div class="decisions"><article class="decision"><h4>Three bags, not one grid</h4><p>Gear can’t crowd out resources: five axes and a full set of iron armour still leave all 24 resource slots free. And the category gives every other system one rule for where items go.</p><p class="decision-rejected"><span>Set aside</span> The tutorial’s single grid, where gear, helicopter parts and bulk materials fight for the same slots.</p></article><article class="decision"><h4>24 slots a bag</h4><p>Each bag holds 24 slots, an 8 × 3 grid: the number came with the tutorial setup, and I kept it. With 72 slots for 24 item types, space is rarely the limit; materials and money are.</p></article><article class="decision"><h4>Stack limits signal value</h4><p>Bulk materials stack high (iron scrap 30, meat and screws 20, wood 10), gear stacks to 5, and each helicopter part to 1, so finding one reads as its own milestone.</p></article><article class="decision"><h4>Items by name</h4><p>I built the team interface on the tutorial’s name lookup. One string identifies an item everywhere (“Wood”, “MainRotor”), so teammates hooked in without shared references, and the helicopter repair matches a part’s name to the mount it fills.</p></article></div>
+<h3>How it changed</h3>
+<ul class="list"><li>Extended the tutorial’s single bag with the Weapons and Clothes bags and category routing; the new bags reuse the Items bag’s add logic.</li><li>Moved slot input from button clicks to pointer events handled by each slot.</li><li>Built everything in my own test scene first, then moved it into the networked player so each player carries their own inventory.</li></ul>
+<figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/eco-rescue/item-icons-by-category-960.webp" srcset="/media/eco-rescue/item-icons-by-category-480.webp 480w, /media/eco-rescue/item-icons-by-category-960.webp 960w, /media/eco-rescue/item-icons-by-category-1378.webp 1378w" sizes="(min-width: 1100px) 760px, 100vw" width="1378" height="1074" alt="Twenty-three Eco Rescue item icons in tan slots, grouped as materials, cores, weapons and clothes, and helicopter parts, with the stack limit under each." loading="lazy" decoding="async"></div>
+  <figcaption>The item icons by category, with their stack limits. The icons aren’t my art.</figcaption>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="block block--dive" id="dive-crafting" data-section="dive-crafting" aria-labelledby="dive-crafting-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">Deep dive 02</p>
+      <h2 class="block-title" id="dive-crafting-h" data-split>Crafting from cores</h2>
+      <p class="block-goal"><span class="block-goal-label">Goal</span> Turn what players gather into what they need (clothes, tools, the parts to escape) with recipes a player can read at a glance and copy without guessing.</p>
+      
+      <div class="constraints"><p class="constraints-label">Constraints</p><ul class="chips"><li>The same inventory UI</li><li>Results must land in the right one of three bags</li><li>Recipes authored in the Inspector, by me</li><li>Ingredients are stacks with limits (stone 5, screws 20)</li></ul></div>
+    </header>
+    <div class="block-body">
+<h3>Five cores, two tiers</h3>
+<p>Instead of a long list of unique ingredients, the recipes are built from five “cores” plus raw materials. A Clothe Core and a Shirt Core with two Wood make a wooden shirt; swap the Wood for Stone and you get the iron one. Eight recipes come out of seven items, and the material you gathered decides the tier.</p>
+<ul class="eco-eq-list" aria-label="Four of the recipes, drawn as equations">
+<li class="eco-eq" aria-label="Clothe Core plus Shirt Core plus Wood plus Wood makes Wooden Shirt">
+  <span class="eco-eq-slot"><img src="/media/eco-rescue/item-clothe-core-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Clothe Core</span></span><span class="eco-eq-op" aria-hidden="true">+</span><span class="eco-eq-slot"><img src="/media/eco-rescue/item-shirt-core-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Shirt Core</span></span><span class="eco-eq-op" aria-hidden="true">+</span><span class="eco-eq-slot"><img src="/media/eco-rescue/item-wood-tutorial-icon-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Wood</span></span><span class="eco-eq-op" aria-hidden="true">+</span><span class="eco-eq-slot"><img src="/media/eco-rescue/item-wood-tutorial-icon-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Wood</span></span><span class="eco-eq-op" aria-hidden="true">=</span><span class="eco-eq-slot eco-eq-result"><img src="/media/eco-rescue/item-wooden-shirt-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Wooden Shirt</span></span><span class="eco-eq-note">Wooden tier</span>
+</li>
+<li class="eco-eq" aria-label="Clothe Core plus Shirt Core plus Stone plus Stone makes Iron Shirt">
+  <span class="eco-eq-slot"><img src="/media/eco-rescue/item-clothe-core-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Clothe Core</span></span><span class="eco-eq-op" aria-hidden="true">+</span><span class="eco-eq-slot"><img src="/media/eco-rescue/item-shirt-core-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Shirt Core</span></span><span class="eco-eq-op" aria-hidden="true">+</span><span class="eco-eq-slot"><img src="/media/eco-rescue/item-stone-tutorial-icon-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Stone</span></span><span class="eco-eq-op" aria-hidden="true">+</span><span class="eco-eq-slot"><img src="/media/eco-rescue/item-stone-tutorial-icon-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Stone</span></span><span class="eco-eq-op" aria-hidden="true">=</span><span class="eco-eq-slot eco-eq-result"><img src="/media/eco-rescue/item-iron-shirt-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Iron Shirt</span></span><span class="eco-eq-note">Swap the wood for stone: iron tier</span>
+</li>
+<li class="eco-eq" aria-label="Weapon Core plus Stone plus Wood plus Wood makes Axe">
+  <span class="eco-eq-slot"><img src="/media/eco-rescue/item-weapon-core-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Weapon Core</span></span><span class="eco-eq-op" aria-hidden="true">+</span><span class="eco-eq-slot"><img src="/media/eco-rescue/item-stone-tutorial-icon-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Stone</span></span><span class="eco-eq-op" aria-hidden="true">+</span><span class="eco-eq-slot"><img src="/media/eco-rescue/item-wood-tutorial-icon-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Wood</span></span><span class="eco-eq-op" aria-hidden="true">+</span><span class="eco-eq-slot"><img src="/media/eco-rescue/item-wood-tutorial-icon-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Wood</span></span><span class="eco-eq-op" aria-hidden="true">=</span><span class="eco-eq-slot eco-eq-result"><img src="/media/eco-rescue/item-axe-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Axe</span></span><span class="eco-eq-note">A weapon from the same pattern</span>
+</li>
+<li class="eco-eq" aria-label="5 Screw plus 10 Iron Scrap plus 5 Stone plus Shoe Core makes Main Rotor">
+  <span class="eco-eq-slot"><img src="/media/eco-rescue/item-screw-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">5 × Screw</span></span><span class="eco-eq-op" aria-hidden="true">+</span><span class="eco-eq-slot"><img src="/media/eco-rescue/item-iron-scrap-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">10 × Iron Scrap</span></span><span class="eco-eq-op" aria-hidden="true">+</span><span class="eco-eq-slot"><img src="/media/eco-rescue/item-stone-tutorial-icon-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">5 × Stone</span></span><span class="eco-eq-op" aria-hidden="true">+</span><span class="eco-eq-slot"><img src="/media/eco-rescue/item-shoe-core-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Shoe Core</span></span><span class="eco-eq-op" aria-hidden="true">=</span><span class="eco-eq-slot eco-eq-result"><img src="/media/eco-rescue/item-main-rotor-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="eco-eq-name">Main Rotor</span></span><span class="eco-eq-note">The way home: bulk amounts in single slots</span>
+</li>
+</ul>
+<p class="eco-eq-credit">The item icons aren’t my art.</p>
+<h3>Exact and ordered, on purpose</h3>
+<p>The crafting row has four slots and a result slot. Press the arrow and the slots are read left to right as name and amount, then compared with the recipe list. A match previews the result; a miss sends the ingredients back to the bag. Craft clears the row and sends the result to its bag by category.</p>
+<figure class="diagram" data-diagram>
+  <figcaption class="diagram-title">One craft, step by step</figcaption>
+  <div class="diagram-scroll" data-lenis-prevent tabindex="0" aria-label="One craft, step by step (scrolls sideways on small screens)">
+    <svg class="dg" viewBox="0 0 1180 360" style="min-width:850px" role="img" aria-labelledby="dg3-t dg3-d" preserveAspectRatio="xMidYMid meet">
+      <title id="dg3-t">One craft, step by step</title>
+      <desc id="dg3-d">Drag up to four ingredients into the row and press the arrow; the slots are read left to right. If they match one of 11 recipes, the result appears and Craft sends it to its bag; if not, the ingredients go back to the Items bag.</desc>
+      <defs><marker id="dg3-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path class="dg-arrow" d="M0,0.8 L9.2,5 L0,9.2 z"/></marker></defs>
+      <g class="dg-groups"></g>
+      <g class="dg-edges"><g class="dg-edge" data-order="0.5"><path d="M215.8,180.0 C241.8,180.0 202.2,180.0 231.2,180.0" pathLength="1" marker-end="url(#dg3-arrow)"/></g><g class="dg-edge" data-order="1.5"><path d="M435.8,180.0 C461.8,180.0 433.0,180.0 462.0,180.0" pathLength="1" marker-end="url(#dg3-arrow)"/></g><g class="dg-edge" data-order="2.5"><path d="M665.0,180.0 C714.4,180.0 671.6,80.0 724.0,80.0" pathLength="1" marker-end="url(#dg3-arrow)"/><g class="dg-elabel"><rect x="674.7" y="118.0" width="37.3" height="24" rx="10"/><text x="693.4" y="135.0">yes</text></g></g><g class="dg-edge" data-order="4.5"><path d="M665.0,180.0 C713.7,180.0 659.5,285.0 711.2,285.0" pathLength="1" marker-end="url(#dg3-arrow)"/><g class="dg-elabel"><rect x="671.9" y="220.5" width="30.2" height="24" rx="10"/><text x="687.0" y="237.5">no</text></g></g><g class="dg-edge" data-order="3.5"><path d="M897.0,80.0 C931.0,80.0 938.0,80.0 975.0,80.0" pathLength="1" marker-end="url(#dg3-arrow)"/><g class="dg-elabel"><rect x="909.1" y="68.0" width="51.5" height="24" rx="10"/><text x="934.9" y="85.0">Craft</text></g></g></g>
+      <g class="dg-nodes"><g class="dg-node dg-node--box" data-order="0" style="transform-origin:115px 180px"><rect class="dg-shape" x="14.199999999999989" y="151.5" width="201.60000000000002" height="57" rx="12"/><text class="dg-label" x="115" y="176.2">Drag up to 4</text><text class="dg-sub" x="115" y="193.2">ingredients into the row</text><g class="dg-step"><circle cx="16.19999999999999" cy="153.5" r="13"/><text x="16.19999999999999" y="158">1</text></g></g><g class="dg-node dg-node--box" data-order="1" style="transform-origin:335px 180px"><rect class="dg-shape" x="234.2" y="151.5" width="201.60000000000002" height="57" rx="12"/><text class="dg-label" x="335" y="176.2">Press the arrow</text><text class="dg-sub" x="335" y="193.2">slots read left to right</text><g class="dg-step"><circle cx="236.2" cy="153.5" r="13"/><text x="236.2" y="158">2</text></g></g><g class="dg-node dg-node--diamond" data-order="2" style="transform-origin:565px 180px"><polygon class="dg-shape" points="565,132 665,180 565,228 465,180"/><text class="dg-label" x="565" y="174.7">Matches one</text><text class="dg-label" x="565" y="193.7">of 11 recipes?</text></g><g class="dg-node dg-node--box dg-node--accent" data-order="3" style="transform-origin:812px 80px"><rect class="dg-shape" x="727" y="51.5" width="170" height="57" rx="12"/><text class="dg-label" x="812" y="76.2">Result appears</text><text class="dg-sub" x="812" y="93.2">preview ×1</text></g><g class="dg-node dg-node--box" data-order="4" style="transform-origin:1068px 80px"><rect class="dg-shape" x="978" y="51.5" width="180" height="57" rx="12"/><text class="dg-label" x="1068" y="76.2">Row clears</text><text class="dg-sub" x="1068" y="93.2">result goes to its bag</text></g><g class="dg-node dg-node--box" data-order="5" style="transform-origin:812px 285px"><rect class="dg-shape" x="714.2" y="256.5" width="195.6" height="57" rx="12"/><text class="dg-label" x="812" y="281.2">Ingredients go back</text><text class="dg-sub" x="812" y="298.2">to the Items bag</text></g></g>
+    </svg>
+  </div>
+  
+  
+  <details class="as-text"><summary>Read the diagram as text</summary><ul><li>Drag up to 4 → Press the arrow</li><li>Press the arrow → Matches one of 11 recipes?</li><li>Matches one of 11 recipes? → Result appears (yes)</li><li>Matches one of 11 recipes? → Ingredients go back (no)</li><li>Result appears → Row clears (Craft)</li></ul></details>
+</figure>
+<figure class="table table--compact">
+  <figcaption class="table-title">All 11 recipes, slot by slot</figcaption>
+  <div class="table-wrap" data-lenis-prevent tabindex="0"><table><thead><tr><th scope="col">#</th><th scope="col">Slot 1</th><th scope="col">Slot 2</th><th scope="col">Slot 3</th><th scope="col">Slot 4</th><th scope="col">Result → bag</th></tr></thead><tbody><tr><th scope="row">1</th><td>Clothe Core</td><td>Shirt Core</td><td>Wood</td><td>Wood</td><td>Wooden Shirt → Clothes</td></tr><tr><th scope="row">2</th><td>Clothe Core</td><td>Shirt Core</td><td>Stone</td><td>Stone</td><td>Iron Shirt → Clothes</td></tr><tr><th scope="row">3</th><td>Clothe Core</td><td>Shoe Core</td><td>Wood</td><td>Wood</td><td>Wooden Shoes → Clothes</td></tr><tr><th scope="row">4</th><td>Clothe Core</td><td>Shoe Core</td><td>Stone</td><td>Stone</td><td>Iron Shoes → Clothes</td></tr><tr><th scope="row">5</th><td>Clothe Core</td><td>Pants Core</td><td>Wood</td><td>Wood</td><td>Wooden Pants → Clothes</td></tr><tr><th scope="row">6</th><td>Clothe Core</td><td>Pants Core</td><td>Stone</td><td>Stone</td><td>Iron Pants → Clothes</td></tr><tr><th scope="row">7</th><td>Weapon Core</td><td>Stone</td><td>Wood</td><td>Wood</td><td>Axe → Weapons</td></tr><tr><th scope="row">8</th><td>Weapon Core</td><td>Shoe Core</td><td>Wood</td><td>Wood</td><td>Bow and arrow → Weapons</td></tr><tr class="is-hl"><th scope="row">9</th><td>Screw ×5</td><td>Iron Scrap ×10</td><td>Stone ×5</td><td>Shoe Core</td><td>Main Rotor → Items</td></tr><tr class="is-hl"><th scope="row">10</th><td>Screw ×2</td><td>Iron Scrap ×5</td><td>Stone</td><td>Shoe Core</td><td>Tail Rotor → Items</td></tr><tr class="is-hl"><th scope="row">11</th><td>Screw ×20</td><td>Iron Scrap ×20</td><td>Door Handles</td><td>Stone ×5</td><td>Helicopter door → Items</td></tr></tbody></table></div>
+  <p class="table-source">From the recipe lists on the networked player. One of each unless marked; the highlighted rows are the helicopter recipes.</p>
+</figure>
+<section class="demo" data-demo="eco-craft" aria-label="Craft it">
+  <header class="demo-head"><p class="demo-kicker">Play the system</p><h3 class="demo-title">Craft it</h3><p class="demo-intro">My crafting row, shop and money, rebuilt for the browser with the real recipes, prices and stock. Fill the row in order, check it, craft, and buy what’s missing.</p></header>
+  <div class="demo-stage" data-demo-stage><div class="demo-fallback"><p>Interactive demo: three bags, the four-slot crafting row and the merchant shop. It needs JavaScript.</p></div></div>
+</section>
+<div class="decisions"><article class="decision"><h4>Cores as shared ingredients</h4><p>Five cores and two raw materials produce eight recipes. New gear needs one new core or material, not a new tree of ingredients.</p></article><article class="decision"><h4>Exact, ordered recipes</h4><p>Each recipe is one line in the Inspector and one string comparison in code: quick to add, easy to test, and the recipe sheet shows the exact layout to copy. The trade-off: no discovery by experimenting.</p></article><article class="decision"><h4>Two routes home</h4><p>Helicopter parts drop from animals (luck), and I gave three of the four a recipe from screws, scrap and stone (planning), so finding them isn’t only down to luck.</p></article></div>
+<aside class="callout callout--rule"><p class="callout-label">The tight resource</p><div class="callout-body"><p>Stone only comes in the starting kit, which carries 5, so a fresh player can craft at most two iron pieces, and the main rotor alone wants all five. More iron gear means buying it at 500, which ties crafting to the shop.</p></div></aside>
+<div class="split split--wide-a split--center"><div class="split-a"><h3>Heavier recipes for the way home</h3>
+<p>When the helicopter goal arrived, I added three recipes in bulk amounts: the main rotor takes 5 screws, 10 iron scrap, 5 stone and a Shoe Core; the tail rotor 2 screws, 5 scrap, 1 stone and a Shoe Core; a door 20 screws, 20 scrap, door handles and 5 stone. The mouse-wheel split is how a player puts exactly 10 scrap into one slot.</p>
+<p>The recipe list grew from 8 in my first UI to 11 on the networked player. The “?” button opens the recipe sheet: the first eight recipes as icon equations.</p></div><div class="split-b"><figure class="media media--half" data-zoom>
+  <div class="media-frame"><img src="/media/eco-rescue/crafting-recipe-sheet-500.webp" srcset="/media/eco-rescue/crafting-recipe-sheet-480.webp 480w, /media/eco-rescue/crafting-recipe-sheet-500.webp 500w" sizes="(min-width: 900px) 46vw, 100vw" width="500" height="500" alt="The in-game recipe sheet: eight rows of item icons joined by plus and equals signs, each ending in a crafted item." loading="lazy" decoding="async"></div>
+  <figcaption>The in-game recipe sheet. The layout is mine; the icons aren’t my art.</figcaption>
+</figure></div></div>
+    </div>
+  </div>
+</section>
+<section class="breather" id="one-line" data-section="one-line">
+  <div class="breather-inner">
+    <p class="breather-kicker">The economy in one line</p>
+    <p class="breather-text" data-split>Hunt, earn, buy what’s missing, craft the rest.</p>
+    
+    
+  </div>
+</section>
+<section class="block block--dive" id="dive-shop" data-section="dive-shop" aria-labelledby="dive-shop-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">Deep dive 03</p>
+      <h2 class="block-title" id="dive-shop-h" data-split>A shop that saves time, not money</h2>
+      <p class="block-goal"><span class="block-goal-label">Goal</span> Make hunting pay twice, in items and in money, and let players trade money for time without making the shop the best way forward.</p>
+      
+      <div class="constraints"><p class="constraints-label">Constraints</p><ul class="chips"><li>One merchant in the world</li><li>Every player has their own wallet and shop stock</li><li>Money is one number per player</li><li>Teammates own the animals and the looting, which call my bank</li></ul></div>
+    </header>
+    <div class="block-body">
+<h3>How it works</h3>
+<ul class="list"><li>The merchant and a potion-seller cart stand together on the island. Walk into range and “Open Shop” appears; E opens it; walking away closes every panel.</li><li>12 slots: 8 stocked, 4 empty and dimmed. Click a slot to open its buy panel. If you have the money, it’s taken, the item goes to its bag, and the stock drops by one until the slot empties.</li><li>Money comes from one place. Everyone starts with 1,500, and looting a dead animal pays +200 per loot point; a rabbit has four, so it’s worth +800.</li><li>Money goes to one place: the shop. No selling, no upkeep, no fees.</li></ul>
+<figure class="diagram" data-diagram>
+  <figcaption class="diagram-title">Where money comes from, and where it goes</figcaption>
+  <div class="diagram-scroll" data-lenis-prevent tabindex="0" aria-label="Where money comes from, and where it goes (scrolls sideways on small screens)">
+    <svg class="dg" viewBox="0 0 1000 430" style="min-width:720px" role="img" aria-labelledby="dg4-t dg4-d" preserveAspectRatio="xMidYMid meet">
+      <title id="dg4-t">Where money comes from, and where it goes</title>
+      <desc id="dg4-d">The starting balance of 1,500 and looting animals at +200 per loot point flow into each player’s bank, which only flows out to the shop: axe and bow at 1,000, iron armour at 500, clothe and weapon cores at 250 and iron scrap at 200. There is no selling and no upkeep.</desc>
+      <defs><marker id="dg4-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path class="dg-arrow" d="M0,0.8 L9.2,5 L0,9.2 z"/></marker></defs>
+      <g class="dg-groups"></g>
+      <g class="dg-edges"><g class="dg-edge" data-order="1.5"><path d="M235.2,120.0 C312.2,120.0 312.0,210.0 392.0,210.0" pathLength="1" marker-end="url(#dg4-arrow)"/></g><g class="dg-edge" data-order="1.5"><path d="M247.4,300.0 C320.0,300.0 316.4,210.0 392.0,210.0" pathLength="1" marker-end="url(#dg4-arrow)"/></g><g class="dg-edge" data-order="2.5"><path d="M545.0,210.0 C645.4,210.0 626.3,62.0 729.6,62.0" pathLength="1" marker-end="url(#dg4-arrow)"/></g><g class="dg-edge" data-order="3.5"><path d="M545.0,210.0 C617.7,210.0 632.5,162.0 708.2,162.0" pathLength="1" marker-end="url(#dg4-arrow)"/></g><g class="dg-edge" data-order="4.5"><path d="M545.0,210.0 C624.9,210.0 642.1,262.0 725.0,262.0" pathLength="1" marker-end="url(#dg4-arrow)"/></g><g class="dg-edge" data-order="5.5"><path d="M545.0,210.0 C650.5,210.0 633.5,362.0 742.0,362.0" pathLength="1" marker-end="url(#dg4-arrow)"/></g><g class="dg-edge dg-edge--dashed" data-order="6.5"><path d="M470.0,359.5 C470.0,328.2 470.0,322.3 470.0,288.0" pathLength="1" marker-end="url(#dg4-arrow)"/></g></g>
+      <g class="dg-nodes"><g class="dg-node dg-node--box" data-order="0" style="transform-origin:150px 120px"><rect class="dg-shape" x="64.8" y="91.5" width="170.4" height="57" rx="12"/><text class="dg-label" x="150" y="116.2">Starting balance</text><text class="dg-sub" x="150" y="133.2">1,500</text></g><g class="dg-node dg-node--box" data-order="1" style="transform-origin:150px 300px"><rect class="dg-shape" x="52.64999999999999" y="263.5" width="194.70000000000002" height="73" rx="12"/><text class="dg-label" x="150" y="288.2">Loot a dead animal</text><text class="dg-sub" x="150" y="305.2">+200 per loot point</text><text class="dg-sub" x="150" y="321.2">rabbit: 4 points = +800</text></g><g class="dg-node dg-node--circle dg-node--accent" data-order="2" style="transform-origin:470px 210px"><circle class="dg-shape" cx="470" cy="210" r="75"/><text class="dg-label" x="470" y="206.2">Bank</text><text class="dg-sub" x="470" y="223.2">one per player</text></g><g class="dg-node dg-node--box" data-order="3" style="transform-origin:830px 62px"><rect class="dg-shape" x="732.65" y="33.5" width="194.70000000000002" height="57" rx="12"/><text class="dg-label" x="830" y="58.2">Axe · Bow</text><text class="dg-sub" x="830" y="75.2">1,000 each · 5 in stock</text></g><g class="dg-node dg-node--box" data-order="4" style="transform-origin:830px 162px"><rect class="dg-shape" x="711.2" y="133.5" width="237.60000000000002" height="57" rx="12"/><text class="dg-label" x="830" y="158.2">Iron shirt, pants, shoes</text><text class="dg-sub" x="830" y="175.2">500 each · 5 in stock</text></g><g class="dg-node dg-node--box" data-order="5" style="transform-origin:830px 262px"><rect class="dg-shape" x="728" y="233.5" width="204" height="57" rx="12"/><text class="dg-label" x="830" y="258.2">Clothe &amp; Weapon Core</text><text class="dg-sub" x="830" y="275.2">250 each · 5 in stock</text></g><g class="dg-node dg-node--box" data-order="6" style="transform-origin:830px 362px"><rect class="dg-shape" x="745" y="333.5" width="170" height="57" rx="12"/><text class="dg-label" x="830" y="358.2">Iron Scrap</text><text class="dg-sub" x="830" y="375.2">200 · 10 in stock</text></g><g class="dg-node dg-node--box dg-node--soft" data-order="7" style="transform-origin:470px 380px"><rect class="dg-shape" x="359.6" y="359.5" width="220.8" height="41" rx="12"/><text class="dg-label" x="470" y="384.2">No selling · no upkeep</text></g></g>
+    </svg>
+  </div>
+  
+  
+  <details class="as-text"><summary>Read the diagram as text</summary><ul><li>Starting balance → Bank</li><li>Loot a dead animal → Bank</li><li>Bank → Axe · Bow</li><li>Bank → Iron shirt, pants, shoes</li><li>Bank → Clothe &amp; Weapon Core</li><li>Bank → Iron Scrap</li><li>No selling · no upkeep → Bank</li></ul></details>
+</figure>
+<figure class="table table--compact">
+  <figcaption class="table-title">The merchant’s stock</figcaption>
+  <div class="table-wrap" data-lenis-prevent tabindex="0"><table><thead><tr><th scope="col">Item</th><th scope="col">Price</th><th scope="col">Stock</th><th scope="col">Stock value</th><th scope="col">In rabbits (800 each)</th></tr></thead><tbody><tr><th scope="row">Axe</th><td>1,000</td><td>5</td><td>5,000</td><td>1.25</td></tr><tr><th scope="row">Bow and arrow</th><td>1,000</td><td>5</td><td>5,000</td><td>1.25</td></tr><tr><th scope="row">Iron Shirt</th><td>500</td><td>5</td><td>2,500</td><td>0.625</td></tr><tr><th scope="row">Iron Pants</th><td>500</td><td>5</td><td>2,500</td><td>0.625</td></tr><tr><th scope="row">Iron Shoes</th><td>500</td><td>5</td><td>2,500</td><td>0.625</td></tr><tr><th scope="row">Clothe Core</th><td>250</td><td>5</td><td>1,250</td><td>0.31</td></tr><tr><th scope="row">Weapon Core</th><td>250</td><td>5</td><td>1,250</td><td>0.31</td></tr><tr><th scope="row">Iron Scrap</th><td>200</td><td>10</td><td>2,000</td><td>0.25</td></tr><tr class="is-hl"><th scope="row">Everything</th><td></td><td>45</td><td>22,000</td><td>27.5</td></tr></tbody></table></div>
+  <p class="table-source">From the shop slots on the networked player; the last column is computed. Four more slots stay empty.</p>
+</figure>
+<h3>Crafting always wins on price</h3>
+<p>I priced the shop so crafting is always cheaper. An axe is 1,000 at the merchant, or a 250 Weapon Core plus a stone and two wood. Iron armour is 500, or a 250 Clothe Core plus materials. Buying is how you save time, not how you progress.</p>
+<figure class="table table--compact">
+  <figcaption class="table-title">Buy or craft?</figcaption>
+  <div class="table-wrap" data-lenis-prevent tabindex="0"><table><thead><tr><th scope="col">Item</th><th scope="col">Buy</th><th scope="col">Craft from</th><th scope="col">Money, if you buy the core</th><th scope="col">Saving</th></tr></thead><tbody><tr><th scope="row">Axe</th><td>1,000</td><td>Weapon Core + Stone + 2 Wood</td><td>250</td><td class="is-hl">75%</td></tr><tr><th scope="row">Bow and arrow</th><td>1,000</td><td>Weapon Core + Shoe Core + 2 Wood</td><td>250</td><td class="is-hl">75%</td></tr><tr><th scope="row">Iron Shirt, Pants or Shoes</th><td>500</td><td>Clothe Core + piece core + 2 Stone</td><td>250</td><td class="is-hl">50%</td></tr></tbody></table></div>
+  <p class="table-source">Shirt, pants and shoe cores, stone and wood aren’t sold: they come from the starting kit or from gathering.</p>
+</figure>
+<div class="decisions"><article class="decision"><h4>A merchant you walk to, not a menu</h4><p>Trading is a place on the map, and it uses the same E-to-interact as looting and pickups.</p></article><article class="decision"><h4>Limited stock</h4><p>Five of each, ten of scrap: 45 units worth 22,000, about 27.5 rabbits. The merchant fills gaps; it can’t replace the island.</p></article><article class="decision"><h4>One money source, no selling</h4><p>The loop reads in one line: hunt, earn, buy what’s missing, craft the rest.</p></article><article class="decision"><h4>One number to tune</h4><p>Every loot point pays a flat +200. An animal pays more by having more loot points.</p></article></div>
+<ul class="stats"><li class="stat"><span class="stat-value" data-count>1,500</span><span class="stat-label">starting money</span></li><li class="stat"><span class="stat-value" data-count>+800</span><span class="stat-label">for a rabbit: 4 loot points × 200</span></li><li class="stat"><span class="stat-value" data-count>22,000</span><span class="stat-label">to empty the whole shop, about 27.5 rabbits</span></li></ul>
+<p>I built and wired the whole chain in my test scene first (merchant, shop, twelve buy panels, bank), then moved it into the networked player with the same items, prices and stock.</p>
+    </div>
+  </div>
+</section>
+<section class="block" id="added-up" data-section="added-up" aria-labelledby="added-up-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">The interface</p>
+      <h2 class="block-title" id="added-up-h" data-split>What it added up to</h2>
+      
+      <p class="block-intro">The finished systems live in the networked player: 72 slots across three bags, 24 item types, 11 recipes and an eight-item shop. They’re also the interface my teammates built on.</p>
+      
+    </header>
+    <div class="block-body">
+<ul class="cards cards--3 eco-hooks"><li class="card"><p class="card-meta">A teammate’s system</p><h4 class="card-title">Building</h4><div class="card-body"><p>Checks for wood and spends it through my inventory: 6 per floor, 4 per wall.</p></div><p class="card-foot">HasItem · RemoveItem</p></li><li class="card"><p class="card-meta">A teammate’s system</p><h4 class="card-title">Helicopter repair</h4><div class="card-body"><p>Within 20 m of the helicopter, press P: the matching part leaves your bag, and the install counts for every player.</p></div><p class="card-foot">RemoveItem</p></li><li class="card"><p class="card-meta">Teammates’ systems</p><h4 class="card-title">Animal drops & pickups</h4><div class="card-body"><p>Every looted animal drops four items, each a random pick of meat or one of the four helicopter parts, and they land in the right bag by category.</p></div><p class="card-foot">AddItem</p></li></ul>
+<ul class="stats"><li class="stat"><span class="stat-value" data-count>4</span><span class="stat-label">drops per looted animal, 20% chance each of meat or a given part</span></li><li class="stat"><span class="stat-value" data-count>≈ 10.4</span><span class="stat-label">drops, on average, to see all four helicopter parts (about 3 animals)</span></li><li class="stat"><span class="stat-value" data-count>492</span><span class="stat-label">choppable trees on the island, each dropping wood</span></li></ul>
+<p class="note">Computed from the drop table: each drop is one of five things at 20% each, and an animal gives four drops.</p>
+    </div>
+  </div>
+</section>
+  <section class="case-end" aria-label="Next project">
+    <a class="case-next" href="/work/shadow-links/" data-world-target="shadow-links">
+      <span class="case-next-label">Roll to the next world</span>
+      <span class="case-next-title" data-font="shadow-links">Shadow Links</span>
+      <span class="case-next-pitch">Top-down 4v1 horror: four Survivors are the only light, one Killer owns the dark.</span>
+      <span class="case-next-arrow" aria-hidden="true">→</span>
+    </a>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-cta">Want to talk design? <a href="mailto:jebri.oussama.formal@gmail.com" class="footer-email">jebri.oussama.formal@gmail.com</a></p>
+    <p class="footer-meta"><span>© Oussama Jebri</span><a href="https://www.linkedin.com/in/jebri-oussama-86080621b/" rel="me noopener" target="_blank">LinkedIn</a><a href="/credits/">Credits</a><span>Last updated November 2026</span></p>
+  </div>
+</footer>
+<div class="hud" id="hud" aria-hidden="true"></div>
+<div class="transition-layer" id="transition-layer" aria-hidden="true"></div>
+<div class="sr-only" id="announcer" aria-live="polite"></div>
+<script type="application/json" id="site-data">{"projects":[{"slug":"cleaning-simulator-vr","title":"Cleaning Simulator VR","url":"/work/cleaning-simulator-vr/","index":0,"pitch":"Run a VR cleaning business across 20 jobs, from a living-room floor to a Moon base.","short":"Cleaning Simulator"},{"slug":"work-at-heights","title":"Work at Heights","url":"/work/work-at-heights/","index":1,"pitch":"VR fall-protection training where an on-device AI checks the hazards you photograph.","short":"Work at Heights"},{"slug":"dafoor","title":"Dafoor","url":"/work/dafoor/","index":2,"pitch":"Mobile quiz battles: ten 15-second questions where speed and difficulty set the score.","short":"Dafoor"},{"slug":"eco-rescue","title":"Eco Rescue","url":"/work/eco-rescue/","index":3,"pitch":"Crash-land on a volcanic island, survive with friends, and rebuild a helicopter to escape.","short":"Eco Rescue"},{"slug":"shadow-links","title":"Shadow Links","url":"/work/shadow-links/","index":4,"pitch":"Top-down 4v1 horror: four Survivors are the only light, one Killer owns the dark.","short":"Shadow Links"}],"email":"jebri.oussama.formal@gmail.com"}</script>
+<script type="module" src="/assets/main-DOcWPvcg.js"></script>
+</body>
+</html>

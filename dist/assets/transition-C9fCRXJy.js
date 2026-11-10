@@ -1,0 +1,28 @@
+var e={caution:`CAUTION <i></i> KEEP OUT <i></i> CAUTION <i></i> DO NOT CROSS <i></i> `,keep:`KEEP OUT <i></i> WORK AT HEIGHT <i></i> KEEP OUT <i></i> HARD HAT AREA <i></i> `},t=[-15,10,-6,17,-11,5,-18,12,-8],n=null;function r(e){let t=String(e||`Work at Heights`).toUpperCase().split(` `),n=Math.ceil(t.length/2),r=t.slice(0,n).join(` `),i=t.slice(n).join(` `);return`<svg class="wah-tx-forklift" viewBox="0 0 720 300" aria-hidden="true">
+  <g class="wah-tx-fl-load">
+    <rect x="404" y="226" width="300" height="9" rx="2" fill="#8f6436"/>
+    <rect x="410" y="236" width="18" height="10" fill="#7a5530"/><rect x="545" y="236" width="18" height="10" fill="#7a5530"/><rect x="680" y="236" width="18" height="10" fill="#7a5530"/>
+    <rect x="404" y="96" width="300" height="130" rx="6" fill="#fdf8f0" stroke="#2b2b33" stroke-width="4"/>
+    <rect x="410" y="102" width="288" height="12" fill="url(#wahTxStripes)"/>
+    <rect x="410" y="208" width="288" height="12" fill="url(#wahTxStripes)"/>
+    <text x="554" y="${i?158:178}" text-anchor="middle" class="wah-tx-sign">${r}</text>
+    ${i?`<text x="554" y="200" text-anchor="middle" class="wah-tx-sign">${i}</text>`:``}
+  </g>
+  <defs><pattern id="wahTxStripes" width="20" height="12" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><rect width="10" height="12" fill="#f5c21b"/><rect x="10" width="10" height="12" fill="#1d1d22"/></pattern></defs>
+  <rect x="392" y="40" width="9" height="212" rx="2" fill="#3a3d45"/><rect x="378" y="40" width="9" height="212" rx="2" fill="#4a4e57"/>
+  <rect x="396" y="246" width="128" height="7" rx="2" fill="#2b2b33"/>
+  <path d="M58 236 L58 170 Q58 150 78 150 L120 150 L120 236 Z" fill="#3a3d45"/>
+  <path d="M110 236 L110 176 Q110 168 118 168 L360 168 Q372 168 372 180 L372 236 Z" fill="#f08229"/>
+  <rect x="110" y="196" width="262" height="8" fill="#e5701a"/>
+  <path d="M168 168 L176 62 M330 168 L322 62" stroke="#2b2b33" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <rect x="160" y="52" width="178" height="12" rx="4" fill="#2b2b33"/>
+  <path d="M190 64 L190 70 M220 64 L220 70 M250 64 L250 70 M280 64 L280 70 M310 64 L310 70" stroke="#2b2b33" stroke-width="3"/>
+  <circle class="wah-tx-beacon-glow" cx="250" cy="44" r="22" fill="#ffb347"/>
+  <path d="M240 52 Q240 34 250 34 Q260 34 260 52 Z" fill="#ffae3a"/>
+  <rect x="196" y="128" width="40" height="40" rx="8" fill="#f2722a"/><rect x="196" y="140" width="40" height="5" fill="#f4f1e6"/>
+  <circle cx="218" cy="112" r="13" fill="#b07a58"/><path d="M203 110 Q203 94 218 94 Q233 94 233 110 Z" fill="#f6c42c"/><rect x="200" y="108" width="36" height="4" rx="2" fill="#f6c42c"/>
+  <path d="M236 150 L300 150 L310 168 L236 168 Z" fill="#2b2b33"/>
+  <g class="wah-tx-wheel"><circle cx="150" cy="240" r="34" fill="#26262b"/><circle cx="150" cy="240" r="14" fill="#9aa0a6"/><rect x="146" y="210" width="8" height="12" fill="#3d3d44"/><rect x="146" y="258" width="8" height="12" fill="#3d3d44"/></g>
+  <g class="wah-tx-wheel"><circle cx="330" cy="236" r="38" fill="#26262b"/><circle cx="330" cy="236" r="16" fill="#9aa0a6"/><rect x="326" y="202" width="8" height="12" fill="#3d3d44"/><rect x="326" y="258" width="8" height="12" fill="#3d3d44"/></g>
+  <ellipse cx="300" cy="282" rx="300" ry="9" fill="rgba(43,43,51,0.18)"/>
+</svg>`}function i(e){e?.sound?.custom((e,t)=>{let n=e.currentTime+.02;[0,.22].forEach(r=>{let i=e.createOscillator(),a=e.createGain();i.type=`square`,i.frequency.value=1150,a.gain.setValueAtTime(1e-4,n+r),a.gain.exponentialRampToValueAtTime(.07,n+r+.01),a.gain.setValueAtTime(.07,n+r+.11),a.gain.exponentialRampToValueAtTime(1e-4,n+r+.14),i.connect(a).connect(t),i.start(n+r),i.stop(n+r+.16)})})}async function a(a){let{gsap:o,layer:s}=a;n?.remove(),n=document.createElement(`div`),n.className=`wah-tx`;let c=window.innerWidth,l=window.innerHeight>c?7:8,u=`<div class="wah-tx-ground"><div class="wah-tx-grid"></div></div>`;for(let t=0;t<l;t++){let n=t%3==1?`keep`:`caution`,r=e[n].repeat(4),i=22+t*37%56;u+=`<div class="wah-tx-tape wah-tx-tape--${n}" data-i="${t}" style="--split:${i}%"><div class="wah-tx-half wah-tx-l"><span>${r}</span></div><div class="wah-tx-half wah-tx-r"><span>${r}</span></div></div>`}u+=r(a.toTitle),n.innerHTML=u,s.appendChild(n);let d=[...n.querySelectorAll(`.wah-tx-tape`)],f=n.querySelector(`.wah-tx-ground`),p=n.querySelector(`.wah-tx-forklift`);d.forEach((e,n)=>{o.set(e,{top:`${(n+.5)/l*100}%`,xPercent:-50,yPercent:-50,rotation:t[n%t.length],x:(n%2?1:-1)*c*1.25})});let m=p.getBoundingClientRect().width||Math.min(c*.72,760);o.set(p,{x:-m-40});let h=o.timeline();h.to(d,{x:0,duration:.5,ease:`power4.out`,stagger:{each:.045,from:`random`}},0),h.fromTo(d,{rotation:e=>t[e%t.length]*1.6},{rotation:e=>t[e%t.length],duration:.7,ease:`elastic.out(1, 0.45)`,stagger:{each:.045,from:`random`}},.05),h.fromTo(f,{clipPath:`inset(0 0 100% 0)`},{clipPath:`inset(0 0 0% 0)`,duration:.42,ease:`power2.inOut`},.24),h.to(p,{x:(c-m)/2,duration:.62,ease:`power3.out`,onStart:()=>i(a.app)},.3),await h}async function o(e){let{gsap:t}=e;if(!n)return;let r=window.innerWidth,i=window.innerHeight,a=[...n.querySelectorAll(`.wah-tx-l`)],o=[...n.querySelectorAll(`.wah-tx-r`)],s=n.querySelector(`.wah-tx-ground`),c=n.querySelector(`.wah-tx-forklift`),l=t.timeline();l.to(c,{x:r+60,duration:.55,ease:`power2.in`},0),l.to(s,{clipPath:`inset(100% 0 0% 0)`,duration:.5,ease:`power3.inOut`},.12),l.to(a,{rotation:e=>24+e%3*9,y:i*.95,duration:.72,ease:`power2.in`,stagger:{each:.03,from:`random`}},.05),l.to(o,{rotation:e=>-(22+e%4*8),y:i*.95,duration:.72,ease:`power2.in`,stagger:{each:.03,from:`random`}},.08),await l,n.remove(),n=null}export{a as cover,o as reveal};

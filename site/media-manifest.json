@@ -1,0 +1,999 @@
+{
+ "cleaning-simulator-vr/achievements-icon-set": {
+  "w": 1648,
+  "h": 1376,
+  "widths": [
+   480,
+   960,
+   1600,
+   1648
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/before-2026-06-basketball-shark": {
+  "w": 840,
+  "h": 472,
+  "widths": [
+   480,
+   840
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/concept-clean-rush-leaderboard": {
+  "w": 1230,
+  "h": 1278,
+  "widths": [
+   480,
+   960,
+   1230
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/gameplay-giants-breakfast-yolk": {
+  "w": 2560,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/gameplay-leaf-goal-ring-complete": {
+  "w": 2560,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/gameplay-momiji-sleeping-cat": {
+  "w": 2560,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/gameplay-moon-base-panel": {
+  "w": 2560,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/gameplay-powerwash-patio-stripe": {
+  "w": 2560,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/gameplay-ufo-saucer-hull-hud": {
+  "w": 2560,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/garage-hub-shop-jobs-rush-boards": {
+  "w": 2560,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/garage-wall-of-fame-career-stats": {
+  "w": 2560,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/hero-key-art": {
+  "w": 2560,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/iteration-side-job-refill-pool-cut": {
+  "w": 2560,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/level-moon-base-overview": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/level-sunnyside-lido-teddy": {
+  "w": 2560,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/level-vip-mansion-sunset": {
+  "w": 2560,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/map-momiji-garden-top-down": {
+  "w": 1045,
+  "h": 1185,
+  "widths": [
+   480,
+   960,
+   1045
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/map-moon-base-top-down": {
+  "w": 1155,
+  "h": 1178,
+  "widths": [
+   480,
+   960,
+   1155
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/map-sunnyside-lido-top-down": {
+  "w": 1155,
+  "h": 1229,
+  "widths": [
+   480,
+   960,
+   1155
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/motif-hidden-duck-hint-ufo": {
+  "w": 2560,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/ui-cleaning-hud-progress-states": {
+  "w": 2619,
+  "h": 920,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/ui-job-board-selected-job": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/ui-results-stars-payout": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/ui-shop-robot-vacuum-tiers": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/ui-tool-wheel-radial": {
+  "w": 2560,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "work-at-heights/ai-dataset-manual-crop-vs-gameplay-photo": {
+  "w": 1717,
+  "h": 600,
+  "widths": [
+   480,
+   960,
+   1600,
+   1717
+  ],
+  "alpha": false
+ },
+ "work-at-heights/ai-dataset-noisy-samples": {
+  "w": 1200,
+  "h": 542,
+  "widths": [
+   480,
+   960,
+   1200
+  ],
+  "alpha": false
+ },
+ "work-at-heights/ai-dataset-risk1-one-photo-per-class": {
+  "w": 1200,
+  "h": 1002,
+  "widths": [
+   480,
+   960,
+   1200
+  ],
+  "alpha": false
+ },
+ "work-at-heights/ai-dataset-risk2-model-vs-aim-only-classes": {
+  "w": 1200,
+  "h": 1002,
+  "widths": [
+   480,
+   960,
+   1200
+  ],
+  "alpha": false
+ },
+ "work-at-heights/ai-tablet-photo-risk1-broken-ladder": {
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": false
+ },
+ "work-at-heights/ai-tablet-photo-risk1-worker-no-helmet": {
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": false
+ },
+ "work-at-heights/ai-tablet-photo-risk2-calage": {
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": false
+ },
+ "work-at-heights/ai-tablet-photo-risk2-inspection-sign": {
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": false
+ },
+ "work-at-heights/base-scenario-harness-carabiner": {
+  "w": 2078,
+  "h": 1248,
+  "widths": [
+   480,
+   960,
+   1600,
+   2078
+  ],
+  "alpha": false
+ },
+ "work-at-heights/hub-arc-overview": {
+  "w": 2560,
+  "h": 1248,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "work-at-heights/hub-card-states-1-of-7-completed": {
+  "w": 2078,
+  "h": 1248,
+  "widths": [
+   480,
+   960,
+   1600,
+   2078
+  ],
+  "alpha": false
+ },
+ "work-at-heights/hub-completion-card": {
+  "w": 760,
+  "h": 370,
+  "widths": [
+   480,
+   760
+  ],
+  "alpha": false
+ },
+ "work-at-heights/results-screen-base": {
+  "w": 2078,
+  "h": 1248,
+  "widths": [
+   480,
+   960,
+   1600,
+   2078
+  ],
+  "alpha": false
+ },
+ "work-at-heights/risk1-pirl-hunt-base-hud": {
+  "w": 929,
+  "h": 692,
+  "widths": [
+   480,
+   929
+  ],
+  "alpha": false
+ },
+ "work-at-heights/risk1-pirl-site-card-art": {
+  "w": 549,
+  "h": 551,
+  "widths": [
+   480,
+   549
+  ],
+  "alpha": false
+ },
+ "work-at-heights/risk2-scaffold-site-card-art": {
+  "w": 723,
+  "h": 575,
+  "widths": [
+   480,
+   723
+  ],
+  "alpha": false
+ },
+ "dafoor/answer-option-pill": {
+  "w": 886,
+  "h": 162,
+  "widths": [
+   480,
+   886
+  ],
+  "alpha": true
+ },
+ "dafoor/app-icon": {
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": false
+ },
+ "dafoor/avatar-picker": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "dafoor/background-purple-gradient": {
+  "w": 1125,
+  "h": 2436,
+  "widths": [
+   480,
+   960,
+   1125
+  ],
+  "alpha": false
+ },
+ "dafoor/button-primary-lime": {
+  "w": 1003,
+  "h": 187,
+  "widths": [
+   480,
+   960,
+   1003
+  ],
+  "alpha": true
+ },
+ "dafoor/buy-coins-iap-popup": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "dafoor/coin-icon": {
+  "w": 209,
+  "h": 177,
+  "widths": [
+   209
+  ],
+  "alpha": true
+ },
+ "dafoor/continue-as-guest-or-login": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "dafoor/create-session-setup": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "dafoor/dafoor-logo-wordmark": {
+  "w": 542,
+  "h": 265,
+  "widths": [
+   480,
+   542
+  ],
+  "alpha": true
+ },
+ "dafoor/daily-rewards-popup": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "dafoor/hint-icon": {
+  "w": 336,
+  "h": 227,
+  "widths": [
+   336
+  ],
+  "alpha": true
+ },
+ "dafoor/hint-purchase-success": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "dafoor/hint-shop-packs": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "dafoor/login-screen": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "dafoor/main-menu-dashboard": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "dafoor/mascot-geeky-boy": {
+  "w": 433,
+  "h": 485,
+  "widths": [
+   433
+  ],
+  "alpha": true
+ },
+ "dafoor/onboarding-hero-art": {
+  "w": 1329,
+  "h": 1595,
+  "widths": [
+   480,
+   960,
+   1329
+  ],
+  "alpha": true
+ },
+ "dafoor/onboarding": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "dafoor/online-create-or-join-lobby": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "dafoor/profile-trophies-and-rank": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "dafoor/quiz-answer-selected": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "dafoor/quiz-question-timer-12s": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "dafoor/quiz-second-question-score": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "dafoor/results-screen-rewards": {
+  "w": 1943,
+  "h": 4320,
+  "widths": [
+   480,
+   960,
+   1600,
+   1943
+  ],
+  "alpha": false
+ },
+ "eco-rescue/crafting-recipe-sheet": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   480,
+   500
+  ],
+  "alpha": false
+ },
+ "eco-rescue/island-map-topdown": {
+  "w": 2048,
+  "h": 2048,
+  "widths": [
+   480,
+   960,
+   1600,
+   2048
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-axe": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-bow-arrow": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-clothe-core": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-door-handles": {
+  "w": 960,
+  "h": 960,
+  "widths": [
+   480,
+   960
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-helicopter-door": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-icons-by-category": {
+  "w": 1378,
+  "h": 1074,
+  "widths": [
+   480,
+   960,
+   1378
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-iron-pants": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-iron-scrap": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-iron-shirt": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-iron-shoes": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-main-rotor": {
+  "w": 960,
+  "h": 960,
+  "widths": [
+   480,
+   960
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-meat": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-pants-core": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-screw": {
+  "w": 960,
+  "h": 960,
+  "widths": [
+   480,
+   960
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-shirt-core": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-shoe-core": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-stone-tutorial-icon": {
+  "w": 2048,
+  "h": 2048,
+  "widths": [
+   480,
+   960,
+   1600,
+   2048
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-tail-rotor": {
+  "w": 960,
+  "h": 960,
+  "widths": [
+   480,
+   960
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-weapon-core": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-wood-tutorial-icon": {
+  "w": 2048,
+  "h": 2048,
+  "widths": [
+   480,
+   960,
+   1600,
+   2048
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-wooden-pants": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-wooden-shirt": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/item-wooden-shoes": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "eco-rescue/ui-panel-sprite": {
+  "w": 256,
+  "h": 256,
+  "widths": [
+   256
+  ],
+  "alpha": true
+ },
+ "eco-rescue/ui-slot-sprite": {
+  "w": 256,
+  "h": 256,
+  "widths": [
+   256
+  ],
+  "alpha": true
+ },
+ "shadow-links/concept-fighter": {
+  "w": 404,
+  "h": 595,
+  "widths": [
+   404
+  ],
+  "alpha": false
+ },
+ "shadow-links/concept-healer-reviver": {
+  "w": 1024,
+  "h": 1536,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "shadow-links/concept-killer-crouch": {
+  "w": 1024,
+  "h": 715,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "shadow-links/concept-killer-shadow-pair": {
+  "w": 1024,
+  "h": 1536,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ },
+ "shadow-links/concept-lantern-holder": {
+  "w": 469,
+  "h": 471,
+  "widths": [
+   469
+  ],
+  "alpha": false
+ },
+ "shadow-links/concept-strongman": {
+  "w": 393,
+  "h": 591,
+  "widths": [
+   393
+  ],
+  "alpha": false
+ }
+}

@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en" class="no-js" data-world="cleaning-simulator-vr" data-page="case" data-base="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cleaning Simulator VR — Oussama Jebri, Game Designer</title>
+<meta name="description" content="Run a VR cleaning business across 20 jobs, from a living-room floor to a Moon base. I was the game designer on a two-person team. I designed the core loop, the career and economy, the tools and how cleaning feels, and all 20 jobs. My co-founder did all the programming.">
+<meta name="theme-color" content="#0B63D6">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cleaning Simulator VR — Oussama Jebri, Game Designer">
+<meta property="og:description" content="Run a VR cleaning business across 20 jobs, from a living-room floor to a Moon base. I was the game designer on a two-person team. I designed the core loop, the career and economy, the tools and how cleaning feels, and all 20 jobs. My co-founder did all the programming.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>(function(){var d=document.documentElement;d.classList.remove('no-js');d.classList.add('js');try{if(localStorage.getItem('oj-motion')==='off'||(!localStorage.getItem('oj-motion')&&matchMedia('(prefers-reduced-motion: reduce)').matches))d.dataset.motion='off';}catch(e){}})();</script>
+<link rel="stylesheet" href="/assets/main-DMVs6X1O.css">
+
+<link rel="preload" as="image" imagesrcset="/media/cleaning-simulator-vr/hero-key-art-480.webp 480w, /media/cleaning-simulator-vr/hero-key-art-960.webp 960w, /media/cleaning-simulator-vr/hero-key-art-1600.webp 1600w, /media/cleaning-simulator-vr/hero-key-art-2400.webp 2400w" imagesizes="(min-width: 1100px) 58vw, 100vw" fetchpriority="high">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="stage" aria-hidden="true"><canvas class="stage-canvas" id="stage-canvas"></canvas><div class="stage-fallback"></div></div>
+<div class="world-fx" id="world-fx" aria-hidden="true"></div>
+<header class="chrome" id="chrome">
+  <a class="brand" href="/" aria-label="Oussama Jebri, home">
+    <span class="brand-mark" aria-hidden="true"><span>O</span><span>J</span></span>
+    <span class="brand-text"><span class="brand-name">Oussama Jebri</span><span class="brand-title">Game Designer</span></span>
+  </a>
+  <nav class="chrome-nav" aria-label="Main">
+    <a href="/#work" data-nav="work">Work</a>
+    <a href="/about/" data-nav="about">About</a>
+    <a href="mailto:jebri.oussama.formal@gmail.com" class="chrome-email" data-nav="email">Email</a>
+    <a href="/cv/Oussama-Jebri-CV.pdf" data-nav="cv" data-cv data-no-router>CV</a>
+  </nav>
+  <div class="chrome-tools">
+    <button class="tool" type="button" data-tool="sound" aria-pressed="false" title="Sound effects">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="tool-ico-on" d="M4 9h4l5-4v14l-5-4H4zM16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="tool-ico-off" d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg>
+      <span class="sr-only">Sound</span>
+    </button>
+    <button class="tool" type="button" data-tool="motion" aria-pressed="true" title="Animations">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="tool-ico-on" d="M8 5v14M16 5v14"/><path class="tool-ico-off" d="M7 5l12 7-12 7z"/></svg>
+      <span class="sr-only">Pause animations</span>
+    </button>
+  </div>
+</header>
+<main id="main" class="page page--case" tabindex="-1" data-slug="cleaning-simulator-vr">
+  <nav class="pager" aria-label="Projects">
+    <a class="pager-btn pager-prev" href="/work/shadow-links/" data-world-target="shadow-links" aria-label="Previous project: Shadow Links"><span aria-hidden="true">←</span></a>
+    <span class="pager-count"><span class="pager-now">01</span>/05</span>
+    <a class="pager-btn pager-next" href="/work/work-at-heights/" data-world-target="work-at-heights" aria-label="Next project: Work at Heights"><span aria-hidden="true">→</span></a>
+  </nav>
+  <header class="case-hero" data-section="top">
+    <div class="case-hero-text">
+      <p class="case-kicker"><span class="case-num">01</span><span class="case-kicker-text">Commercial · Meta Quest</span><span class="status-chip status-chip--live">Live on the Meta Horizon Store</span></p>
+      <h1 class="case-title" data-split>Cleaning Simulator VR</h1>
+      <p class="case-pitch">Run a VR cleaning business across 20 jobs, from a living-room floor to a Moon base.</p>
+    </div>
+    <div class="case-hero-media"><figure class="media media--hero case-hero-figure">
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/hero-key-art-960.webp" srcset="/media/cleaning-simulator-vr/hero-key-art-480.webp 480w, /media/cleaning-simulator-vr/hero-key-art-960.webp 960w, /media/cleaning-simulator-vr/hero-key-art-1600.webp 1600w, /media/cleaning-simulator-vr/hero-key-art-2400.webp 2400w" sizes="(min-width: 1100px) 58vw, 100vw" width="2560" height="1440" alt="Cleaning Simulator key art: the logo floating in a garage above a blue car, with two branded power washers held in the foreground." decoding="async"></div>
+  
+</figure></div>
+    <div class="case-role">
+      <p class="case-role-label">My role</p>
+      <p class="case-role-text">I was the game designer on a two-person team. I designed the core loop, the career and economy, the tools and how cleaning feels, and all 20 jobs. My co-founder did all the programming.</p>
+    </div>
+  </header>
+  <section class="facts" aria-label="Quick facts"><dl class="facts-grid"><div class="fact"><dt>Role</dt><dd>Lead Game Designer</dd></div><div class="fact"><dt>Team</dt><dd>2: me on design, my co-founder on programming</dd></div><div class="fact"><dt>Studio</dt><dd>OneLight Interactive (I co-founded it)</dd></div><div class="fact"><dt>Status</dt><dd>Released Oct 2026, still in active development</dd></div><div class="fact"><dt>Platform</dt><dd>Meta Quest, standalone</dd></div><div class="fact"><dt>Engine</dt><dd>Unity 6 · URP · XR Interaction Toolkit</dd></div><div class="fact"><dt>Timeline</dt><dd>2025 – 2026</dd></div><div class="fact"><dt>Context</dt><dd>Commercial: store trial, add-ons</dd></div></dl></section>
+  <section class="case-stats" aria-label="Key numbers"><ul class="stats stats--hero"><li class="stat"><span class="stat-value" data-count>20</span><span class="stat-label">jobs I designed, from a living room to the Moon</span></li><li class="stat"><span class="stat-value" data-count>$49,350</span><span class="stat-label">what all 20 jobs pay the first time</span></li><li class="stat"><span class="stat-value" data-count>78%</span><span class="stat-label">of a playthrough’s income the full shop absorbs</span></li><li class="stat"><span class="stat-value" data-count>18</span><span class="stat-label">hidden rubber ducks</span></li></ul></section>
+  <nav class="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol><li><a href="#what-i-did" data-toc="what-i-did"><span class="toc-dot" aria-hidden="true"></span><span>What I did</span></a></li><li><a href="#in-60-seconds" data-toc="in-60-seconds"><span class="toc-dot" aria-hidden="true"></span><span>In 60 seconds</span></a></li><li><a href="#dive-feel" data-toc="dive-feel"><span class="toc-dot" aria-hidden="true"></span><span>Cleaning feel</span></a></li><li><a href="#dive-economy" data-toc="dive-economy"><span class="toc-dot" aria-hidden="true"></span><span>Career economy</span></a></li><li><a href="#dive-moon" data-toc="dive-moon"><span class="toc-dot" aria-hidden="true"></span><span>Moon Base</span></a></li><li><a href="#dive-momiji" data-toc="dive-momiji"><span class="toc-dot" aria-hidden="true"></span><span>Momiji Garden</span></a></li><li><a href="#jobs" data-toc="jobs"><span class="toc-dot" aria-hidden="true"></span><span>All 20 jobs</span></a></li><li><a href="#results" data-toc="results"><span class="toc-dot" aria-hidden="true"></span><span>Results</span></a></li></ol></nav>
+  <section class="block" id="what-i-did" data-section="what-i-did" aria-labelledby="what-i-did-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">My contribution</p>
+      <h2 class="block-title" id="what-i-did-h" data-split>What I did</h2>
+      
+      
+      
+    </header>
+    <div class="block-body">
+<div class="contribs contribs--grouped"><div class="contrib-group"><h3 class="contrib-group-title">Systems & economy</h3><ul class="contrib"><li><strong class="verb">Designed</strong> the core loop: take a job from the garage board, clean it with VR tools, hand it in from a wrist tablet once it’s at least 50% clean, get paid money, XP and stars, buy better tools, unlock bigger jobs.</li><li><strong class="verb">Designed</strong> the career and economy: 20 jobs gated by player level (0–7) and tools, two VIP clients gated by company rating, job pay from $500 to $12,000, an XP curve of 50 × L × (L+1), and the prices of 13 tools, 5 nozzles and 3 foam tanks.</li><li><strong class="verb">Set</strong> the pay rules: each hand-in pays only the improvement on your best, finishing at 100% pays a one-time 10% bonus, and replays pay 30% or 15% of a job depending on its size.</li><li><strong class="verb">Checked</strong> progression for soft-locks after every rebalance: the first power washer stays out of reach after one starter job but not after two, and every level gate is covered by the XP of the jobs before it.</li><li><strong class="verb">Directed</strong> the balance passes and cuts: shop prices up about 50% when players could buy everything halfway through, refills priced per litre, two replay modes cut after three days.</li></ul></div><div class="contrib-group"><h3 class="contrib-group-title">Feel, levels & onboarding</h3><ul class="contrib"><li><strong class="verb">Designed</strong> how cleaning feels: dwell-time power washing, the foam-then-rinse combo, water that bends like a hose, and the finish of every object: a fade, a blue flash, a chime and a buzz in both controllers.</li><li><strong class="verb">Designed</strong> all 20 jobs: layouts, objectives, secrets and pacing, from a living-room floor to a five-area Moon base. After launch I replaced two jobs without breaking anyone’s save.</li><li><strong class="verb">Designed</strong> Mischief, a prankster shark: a signature prank on six jobs, a rescue quest, and four jobs kept prank-free on purpose.</li><li><strong class="verb">Designed</strong> onboarding for Meta’s Try Before You Buy trial: a 13-step hologram tutorial, then a Pro Tool Trial that lends every tool so the whole game can be judged before buying.</li><li><strong class="verb">Designed</strong> the side systems: 18 hidden rubber ducks, 25 achievements, a five-minute Clean Rush mode with a leaderboard, and the career boards in the garage.</li></ul></div></div>
+<aside class="others"><p class="others-title">Built by others</p><p><strong>My co-founder</strong> (Lead Game Developer) did all the programming: the GPU dirt simulation, tool physics, water and foam rendering, saves, UI, Meta platform features, the tools that generated the newer levels, and every build.</p><p>Environments use third-party asset packs and Creative Commons models credited in the game.</p></aside>
+    </div>
+  </div>
+</section>
+<section class="breather" id="north-star" data-section="north-star">
+  <div class="breather-inner">
+    <p class="breather-kicker">The feeling everything serves</p>
+    <p class="breather-text" data-split>“The reveal under the dirt is the best feeling in the game.”</p>
+    <p class="breather-cite">From the game’s design docs</p>
+    
+  </div>
+</section>
+<section class="block" id="in-60-seconds" data-section="in-60-seconds" aria-labelledby="in-60-seconds-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">The game in 60 seconds</p>
+      <h2 class="block-title" id="in-60-seconds-h" data-split>Start with a sponge. Finish on the Moon.</h2>
+      
+      
+      
+    </header>
+    <div class="block-body">
+<p class="lead">You start a cleaning business with $600, a free robot vacuum and a sponge. You take jobs from a board in your garage, earn your way up to power washers and leaf blowers, and build a reputation good enough for VIP clients.</p>
+<ol class="pillars"><li class="pillar"><span class="pillar-n">01</span><h4>Cleaning feels great in VR</h4><p>Every tool has its own physical action, haptics and sound. Clean surfaces shine, and finishing each object is a small event.</p></li><li class="pillar"><span class="pillar-n">02</span><h4>Levels have purpose</h4><p>Every job has a named client with a brief, a hidden duck, and usually a twist: a prank, a quest, a minigame or a story moment.</p></li><li class="pillar"><span class="pillar-n">03</span><h4>Nothing optional blocks progress</h4><p>A standing rule across every system: side content never blocks a hand-in, worn tools still clean, and the economy is re-checked for soft-locks after every change.</p></li></ol>
+<figure class="diagram" data-diagram>
+  <figcaption class="diagram-title">The core loop</figcaption>
+  <div class="diagram-scroll" data-lenis-prevent tabindex="0" aria-label="The core loop (scrolls sideways on small screens)">
+    <svg class="dg" viewBox="0 0 1000 470" style="min-width:720px" role="img" aria-labelledby="dg1-t dg1-d" preserveAspectRatio="xMidYMid meet">
+      <title id="dg1-t">The core loop</title>
+      <desc id="dg1-d">A loop of six steps: pick a job, clean it, hand it in at 50% or more (or keep cleaning), get paid for the improvement, upgrade tools, level up, and pick a bigger job.</desc>
+      <defs><marker id="dg1-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path class="dg-arrow" d="M0,0.8 L9.2,5 L0,9.2 z"/></marker></defs>
+      <g class="dg-groups"></g>
+      <g class="dg-edges"><g class="dg-edge" data-order="0.5"><path d="M130.0,198.5 C130.0,136.6 167.1,95.0 232.0,95.0" pathLength="1" marker-end="url(#dg1-arrow)"/></g><g class="dg-edge" data-order="1.5"><path d="M425.0,95.0 C481.7,95.0 497.3,95.0 557.0,95.0" pathLength="1" marker-end="url(#dg1-arrow)"/></g><g class="dg-edge dg-edge--dashed" data-order="1.5"><path d="M670.0,47.0 C670.0,-105.9 330.0,-100.4 330.0,55.5" pathLength="1" marker-end="url(#dg1-arrow)"/><g class="dg-elabel"><rect x="413.9" y="-76.5" width="172.2" height="24" rx="10"/><text x="500.0" y="-59.5">not yet: keep cleaning</text></g></g><g class="dg-edge" data-order="2.5"><path d="M780.0,95.0 C837.6,95.0 870.0,134.9 870.0,195.5" pathLength="1" marker-end="url(#dg1-arrow)"/><g class="dg-elabel"><rect x="828.0" y="110.5" width="37.3" height="24" rx="10"/><text x="846.6" y="127.5">yes</text></g></g><g class="dg-edge" data-order="3.5"><path d="M870.0,271.5 C870.0,334.9 834.4,380.0 768.0,380.0" pathLength="1" marker-end="url(#dg1-arrow)"/><g class="dg-elabel"><rect x="818.2" y="337.5" width="51.5" height="24" rx="10"/><text x="843.9" y="354.5">money</text></g></g><g class="dg-edge" data-order="4.5"><path d="M575.0,380.0 C512.0,380.0 494.0,380.0 428.0,380.0" pathLength="1" marker-end="url(#dg1-arrow)"/></g><g class="dg-edge" data-order="4.5"><path d="M235.0,380.0 C171.6,380.0 130.0,340.9 130.0,274.5" pathLength="1" marker-end="url(#dg1-arrow)"/><g class="dg-elabel"><rect x="143.6" y="340.2" width="30.2" height="24" rx="10"/><text x="158.7" y="357.2">XP</text></g></g></g>
+      <g class="dg-nodes"><g class="dg-node dg-node--box" data-order="0" style="transform-origin:130px 235px"><rect class="dg-shape" x="35" y="198.5" width="190" height="73" rx="12"/><text class="dg-label" x="130" y="223.2">Pick a job</text><text class="dg-sub" x="130" y="240.2">garage board</text><text class="dg-sub" x="130" y="256.2">level + tools gate</text><g class="dg-step"><circle cx="37" cy="200.5" r="13"/><text x="37" y="205">1</text></g></g><g class="dg-node dg-node--box" data-order="1" style="transform-origin:330px 95px"><rect class="dg-shape" x="235" y="58.5" width="190" height="73" rx="12"/><text class="dg-label" x="330" y="83.2">Clean it in VR</text><text class="dg-sub" x="330" y="100.2">vacuum · sponge</text><text class="dg-sub" x="330" y="116.2">washer · blower</text><g class="dg-step"><circle cx="237" cy="60.5" r="13"/><text x="237" y="65">2</text></g></g><g class="dg-node dg-node--diamond" data-order="2" style="transform-origin:670px 95px"><polygon class="dg-shape" points="670,47 780,95 670,143 560,95"/><text class="dg-label" x="670" y="91.2">Hand in?</text><text class="dg-sub" x="670" y="108.2">50% or more</text><g class="dg-step"><circle cx="562" cy="49" r="13"/><text x="562" y="53.5">3</text></g></g><g class="dg-node dg-node--box dg-node--accent" data-order="3" style="transform-origin:870px 235px"><rect class="dg-shape" x="775" y="198.5" width="190" height="73" rx="12"/><text class="dg-label" x="870" y="223.2">Get paid</text><text class="dg-sub" x="870" y="240.2">for the improvement</text><text class="dg-sub" x="870" y="256.2">money · XP · stars</text><g class="dg-step"><circle cx="777" cy="200.5" r="13"/><text x="777" y="205">4</text></g></g><g class="dg-node dg-node--box" data-order="4" style="transform-origin:670px 380px"><rect class="dg-shape" x="575" y="343.5" width="190" height="73" rx="12"/><text class="dg-label" x="670" y="368.2">Upgrade</text><text class="dg-sub" x="670" y="385.2">tools · nozzles</text><text class="dg-sub" x="670" y="401.2">foam tanks</text><g class="dg-step"><circle cx="577" cy="345.5" r="13"/><text x="577" y="350">5</text></g></g><g class="dg-node dg-node--box" data-order="5" style="transform-origin:330px 380px"><rect class="dg-shape" x="235" y="351.5" width="190" height="57" rx="12"/><text class="dg-label" x="330" y="376.2">Level up</text><text class="dg-sub" x="330" y="393.2">bigger jobs open</text><g class="dg-step"><circle cx="237" cy="353.5" r="13"/><text x="237" y="358">6</text></g></g></g>
+    </svg>
+  </div>
+  
+  <p class="diagram-caption">Finishing at 100% sets five stars and pays a one-time 10% bonus. Finished jobs can be replayed to beat your own time, water and %.</p>
+  <details class="as-text"><summary>Read the diagram as text</summary><ul><li>Pick a job → Clean it in VR</li><li>Clean it in VR → Hand in?</li><li>Hand in? → Clean it in VR (not yet: keep cleaning)</li><li>Hand in? → Get paid (yes)</li><li>Get paid → Upgrade (money)</li><li>Upgrade → Level up</li><li>Level up → Pick a job (XP)</li></ul></details>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="block block--dive" id="dive-feel" data-section="dive-feel" aria-labelledby="dive-feel-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">Deep dive 01</p>
+      <h2 class="block-title" id="dive-feel-h" data-split>Rewarding care, not waving</h2>
+      <p class="block-goal"><span class="block-goal-label">Goal</span> What the water touches is what gets clean, a slow careful pass beats waving the tool around, and finishing an object feels like an event.</p>
+      
+      <div class="constraints"><p class="constraints-label">Constraints</p><ul class="chips"><li>Standalone Quest: dirt simulated on the GPU at mobile performance</li><li>No motion blur in VR, so a fast jet strobes</li><li>Players hold the washer for hours</li><li>One programmer</li></ul></div>
+    </header>
+    <div class="block-body">
+<h3>The skill was the wrong one</h3>
+<p>In mid-October a tester reported that “fast swings cleaned whole lines”. Waving the washer across a wall was faster than cleaning it properly, so the game was rewarding the wrong skill.</p>
+<p>My first fix was a speed cap: strokes faster than 12 spot-widths per second stamped separate dots instead of a line. It broke the line at normal VR sweep speeds, so it lasted six days. Its replacement is a <strong>dwell rule</strong>: dirt comes off according to how long the water rests on each spot. The line stays even at any speed, and a slow pass simply cleans more.</p>
+<figure class="chart chart--bars" data-bars>
+  <figcaption class="chart-head"><span class="chart-title">Dirt removed in one pass, by sweep speed</span><span class="chart-sub">First washer at 1 m, one pass, first dwell setting</span></figcaption>
+  <ol class="bars" aria-label="Dirt removed in one pass, by sweep speed"><li class="bar-row" tabindex="0" title="4 spot-widths/s: 100%">
+      <span class="bar-label">4 spot-widths/s</span>
+      <span class="bar-track"><span class="bar-fill" style="--w:100.00%"></span><span class="bar-value">100%</span></span>
+      
+    </li><li class="bar-row" tabindex="0" title="8 spot-widths/s: 99%">
+      <span class="bar-label">8 spot-widths/s</span>
+      <span class="bar-track"><span class="bar-fill" style="--w:99.00%"></span><span class="bar-value">99%</span></span>
+      
+    </li><li class="bar-row" tabindex="0" title="14 spot-widths/s: 79%">
+      <span class="bar-label">14 spot-widths/s</span>
+      <span class="bar-track"><span class="bar-fill" style="--w:79.00%"></span><span class="bar-value">79%</span></span>
+      
+    </li><li class="bar-row" tabindex="0" title="22 spot-widths/s: 64%">
+      <span class="bar-label">22 spot-widths/s</span>
+      <span class="bar-track"><span class="bar-fill" style="--w:64.00%"></span><span class="bar-value">64%</span></span>
+      
+    </li><li class="bar-row" tabindex="0" title="35 spot-widths/s: 47%">
+      <span class="bar-label">35 spot-widths/s</span>
+      <span class="bar-track"><span class="bar-fill" style="--w:47.00%"></span><span class="bar-value">47%</span></span>
+      
+    </li><li class="bar-row" tabindex="0" title="60 spot-widths/s: 31%">
+      <span class="bar-label">60 spot-widths/s</span>
+      <span class="bar-track"><span class="bar-fill" style="--w:31.00%"></span><span class="bar-value">31%</span></span>
+      
+    </li></ol>
+  <p class="chart-caption">Measured in the project. A careful pass cleans everything; a flick still does something, so fast play isn’t punished, just slower.</p>
+</figure>
+<section class="demo" data-demo="cleaning-dwell" aria-label="Try the dwell rule">
+  <header class="demo-head"><p class="demo-kicker">Play the system</p><h3 class="demo-title">Try the dwell rule</h3><p class="demo-intro">Drag across the grime. Move slowly and it comes off in one pass; flick fast and it barely changes. Then turn on foam and rinse it.</p></header>
+  <div class="demo-stage" data-demo-stage><div class="demo-fallback"><p>Interactive demo: a dirty tile that cleans by dwell time, with a foam toggle. It needs JavaScript.</p></div></div>
+</section>
+<h3>Foam: a reason to own another attachment</h3>
+<p>With dwell in place, I made plain water harder on purpose so the foam tank would pay off. Foam cleans nothing by itself; it softens dirt for up to 60 seconds, and the rinse then works 7× faster with the first washer. The design note behind it: “a satisfying extra step (foam everything, then reveal it with water) and a reason to own another attachment.”</p>
+<ul class="stats"><li class="stat"><span class="stat-value" data-count>100%</span><span class="stat-label">removed by one rinse over foam</span></li><li class="stat"><span class="stat-value" data-count>35.7%</span><span class="stat-label">removed by the same pass with plain water (first washer, 0.5 m)</span></li><li class="stat"><span class="stat-value" data-count>×7</span><span class="stat-label">rinse speed on softened dirt (×6 on the bigger washers)</span></li></ul>
+<h3>Water you can read</h3>
+<p>Fast sweeps made the jet look like a rigid tube, and whipping it in circles turned it into “spaghetti”. Now the jet bends behind your aim like a hose, at 0.6 of real water’s lag (1.0 felt too sluggish), is capped at 12°, and tears into spray between 2.5° and 10°. The cleaning follows the visible water, so what you see is what gets clean.</p>
+<h3>Forgiving, then celebrating</h3>
+<ul class="list"><li>Dirt below 10% on a texel counts as clean, and an object is done with less than 5% left, so the last specks never block completion.</li><li>When an object finishes, its last dirt fades over 0.4 s, a blue flash and a chime play, and both controllers buzz for 0.15 s at 0.8 strength.</li><li>At 99.5% the controllers pulse four times and the wrist tablet tells you to hand in.</li></ul>
+<div class="decisions"><article class="decision"><h4>Speed is the skill</h4><p>How slowly you sweep decides how much comes off. It’s readable, and it rewards care.</p><p class="decision-rejected"><span>Set aside</span> A distance falloff from an internal review: “move closer to blast the stubborn bits”.</p></article><article class="decision"><h4>Upgrades are optional speed</h4><p>Every job can be finished with tier-1 tools. Better tiers, nozzles and foam make you faster and more comfortable, never able to do something new.</p></article><article class="decision"><h4>One brush size per tool</h4><p>Every object uses the tool’s real footprint (16 cm for the first washer). I checked it kept total cleaning time across all jobs within ×1.01 of the old per-object brushes, then rescaled the four levels that slowed down.</p></article></div>
+<figure class="table table--iteration">
+  
+  <div class="table-wrap" data-lenis-prevent tabindex="0"><table><thead><tr><th scope="col">2026</th><th scope="col">What we noticed</th><th scope="col">What changed</th><th scope="col">What happened next</th></tr></thead><tbody><tr><th scope="row">16–17 Oct</th><td>A tester: “fast swings cleaned whole lines”</td><td>A speed cap: strokes over 12 spot-widths/s stamp dots</td><td>It broke the line at normal VR speeds</td></tr><tr><th scope="row">23 Oct</th><td>The cap broke normal strokes</td><td>Dwell-time cleaning</td><td>An even line at any speed; slow passes clean more</td></tr><tr><th scope="row">27 Oct</th><td>Plain water made foam pointless</td><td>Foam tanks added; plain water 1.35× weaker</td><td>A tester found the tank snapped onto the nozzle slot; fixed the same day</td></tr><tr><th scope="row">28–29 Oct</th><td>Water should be “even a little harder… specially the first one”</td><td>First-washer dwell 0.0216 → 0.030 s; foam boost 4 → 7</td><td>One foam pass plus a rinse cleans 100%, plain water 35.7%</td></tr><tr><th scope="row">4 Nov</th><td>Fast water looked like a rigid tube, then “spaghetti”</td><td>Water that bends, a 12° cap, break-up into spray</td><td>Cleaning follows the visible water</td></tr><tr><th scope="row">5–6 Nov</th><td>Leaves got stuck in corners</td><td>Leaves escape along walls</td><td>Corner leftovers fell from 39% to 1.6%</td></tr></tbody></table></div>
+  
+</figure>
+<div class="gallery gallery--2"><figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/gameplay-powerwash-patio-stripe-960.webp" srcset="/media/cleaning-simulator-vr/gameplay-powerwash-patio-stripe-480.webp 480w, /media/cleaning-simulator-vr/gameplay-powerwash-patio-stripe-960.webp 960w, /media/cleaning-simulator-vr/gameplay-powerwash-patio-stripe-1600.webp 1600w, /media/cleaning-simulator-vr/gameplay-powerwash-patio-stripe-2400.webp 2400w" sizes="(min-width: 1100px) 760px, 100vw" width="2560" height="1440" alt="A clean stripe cut through green moss on a brick patio with a power washer." loading="lazy" decoding="async"></div>
+  <figcaption>One clean stripe through moss on a brick patio (Autumn Backyard).</figcaption>
+</figure><figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/ui-cleaning-hud-progress-states-960.webp" srcset="/media/cleaning-simulator-vr/ui-cleaning-hud-progress-states-480.webp 480w, /media/cleaning-simulator-vr/ui-cleaning-hud-progress-states-960.webp 960w, /media/cleaning-simulator-vr/ui-cleaning-hud-progress-states-1600.webp 1600w, /media/cleaning-simulator-vr/ui-cleaning-hud-progress-states-2400.webp 2400w" sizes="(min-width: 1100px) 760px, 100vw" width="2619" height="920" alt="Three versions of the per-object cleaning bar at 20, 64 and 100 percent, going from orange to green." loading="lazy" decoding="async"></div>
+  <figcaption>The bar on the tool shows the object you’re cleaning: 20, 64 and 100%.</figcaption>
+</figure></div>
+    </div>
+  </div>
+</section>
+<section class="block block--dive" id="dive-economy" data-section="dive-economy" aria-labelledby="dive-economy-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">Deep dive 02</p>
+      <h2 class="block-title" id="dive-economy-h" data-split>An economy that’s earned, tight and never stuck</h2>
+      <p class="block-goal"><span class="block-goal-label">Goal</span> Money should always point at the next goal: the first big tool feels earned, the shop doesn’t run dry halfway through, and nobody can get stuck.</p>
+      
+      <div class="constraints"><p class="constraints-label">Constraints</p><ul class="chips"><li>20 jobs of very different sizes</li><li>A store trial that ends on an achievement</li><li>Real-money add-ons that mustn’t break the curve</li><li>Jobs added and retired after launch, with saves intact</li></ul></div>
+    </header>
+    <div class="block-body">
+<h3>How money flows</h3>
+<ul class="list"><li>A new game starts with $600, a free robot vacuum and a free sponge. Tools have no level lock; jobs carry all the gating.</li><li>You can hand in from 50% clean. Pay = job pay × (clean % − best % already paid), so coming back pays only the improvement and every job pays its full value once. I called it “Bank & Improve”.</li><li>Stars = 5 × best clean %. The first 100% hand-in sets five stars and pays a one-time 10% bonus. The company rating averages every job’s stars, so half-finished jobs pull it down.</li><li>Level L needs 50 × L × (L+1) XP. Jobs gate at levels 0–7; finishing everything at 100% reaches level 13.</li></ul>
+<figure class="diagram" data-diagram>
+  <figcaption class="diagram-title">Where money comes from, and where it goes</figcaption>
+  <div class="diagram-scroll" data-lenis-prevent tabindex="0" aria-label="Where money comes from, and where it goes (scrolls sideways on small screens)">
+    <svg class="dg" viewBox="0 0 1000 500" style="min-width:720px" role="img" aria-labelledby="dg2-t dg2-d" preserveAspectRatio="xMidYMid meet">
+      <title id="dg2-t">Where money comes from, and where it goes</title>
+      <desc id="dg2-d">Six income sources (job hand-ins, Moon Base areas, the 5-star bonus, replays, achievements and ducks, coin packs) flow into money, which flows out to the shop, refills and sponge repairs.</desc>
+      <defs><marker id="dg2-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path class="dg-arrow" d="M0,0.8 L9.2,5 L0,9.2 z"/></marker></defs>
+      <g class="dg-groups"></g>
+      <g class="dg-edges"><g class="dg-edge" data-order="5.5"><path d="M245.0,55.0 C356.5,55.0 307.5,250.0 422.0,250.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="5.5"><path d="M245.0,133.0 C335.2,133.0 328.8,250.0 422.0,250.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="5.5"><path d="M245.0,211.0 C322.4,211.0 341.6,250.0 422.0,250.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="5.5"><path d="M245.0,289.0 C322.4,289.0 341.6,250.0 422.0,250.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="5.5"><path d="M245.0,367.0 C335.2,367.0 328.8,250.0 422.0,250.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge dg-edge--dashed" data-order="5.5"><path d="M245.0,445.0 C356.5,445.0 307.5,250.0 422.0,250.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="6.5"><path d="M575.0,250.0 C661.5,250.0 662.5,150.0 752.0,150.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="7.5"><path d="M575.0,250.0 C650.6,250.0 673.4,250.0 752.0,250.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g><g class="dg-edge" data-order="8.5"><path d="M575.0,250.0 C661.5,250.0 662.5,350.0 752.0,350.0" pathLength="1" marker-end="url(#dg2-arrow)"/></g></g>
+      <g class="dg-nodes"><g class="dg-node dg-node--box" data-order="0" style="transform-origin:140px 55px"><rect class="dg-shape" x="35" y="26.5" width="210" height="57" rx="12"/><text class="dg-label" x="140" y="51.2">Job hand-ins</text><text class="dg-sub" x="140" y="68.2">pay × improvement</text></g><g class="dg-node dg-node--box" data-order="1" style="transform-origin:140px 133px"><rect class="dg-shape" x="35" y="104.5" width="210" height="57" rx="12"/><text class="dg-label" x="140" y="129.2">Moon Base areas</text><text class="dg-sub" x="140" y="146.2">90% when spotless</text></g><g class="dg-node dg-node--box" data-order="2" style="transform-origin:140px 211px"><rect class="dg-shape" x="35" y="182.5" width="210" height="57" rx="12"/><text class="dg-label" x="140" y="207.2">5-star bonus</text><text class="dg-sub" x="140" y="224.2">+10%, once</text></g><g class="dg-node dg-node--box" data-order="3" style="transform-origin:140px 289px"><rect class="dg-shape" x="35" y="260.5" width="210" height="57" rx="12"/><text class="dg-label" x="140" y="285.2">Replays</text><text class="dg-sub" x="140" y="302.2">30% big jobs · 15% small</text></g><g class="dg-node dg-node--box" data-order="4" style="transform-origin:140px 367px"><rect class="dg-shape" x="35" y="338.5" width="210" height="57" rx="12"/><text class="dg-label" x="140" y="363.2">Achievements, ducks</text><text class="dg-sub" x="140" y="380.2">$4,425 + $1,000 + extras</text></g><g class="dg-node dg-node--box dg-node--soft" data-order="5" style="transform-origin:140px 445px"><rect class="dg-shape" x="35" y="416.5" width="210" height="57" rx="12"/><text class="dg-label" x="140" y="441.2">Coin packs</text><text class="dg-sub" x="140" y="458.2">real money</text></g><g class="dg-node dg-node--circle dg-node--accent" data-order="6" style="transform-origin:500px 250px"><circle class="dg-shape" cx="500" cy="250" r="75"/><text class="dg-label" x="500" y="246.2">Money</text><text class="dg-sub" x="500" y="263.2">one wallet</text></g><g class="dg-node dg-node--box" data-order="7" style="transform-origin:860px 150px"><rect class="dg-shape" x="755" y="121.5" width="210" height="57" rx="12"/><text class="dg-label" x="860" y="146.2">Shop</text><text class="dg-sub" x="860" y="163.2">$47,550 for everything</text></g><g class="dg-node dg-node--box" data-order="8" style="transform-origin:860px 250px"><rect class="dg-shape" x="755" y="221.5" width="210" height="57" rx="12"/><text class="dg-label" x="860" y="246.2">Refills</text><text class="dg-sub" x="860" y="263.2">$1.50 per missing litre</text></g><g class="dg-node dg-node--box" data-order="9" style="transform-origin:860px 350px"><rect class="dg-shape" x="755" y="321.5" width="210" height="57" rx="12"/><text class="dg-label" x="860" y="346.2">Sponge repairs</text><text class="dg-sub" x="860" y="363.2">$100</text></g></g>
+    </svg>
+  </div>
+  
+  
+  <details class="as-text"><summary>Read the diagram as text</summary><ul><li>Job hand-ins → Money</li><li>Moon Base areas → Money</li><li>5-star bonus → Money</li><li>Replays → Money</li><li>Achievements, ducks → Money</li><li>Coin packs → Money</li><li>Money → Shop</li><li>Money → Refills</li><li>Money → Sponge repairs</li></ul></details>
+</figure>
+<h3>The power-washer wall</h3>
+<p>The first power washer is the first big purchase, so I wanted it to feel earned. It costs $1,500. One starter job can’t pay for it (worst case $1,147.50), but both can ($1,695). The two starter jobs use different starter tools, so the washer opens only after the player has tried both.</p>
+<aside class="callout callout--rule"><p class="callout-label">Never stuck</p><div class="callout-body"><p>A player who spends the starter money elsewhere still has a way forward: once both starters are done, the replay tab opens and each replay pays $75 until the washer is affordable. The 5-star bonus is 10% because that was the most that kept this gate intact.</p></div></aside>
+<h3>When the economy broke</h3>
+<p>On 17 October the numbers showed a player could buy everything halfway through the career. I raised shop prices by about half, halved achievement coins, cut the duck reward from $1,500 to $1,000, and raised the starter jobs from $350 to $500 so the pricier washer still opened after both. Replay pay split into 30% for big jobs and 15% for small ones.</p>
+<figure class="chart chart--bars" data-bars>
+  <figcaption class="chart-head"><span class="chart-title">How much of a first playthrough’s income the full shop absorbs</span></figcaption>
+  <ol class="bars" aria-label="How much of a first playthrough’s income the full shop absorbs"><li class="bar-row" tabindex="0" title="Before the rebalance: 53%">
+      <span class="bar-label">Before the rebalance</span>
+      <span class="bar-track"><span class="bar-fill" style="--w:53.00%"></span><span class="bar-value">53%</span></span>
+      <span class="bar-note">Players could buy everything halfway through</span>
+    </li><li class="bar-row is-hl" tabindex="0" title="After the rebalance (18 Oct): 91%">
+      <span class="bar-label">After the rebalance (18 Oct)</span>
+      <span class="bar-track"><span class="bar-fill" style="--w:91.00%"></span><span class="bar-value">91%</span></span>
+      
+    </li><li class="bar-row" tabindex="0" title="After the November jobs (v0.6.0): 78%">
+      <span class="bar-label">After the November jobs (v0.6.0)</span>
+      <span class="bar-track"><span class="bar-fill" style="--w:78.00%"></span><span class="bar-value">78%</span></span>
+      
+    </li></ol>
+  <p class="chart-caption">The full shop costs $47,550. A full first playthrough pays about $60.8k, including achievements, ducks and extras.</p>
+</figure>
+<figure class="table table--compact">
+  <figcaption class="table-title">Shop prices before and after the rebalance</figcaption>
+  <div class="table-wrap" data-lenis-prevent tabindex="0"><table><thead><tr><th scope="col">Item</th><th scope="col">Before 18 Oct</th><th scope="col">Now</th></tr></thead><tbody><tr><th scope="row">Robot vacuum L2 / L3</th><td>$1,000 / $3,000</td><td>$1,500 / $4,500</td></tr><tr><th scope="row">Sponge L2 / L3 / L4</th><td>$600 / $1,500 / $3,500</td><td>$900 / $2,200 / $5,000</td></tr><tr><th class="is-hl" scope="row">Power washer L1 / L2 / L3</th><td>$1,000 / $2,500 / $5,000</td><td>$1,500 / $4,000 / $7,500</td></tr><tr><th scope="row">Leaf blower L1</th><td>$1,200</td><td>$1,800</td></tr><tr><th scope="row">Sharp / Cone / Big nozzle</th><td>$300 / $400 / $500</td><td>$450 / $600 / $750</td></tr><tr><th scope="row">Foam tank 1 / 2 / 3</th><td>added 27 Oct</td><td>$1,800 / $3,000 / $4,500</td></tr></tbody></table></div>
+  <p class="table-source">From the tool and attachment data assets in the project.</p>
+</figure>
+<h3>Fixing what harder water broke</h3>
+<p>Making plain water harder had a side effect. A flat $100 refill charged $2.22 a litre on the smallest 45 L tank and $1.25 on the 80 L one, while the first washer needs about three times the passes of the second. The early jobs carried the biggest water bill exactly when money was tightest. Since 6 November a refill costs $1.50 per missing litre: $9 a minute of spraying, on any washer.</p>
+<h3>Retiring jobs without hurting saves</h3>
+<p>After launch I replaced two park jobs I wasn’t happy with by Sunnyside Lido and UFO Crash Site. The new jobs took the parks’ exact pay, XP and level but new IDs, so players who had finished the parks got paid again. I raised the retired parks to five stars, because a half-done park could no longer be finished and its low rating would have blocked the second VIP client (4.9★) forever.</p>
+<aside class="callout callout--result"><p class="callout-label">Result</p><div class="callout-body"><p>A worst-case run recomputed from the data (99.5% hand-ins, buying only the first washer and blower) meets every level gate on arrival. The tightest margin is the UFO job right after both starters: 48 XP to spare.</p></div></aside>
+<div class="gallery gallery--2"><figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/ui-job-board-selected-job-960.webp" srcset="/media/cleaning-simulator-vr/ui-job-board-selected-job-480.webp 480w, /media/cleaning-simulator-vr/ui-job-board-selected-job-960.webp 960w, /media/cleaning-simulator-vr/ui-job-board-selected-job-1600.webp 1600w" sizes="(min-width: 1100px) 760px, 100vw" width="1600" height="900" alt="The job board with a selected job showing its pay, XP, required level and tools." loading="lazy" decoding="async"></div>
+  <figcaption>The job board (UI of 10 Oct): pay, XP, level and tools. Starter jobs still at $350 here.</figcaption>
+</figure><figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/ui-results-stars-payout-960.webp" srcset="/media/cleaning-simulator-vr/ui-results-stars-payout-480.webp 480w, /media/cleaning-simulator-vr/ui-results-stars-payout-960.webp 960w, /media/cleaning-simulator-vr/ui-results-stars-payout-1600.webp 1600w" sizes="(min-width: 1100px) 760px, 100vw" width="1600" height="900" alt="Results screen: 93 percent cleaned, plus 700 dollars, plus 240 XP and four stars." loading="lazy" decoding="async"></div>
+  <figcaption>Results: 93% cleaned pays +$700 and +240 XP, and earns four stars.</figcaption>
+</figure></div>
+    </div>
+  </div>
+</section>
+<section class="block block--dive" id="dive-moon" data-section="dive-moon" aria-labelledby="dive-moon-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">Deep dive 03</p>
+      <h2 class="block-title" id="dive-moon-h" data-split>A job you can leave and come back to</h2>
+      <p class="block-goal"><span class="block-goal-label">Goal</span> Make one job big enough to take hours, and fair to play in short sessions.</p>
+      
+      <div class="constraints"><p class="constraints-label">Constraints</p><ul class="chips"><li>About two hours with the first washer (estimate)</li><li>$12,000 of pay: 24% of all job money</li><li>Quest performance</li><li>A long walk back from the far side</li></ul></div>
+    </header>
+    <div class="block-body">
+<blockquote class="pull"><p>A big level to clean, which is the moon… multiple parts so the player can save and return since it could take multiple hours… see the earth… every part separated with a visual separation.</p><cite>My brief for the level, 29 October 2026</cite></blockquote>
+<div class="split split--wide-b split--center"><div class="split-a"><figure class="diagram" data-diagram>
+  <figcaption class="diagram-title">Base camp and five areas</figcaption>
+  <div class="diagram-scroll" data-lenis-prevent tabindex="0" aria-label="Base camp and five areas (scrolls sideways on small screens)">
+    <svg class="dg" viewBox="0 0 800 520" style="min-width:520px" role="img" aria-labelledby="dg3-t dg3-d" preserveAspectRatio="xMidYMid meet">
+      <title id="dg3-t">Base camp and five areas</title>
+      <desc id="dg3-d">A base camp in the middle with five areas around it at equal angles: Landing Pad, Habitat Ring, Solar Farm, Rover Depot and Observatory, each with its size and pay.</desc>
+      <defs><marker id="dg3-arrow" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path class="dg-arrow" d="M0,0.8 L9.2,5 L0,9.2 z"/></marker></defs>
+      <g class="dg-groups"></g>
+      <g class="dg-edges"><g class="dg-edge" data-order="0.5"><path d="M400.0,194.0 C400.0,148.8 400.0,137.7 400.0,89.5" pathLength="1" marker-end="url(#dg3-arrow)"/></g><g class="dg-edge" data-order="1.5"><path d="M468.0,262.0 C520.9,262.0 516.3,196.0 572.2,196.0" pathLength="1" marker-end="url(#dg3-arrow)"/></g><g class="dg-edge" data-order="2.5"><path d="M400.0,330.0 C400.0,406.4 556.0,341.1 556.0,420.5" pathLength="1" marker-end="url(#dg3-arrow)"/></g><g class="dg-edge" data-order="3.5"><path d="M400.0,330.0 C400.0,406.4 244.0,341.1 244.0,420.5" pathLength="1" marker-end="url(#dg3-arrow)"/></g><g class="dg-edge" data-order="4.5"><path d="M332.0,262.0 C278.5,262.0 282.5,196.0 226.0,196.0" pathLength="1" marker-end="url(#dg3-arrow)"/></g></g>
+      <g class="dg-nodes"><g class="dg-node dg-node--circle dg-node--accent" data-order="0" style="transform-origin:400px 262px"><circle class="dg-shape" cx="400" cy="262" r="68"/><text class="dg-label" x="400" y="258.2">Base camp</text><text class="dg-sub" x="400" y="275.2">spawn · board · duck</text></g><g class="dg-node dg-node--box" data-order="1" style="transform-origin:400px 58px"><rect class="dg-shape" x="325" y="29.5" width="150" height="57" rx="12"/><text class="dg-label" x="400" y="54.2">1 Landing Pad</text><text class="dg-sub" x="400" y="71.2">172 m² · $2,743</text></g><g class="dg-node dg-node--box" data-order="2" style="transform-origin:652px 196px"><rect class="dg-shape" x="575.2" y="167.5" width="153.60000000000002" height="57" rx="12"/><text class="dg-label" x="652" y="192.2">2 Habitat Ring</text><text class="dg-sub" x="652" y="209.2">175 m² · $2,787</text></g><g class="dg-node dg-node--box" data-order="3" style="transform-origin:556px 452px"><rect class="dg-shape" x="481" y="423.5" width="150" height="57" rx="12"/><text class="dg-label" x="556" y="448.2">3 Solar Farm</text><text class="dg-sub" x="556" y="465.2">89 m² · $1,421</text></g><g class="dg-node dg-node--box" data-order="4" style="transform-origin:244px 452px"><rect class="dg-shape" x="169" y="423.5" width="150" height="57" rx="12"/><text class="dg-label" x="244" y="448.2">4 Rover Depot</text><text class="dg-sub" x="244" y="465.2">109 m² · $1,729</text></g><g class="dg-node dg-node--box" data-order="5" style="transform-origin:148px 196px"><rect class="dg-shape" x="73" y="167.5" width="150" height="57" rx="12"/><text class="dg-label" x="148" y="192.2">5 Observatory</text><text class="dg-sub" x="148" y="209.2">133 m² · $2,120</text></g></g>
+    </svg>
+  </div>
+  
+  <p class="diagram-caption">Each area pays 90% of its share the moment it’s spotless. Hand-in at 100% pays the last 10% ($1,200) plus the 5-star bonus ($1,200).</p>
+  <details class="as-text"><summary>Read the diagram as text</summary><ul><li>Base camp → 1 Landing Pad</li><li>Base camp → 2 Habitat Ring</li><li>Base camp → 3 Solar Farm</li><li>Base camp → 4 Rover Depot</li><li>Base camp → 5 Observatory</li></ul></details>
+</figure></div><div class="split-b"><ul class="list"><li>A base-camp deck in the middle, and five areas on a 36 m ring at 72° steps. Each area is a 14.5 m circle with its own colour, a glowing boundary with 24 beacons, a gate with a live “% CLEAN” sign, and a lit path from camp.</li><li>You spawn facing north, where the Earth hangs 20° above the horizon right above Area 1. A signpost points to each area, and a mission board shows each area’s % and pay, then “PAID”.</li><li>27 cleanables cover 678.6 m². The job % is weighted by surface area, so twelve small solar panels don’t count as much as the 114 m² landing pad. It’s the only job weighted this way.</li><li>Areas in progress never lower the company rating, and half-cleaned objects save every 30 seconds.</li><li>Moon gravity (1.62 m/s²), a 1.2 m jump that lasts 2.4 s, and power-wash jet flight: spray the bare ground and it lifts you.</li></ul></div></div>
+<div class="decisions"><article class="decision"><h4>Areas, not one big job</h4><p>Five areas done in any order, each paid on completion, so the job splits across sessions without losing anything.</p></article><article class="decision"><h4>Open early anyway</h4><p>It opens at level 3 even though it’s the biggest job. My check: “It skips no gate (without it the player is level 7 by Car Wash 4 anyway) and its pay matches the other jobs per hour of work (≈ 2 h with PW L1), so it was left as is.”</p></article><article class="decision"><h4>Answer the brief with landmarks</h4><p>The Earth above Area 1 and a colour per area answer “see the earth” and “visual separation”. The duck sits 7 m from spawn behind the camp’s supply crates, because every trip passes through camp.</p></article></div>
+<p>The level was built on 29 October. The area fanfare, Moon walking and low gravity followed on 2 November; on 3–4 November the jet flight was reworked to be “more smooth and less speedy”, and on 6 November the mission boards started showing each area’s pay. Still open: fast-travel pads, because “the walk back from the far side takes a while”.</p>
+<div class="gallery gallery--2"><figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/level-moon-base-overview-960.webp" srcset="/media/cleaning-simulator-vr/level-moon-base-overview-480.webp 480w, /media/cleaning-simulator-vr/level-moon-base-overview-960.webp 960w, /media/cleaning-simulator-vr/level-moon-base-overview-1280.webp 1280w" sizes="(min-width: 1100px) 760px, 100vw" width="1280" height="720" alt="The Moon Base job picture: a lander under the Earth on a grey lunar surface." loading="lazy" decoding="async"></div>
+  <figcaption>The job’s picture on the board: the lander under the Earth.</figcaption>
+</figure><figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/gameplay-moon-base-panel-960.webp" srcset="/media/cleaning-simulator-vr/gameplay-moon-base-panel-480.webp 480w, /media/cleaning-simulator-vr/gameplay-moon-base-panel-960.webp 960w, /media/cleaning-simulator-vr/gameplay-moon-base-panel-1600.webp 1600w, /media/cleaning-simulator-vr/gameplay-moon-base-panel-2400.webp 2400w" sizes="(min-width: 1100px) 760px, 100vw" width="2560" height="1440" alt="Power-washing a dusty solar panel on the Moon with a rocket in the background." loading="lazy" decoding="async"></div>
+  <figcaption>Washing a panel in the Solar Farm, the smallest area.</figcaption>
+</figure></div>
+    </div>
+  </div>
+</section>
+<section class="block block--dive" id="dive-momiji" data-section="dive-momiji" aria-labelledby="dive-momiji-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">Deep dive 04</p>
+      <h2 class="block-title" id="dive-momiji-h" data-split>A leaf-herding puzzle around one object</h2>
+      <p class="block-goal"><span class="block-goal-label">Goal</span> Turn the leaf blower into a puzzle with a payoff: clear a courtyard, uncover something, and be rewarded for it.</p>
+      
+      <div class="constraints"><p class="constraints-label">Constraints</p><ul class="chips"><li>Leaves are simulated objects pushed by air, not erased like dirt</li><li>Leaf progress isn’t saved, so leaf jobs hand in only at 100%</li><li>Built in two days, fully baked lighting for Quest</li></ul></div>
+    </header>
+    <div class="block-body">
+<p>My idea was “a big object in the middle buried in the leaves, red Japanese leaves.” You clear a temple courtyard by blowing 6,500 maple leaves into one corner, uncover a giant sleeping cat statue, wash the moss off it, and when you hand in, the cat wakes up: the Zs stop, a bell jingles, its eyes open one at a time, and it purrs.</p>
+<div class="split split--wide-a"><div class="split-a"><ul class="list"><li>A walled courtyard about 14 × 14 m. You spawn just inside the closed vermilion gate, facing the buried cat.</li><li>Mochi, the cat statue (about 3 × 5 m), is the only cleanable object. 34% of the leaves start on top of it; smaller piles fill three corners.</li><li>The goal circle (2.05 m radius) sits in the north-east corner, touching the walls. Blowing leaves back out undoes completion until you hand in.</li><li>Invisible leaf-only walls stand about 1 m inside the curbs, so you can always get behind a pile and blow it back out.</li><li>The duck hides in the west moss bed, by a bamboo deer-scarer that fills, tips and clonks.</li></ul></div><div class="split-b"><figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/map-momiji-garden-top-down-960.webp" srcset="/media/cleaning-simulator-vr/map-momiji-garden-top-down-480.webp 480w, /media/cleaning-simulator-vr/map-momiji-garden-top-down-960.webp 960w, /media/cleaning-simulator-vr/map-momiji-garden-top-down-1045.webp 1045w" sizes="(min-width: 1100px) 760px, 100vw" width="1045" height="1185" alt="Schematic top-down map of Momiji Garden: the cat statue in the middle, leaf piles, the goal circle in the north-east corner, the stepping-stone path and the duck." loading="lazy" decoding="async"></div>
+  <figcaption>Top-down schematic, generated from the scene data.</figcaption>
+</figure></div></div>
+<div class="decisions"><article class="decision"><h4>A cat, not a bell</h4><p>I picked the sleeping cat over a giant stone turtle (“the best shape for leaves, calmer”), a fallen temple bell (“ring it at the end, but it’s a religious object”) and a giant Daruma (“red on red, so no”).</p></article><article class="decision"><h4>Corners are a tool, not a trap</h4><p>“Blow along a wall into a corner and the leaves turn the corner and carry on up the next wall.” The goal circle touches the walls, a rule carried over from Gazebo Garden.</p></article><article class="decision"><h4>Keep the gate closed</h4><p>“The outside ground looked bad through the open gate.” A closed gate also frames the courtyard as one space.</p></article></div>
+<ul class="stats"><li class="stat"><span class="stat-value" data-count>39% → 1.6%</span><span class="stat-label">leaves left stuck in a corner, before and after corner escape</span></li><li class="stat"><span class="stat-value" data-count>4% → 83%</span><span class="stat-label">leaves that turn a corner when blown along a wall</span></li><li class="stat"><span class="stat-value" data-count>6,500</span><span class="stat-label">leaves, each one simulated</span></li></ul>
+<div class="gallery gallery--2"><figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/gameplay-momiji-sleeping-cat-960.webp" srcset="/media/cleaning-simulator-vr/gameplay-momiji-sleeping-cat-480.webp 480w, /media/cleaning-simulator-vr/gameplay-momiji-sleeping-cat-960.webp 960w, /media/cleaning-simulator-vr/gameplay-momiji-sleeping-cat-1600.webp 1600w, /media/cleaning-simulator-vr/gameplay-momiji-sleeping-cat-2400.webp 2400w" sizes="(min-width: 1100px) 760px, 100vw" width="2560" height="1440" alt="Washing moss off the giant sleeping cat statue in the temple courtyard." loading="lazy" decoding="async"></div>
+  <figcaption>Washing the moss off Mochi.</figcaption>
+</figure><figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/gameplay-leaf-goal-ring-complete-960.webp" srcset="/media/cleaning-simulator-vr/gameplay-leaf-goal-ring-complete-480.webp 480w, /media/cleaning-simulator-vr/gameplay-leaf-goal-ring-complete-960.webp 960w, /media/cleaning-simulator-vr/gameplay-leaf-goal-ring-complete-1600.webp 1600w, /media/cleaning-simulator-vr/gameplay-leaf-goal-ring-complete-2400.webp 2400w" sizes="(min-width: 1100px) 760px, 100vw" width="2560" height="1440" alt="A leaf goal ring glowing green once enough leaves are inside it." loading="lazy" decoding="async"></div>
+  <figcaption>The same goal mechanic in Gazebo Garden: the ring turns green when it’s full.</figcaption>
+</figure></div>
+    </div>
+  </div>
+</section>
+<section class="breather" id="board-intro" data-section="board-intro">
+  <div class="breather-inner">
+    <p class="breather-kicker">Level design</p>
+    <p class="breather-text" data-split>20 jobs. Each with a client, a brief, a hidden duck and usually a twist.</p>
+    
+    
+  </div>
+</section>
+<section class="block" id="jobs" data-section="jobs" aria-labelledby="jobs-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">The job board</p>
+      <h2 class="block-title" id="jobs-h" data-split>All 20 jobs, in board order</h2>
+      
+      <p class="block-intro">I designed every job’s layout, objectives, secret and twist. Pay and level gates come straight from the game’s data.</p>
+      
+    </header>
+    <div class="block-body">
+<ul class="cards cards--4 job-board"><li class="card" data-client="Charlie"><p class="card-meta">Job 01 · Level 0</p><h4 class="card-title">Living Room Floor</h4><div class="card-body"><p>Guide the robot vacuum over a living-room floor. Mischief re-dirties it with pawprints.</p></div><p class="card-foot">$500 · 150 XP</p></li><li class="card" data-client="Travis"><p class="card-meta">Job 02 · Level 0</p><h4 class="card-title">Kitchen</h4><div class="card-body"><p>Sponge four plates, bin 12 pieces of trash, take the bag outside. Prank-free.</p></div><p class="card-foot">$500 · 200 XP</p></li><li class="card" data-client="Lifeguard Rita"><p class="card-meta">Job 03 · Level 1</p><h4 class="card-title">Sunnyside Lido</h4><div class="card-body"><p>Scrub a drained 1962 lido from the shallow end to the deep end. Teddy needs rescuing.</p></div><p class="card-foot">$850 · 250 XP</p></li><li class="card" data-client="Farmer McCorn"><p class="card-meta">Job 04 · Level 2</p><h4 class="card-title">UFO Crash Site</h4><div class="card-body"><p>Wash a crashed saucer in a crop circle. A cow is stuck in the tractor beam.</p></div><p class="card-foot">$1,050 · 300 XP</p></li><li class="card" data-client="Vince"><p class="card-meta">Job 05 · Level 3</p><h4 class="card-title">Arcade</h4><div class="card-body"><p>32 surfaces, from sticky floors to claw machines.</p></div><p class="card-foot">$750 · 400 XP</p></li><li class="card" data-client="Alex"><p class="card-meta">Job 06 · Level 3</p><h4 class="card-title">Car Wash</h4><div class="card-body"><p>Wash a child’s pedal car. Prank-free.</p></div><p class="card-foot">$950 · 250 XP</p></li><li class="card" data-client="Rosa"><p class="card-meta">Job 07 · Level 3</p><h4 class="card-title">Gazebo Garden</h4><div class="card-body"><p>Blow 2,000 leaves into a corner circle.</p></div><p class="card-foot">$950 · 250 XP</p></li><li class="card" data-client="Margaret"><p class="card-meta">Job 08 · Level 3</p><h4 class="card-title">Park Yard</h4><div class="card-body"><p>Blow 3,000 leaves into a central circle.</p></div><p class="card-foot">$1,150 · 300 XP</p></li><li class="card" data-client="Lana"><p class="card-meta">Job 09 · Level 3</p><h4 class="card-title">Small House</h4><div class="card-body"><p>Vacuum, sponge plates and clear 28 pieces of trash across four rooms. Prank-free.</p></div><p class="card-foot">$1,250 · 350 XP</p></li><li class="card" data-client="Commander Vega"><p class="card-meta">Job 10 · Level 3</p><h4 class="card-title">Moon Base</h4><div class="card-body"><p>Five areas around a camp, each paid on its own. Jet flight on the Moon.</p></div><p class="card-foot">$12,000 · 2,000 XP</p></li><li class="card" data-client="Max"><p class="card-meta">Job 11 · Level 4</p><h4 class="card-title">Car Wash</h4><div class="card-body"><p>Wash a LADA 2107. Mischief hacks your washer for 12 seconds.</p></div><p class="card-foot">$1,600 · 450 XP</p></li><li class="card" data-client="Rody"><p class="card-meta">Job 12 · Level 4</p><h4 class="card-title">Airplane Wash</h4><div class="card-body"><p>A biplane on lifts, reached with a rolling ladder. Prank-free.</p></div><p class="card-foot">$1,700 · 450 XP</p></li><li class="card" data-client="Diane"><p class="card-meta">Job 13 · Level 4</p><h4 class="card-title">Autumn Backyard</h4><div class="card-body"><p>Blow 5,500 leaves and wash 12 garden objects.</p></div><p class="card-foot">$1,850 · 450 XP</p></li><li class="card" data-client="Oliver"><p class="card-meta">Job 14 · Level 5</p><h4 class="card-title">Outdoor House</h4><div class="card-body"><p>A 30-tile deck and the pool surround. Mischief steals your water tank.</p></div><p class="card-foot">$2,050 · 500 XP</p></li><li class="card" data-client="Grandma Hanako"><p class="card-meta">Job 15 · Level 5</p><h4 class="card-title">Momiji Garden</h4><div class="card-body"><p>6,500 maple leaves over a sleeping cat statue that wakes at hand-in.</p></div><p class="card-foot">$2,300 · 500 XP</p></li><li class="card" data-client="Oliver"><p class="card-meta">Job 16 · Level 6</p><h4 class="card-title">Garage Car</h4><div class="card-body"><p>A 1938 van and a 1950s sedan with caravan. Mischief swaps your tool icons.</p></div><p class="card-foot">$2,400 · 400 XP</p></li><li class="card" data-client="Brandon"><p class="card-meta">Job 17 · Level 6</p><h4 class="card-title">Skate Park</h4><div class="card-body"><p>Ramps, ledges and 16 pieces of trash, while Mischief tosses more.</p></div><p class="card-foot">$3,050 · 450 XP</p></li><li class="card" data-client="Clair"><p class="card-meta">Job 18 · Level 7</p><h4 class="card-title">Bowling</h4><div class="card-body"><p>The whole four-lane club, 97 surfaces. The bowling game opens only at 100%.</p></div><p class="card-foot">$3,950 · 500 XP</p></li><li class="card card--accent" data-client="Victoria"><span class="card-badge">VIP</span><p class="card-meta">Job 19 · Level 5 · 4.5★ · 8 jobs</p><h4 class="card-title">VIP: Mansion Pool Terrace</h4><div class="card-body"><p>A two-level pool terrace before a gala, 65 surfaces.</p></div><p class="card-foot">$4,500 · 550 XP</p></li><li class="card card--accent" data-client="Professor Bigsby"><span class="card-badge">VIP</span><p class="card-meta">Job 20 · Level 7 · 4.9★ · 14 jobs</p><h4 class="card-title">VIP: Giant’s Breakfast</h4><div class="card-body"><p>Shrunk 15×, clean a giant’s kitchen counter. Soap bubbles pop.</p></div><p class="card-foot">$6,000 · 650 XP</p></li></ul>
+<p class="note">Retired or cut along the way: two park jobs (replaced after launch), a laundromat, side tasks in three jobs, two replay modes, the broom (now a robot vacuum), grass cutting and a Halloween garage.</p>
+    </div>
+  </div>
+</section>
+<section class="block" id="results" data-section="results" aria-labelledby="results-h">
+  <div class="sheet">
+    <header class="block-head">
+      <p class="block-kicker">Where it stands</p>
+      <h2 class="block-title" id="results-h" data-split>Released, and still growing</h2>
+      
+      
+      
+    </header>
+    <div class="block-body">
+<p>Cleaning Simulator VR went out as a public build on the Meta Horizon Store on 12 October 2026 (v0.4.0), with updates on 27 and 28 October (0.5.0 and 0.5.1). Version 0.6.0, committed on 6 November, has 20 jobs (18 regular and 2 VIP), the tutorial, the Pro Tool Trial, Clean Rush and 25 Meta achievements, in English, German and French.</p>
+<figure class="table table--compact">
+  <figcaption class="table-title">Release history</figcaption>
+  <div class="table-wrap" data-lenis-prevent tabindex="0"><table><thead><tr><th scope="col">Date</th><th scope="col">Version</th><th scope="col">What came with it</th></tr></thead><tbody><tr><th scope="row">18 May 2026</th><td>First Quest build</td><td>Development build on device</td></tr><tr><th scope="row">12 Oct 2026</th><td>0.4.0</td><td>Public store build</td></tr><tr><th scope="row">27–28 Oct 2026</th><td>0.5.0 · 0.5.1</td><td>New icon and splash, foam tanks; arcade fixes</td></tr><tr><th scope="row">6 Nov 2026</th><td>0.6.0 (committed)</td><td>Moon Base, Momiji Garden, leaf-blower tiers, refills per litre</td></tr></tbody></table></div>
+  
+</figure>
+<figure class="compare" data-compare>
+  <div class="compare-stage">
+    <div class="compare-after"><img src="/media/cleaning-simulator-vr/level-sunnyside-lido-teddy-960.webp" srcset="/media/cleaning-simulator-vr/level-sunnyside-lido-teddy-480.webp 480w, /media/cleaning-simulator-vr/level-sunnyside-lido-teddy-960.webp 960w, /media/cleaning-simulator-vr/level-sunnyside-lido-teddy-1600.webp 1600w, /media/cleaning-simulator-vr/level-sunnyside-lido-teddy-2400.webp 2400w" sizes="(min-width: 1100px) 900px, 100vw" width="2560" height="1440" alt="The drained Sunnyside Lido with beach huts, a slide and Teddy waiting on the deck." loading="lazy" decoding="async"><span class="compare-tag compare-tag--after">Oct 2026</span></div>
+    <div class="compare-before"><img src="/media/cleaning-simulator-vr/before-2026-06-basketball-shark-840.webp" srcset="/media/cleaning-simulator-vr/before-2026-06-basketball-shark-480.webp 480w, /media/cleaning-simulator-vr/before-2026-06-basketball-shark-840.webp 840w" sizes="(min-width: 1100px) 900px, 100vw" width="840" height="472" alt="June 2026 prototype: a basketball hoop minigame with a shark plush." loading="lazy" decoding="async"><span class="compare-tag compare-tag--before">June 2026</span></div>
+    <input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
+  </div>
+  <figcaption>June 2026 prototype (a hoop minigame and the shark plush that became Mischief) against the Lido job today.</figcaption>
+</figure>
+<div class="gallery gallery--3"><figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/gameplay-ufo-saucer-hull-hud-960.webp" srcset="/media/cleaning-simulator-vr/gameplay-ufo-saucer-hull-hud-480.webp 480w, /media/cleaning-simulator-vr/gameplay-ufo-saucer-hull-hud-960.webp 960w, /media/cleaning-simulator-vr/gameplay-ufo-saucer-hull-hud-1600.webp 1600w, /media/cleaning-simulator-vr/gameplay-ufo-saucer-hull-hud-2400.webp 2400w" sizes="(min-width: 1100px) 760px, 100vw" width="2560" height="1440" alt="Washing the hull of a crashed UFO in a cornfield, with soap bubbles and a progress bar reading Saucer Hull 77 percent." loading="lazy" decoding="async"></div>
+  <figcaption>UFO Crash Site.</figcaption>
+</figure><figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/gameplay-giants-breakfast-yolk-960.webp" srcset="/media/cleaning-simulator-vr/gameplay-giants-breakfast-yolk-480.webp 480w, /media/cleaning-simulator-vr/gameplay-giants-breakfast-yolk-960.webp 960w, /media/cleaning-simulator-vr/gameplay-giants-breakfast-yolk-1600.webp 1600w, /media/cleaning-simulator-vr/gameplay-giants-breakfast-yolk-2400.webp 2400w" sizes="(min-width: 1100px) 760px, 100vw" width="2560" height="1440" alt="Foam covering a giant egg yolk on a kitchen counter, seen at toy scale." loading="lazy" decoding="async"></div>
+  <figcaption>VIP: Giant’s Breakfast, at 1/15 scale.</figcaption>
+</figure><figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/level-vip-mansion-sunset-960.webp" srcset="/media/cleaning-simulator-vr/level-vip-mansion-sunset-480.webp 480w, /media/cleaning-simulator-vr/level-vip-mansion-sunset-960.webp 960w, /media/cleaning-simulator-vr/level-vip-mansion-sunset-1600.webp 1600w, /media/cleaning-simulator-vr/level-vip-mansion-sunset-2400.webp 2400w" sizes="(min-width: 1100px) 760px, 100vw" width="2560" height="1440" alt="A mansion pool terrace at sunset." loading="lazy" decoding="async"></div>
+  <figcaption>VIP: Mansion Pool Terrace.</figcaption>
+</figure><figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/garage-hub-shop-jobs-rush-boards-960.webp" srcset="/media/cleaning-simulator-vr/garage-hub-shop-jobs-rush-boards-480.webp 480w, /media/cleaning-simulator-vr/garage-hub-shop-jobs-rush-boards-960.webp 960w, /media/cleaning-simulator-vr/garage-hub-shop-jobs-rush-boards-1600.webp 1600w, /media/cleaning-simulator-vr/garage-hub-shop-jobs-rush-boards-2400.webp 2400w" sizes="(min-width: 1100px) 760px, 100vw" width="2560" height="1440" alt="The garage hub in VR with the shop, the job board with VIP cards, and the Clean Rush board." loading="lazy" decoding="async"></div>
+  <figcaption>The garage hub: shop, job board, Clean Rush.</figcaption>
+</figure><figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/motif-hidden-duck-hint-ufo-960.webp" srcset="/media/cleaning-simulator-vr/motif-hidden-duck-hint-ufo-480.webp 480w, /media/cleaning-simulator-vr/motif-hidden-duck-hint-ufo-960.webp 960w, /media/cleaning-simulator-vr/motif-hidden-duck-hint-ufo-1600.webp 1600w, /media/cleaning-simulator-vr/motif-hidden-duck-hint-ufo-2400.webp 2400w" sizes="(min-width: 1100px) 760px, 100vw" width="2560" height="1440" alt="A hint card for a hidden duck: at the foot of the saucer ramp, behind Zorp the alien’s feet." loading="lazy" decoding="async"></div>
+  <figcaption>A duck hint.</figcaption>
+</figure><figure class="media" data-zoom>
+  <div class="media-frame"><img src="/media/cleaning-simulator-vr/achievements-icon-set-960.webp" srcset="/media/cleaning-simulator-vr/achievements-icon-set-480.webp 480w, /media/cleaning-simulator-vr/achievements-icon-set-960.webp 960w, /media/cleaning-simulator-vr/achievements-icon-set-1600.webp 1600w, /media/cleaning-simulator-vr/achievements-icon-set-1648.webp 1648w" sizes="(min-width: 1100px) 760px, 100vw" width="1648" height="1376" alt="Contact sheet of all 25 achievement icons, colour-coded by category." loading="lazy" decoding="async"></div>
+  <figcaption>The 25 achievements.</figcaption>
+</figure></div>
+    </div>
+  </div>
+</section>
+  <section class="case-end" aria-label="Next project">
+    <a class="case-next" href="/work/work-at-heights/" data-world-target="work-at-heights">
+      <span class="case-next-label">Roll to the next world</span>
+      <span class="case-next-title" data-font="work-at-heights">Work at Heights</span>
+      <span class="case-next-pitch">VR fall-protection training where an on-device AI checks the hazards you photograph.</span>
+      <span class="case-next-arrow" aria-hidden="true">→</span>
+    </a>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-cta">Want to talk design? <a href="mailto:jebri.oussama.formal@gmail.com" class="footer-email">jebri.oussama.formal@gmail.com</a></p>
+    <p class="footer-meta"><span>© Oussama Jebri</span><a href="https://www.linkedin.com/in/jebri-oussama-86080621b/" rel="me noopener" target="_blank">LinkedIn</a><a href="/credits/">Credits</a><span>Last updated November 2026</span></p>
+  </div>
+</footer>
+<div class="hud" id="hud" aria-hidden="true"></div>
+<div class="transition-layer" id="transition-layer" aria-hidden="true"></div>
+<div class="sr-only" id="announcer" aria-live="polite"></div>
+<script type="application/json" id="site-data">{"projects":[{"slug":"cleaning-simulator-vr","title":"Cleaning Simulator VR","url":"/work/cleaning-simulator-vr/","index":0,"pitch":"Run a VR cleaning business across 20 jobs, from a living-room floor to a Moon base.","short":"Cleaning Simulator"},{"slug":"work-at-heights","title":"Work at Heights","url":"/work/work-at-heights/","index":1,"pitch":"VR fall-protection training where an on-device AI checks the hazards you photograph.","short":"Work at Heights"},{"slug":"dafoor","title":"Dafoor","url":"/work/dafoor/","index":2,"pitch":"Mobile quiz battles: ten 15-second questions where speed and difficulty set the score.","short":"Dafoor"},{"slug":"eco-rescue","title":"Eco Rescue","url":"/work/eco-rescue/","index":3,"pitch":"Crash-land on a volcanic island, survive with friends, and rebuild a helicopter to escape.","short":"Eco Rescue"},{"slug":"shadow-links","title":"Shadow Links","url":"/work/shadow-links/","index":4,"pitch":"Top-down 4v1 horror: four Survivors are the only light, one Killer owns the dark.","short":"Shadow Links"}],"email":"jebri.oussama.formal@gmail.com"}</script>
+<script type="module" src="/assets/main-DOcWPvcg.js"></script>
+</body>
+</html>
