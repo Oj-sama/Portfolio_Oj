@@ -2,7 +2,6 @@
 import { mountReveals } from './reveal.js';
 import { mountReel } from './reel.js';
 import { mountCompare, mountLightbox, mountToc, mountCopy, mountCharts, mountVideos } from './widgets.js';
-import { demos } from '../demos/registry.js';
 import { worlds } from '../worlds/registry.js';
 
 export function mountPage(app, { initial }) {
@@ -20,25 +19,6 @@ export function mountPage(app, { initial }) {
   add(mountCharts(root));
   add(mountVideos(root, app));
 
-  // Demos load when they come near the viewport.
-  const io = new IntersectionObserver((entries) => {
-    for (const e of entries) {
-      if (!e.isIntersecting) continue;
-      io.unobserve(e.target);
-      const box = e.target;
-      const load = demos[box.dataset.demo];
-      if (!load) continue;
-      load().then((m) => {
-        if (!box.isConnected) return;
-        const stage = box.querySelector('[data-demo-stage]');
-        const off = m.mount(stage, app, box);
-        box.classList.add('is-ready');
-        add(off);
-      }).catch((err) => console.error('[demo]', box.dataset.demo, err));
-    }
-  }, { rootMargin: '600px 0px' });
-  root.querySelectorAll('[data-demo]').forEach((d) => io.observe(d));
-  add(() => io.disconnect());
 
   // World-specific extras for case pages (HUD, cursor, scroll effects).
   const world = html.dataset.world;

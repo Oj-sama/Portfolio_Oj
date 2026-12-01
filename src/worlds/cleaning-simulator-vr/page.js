@@ -16,13 +16,13 @@ const DUCK_SVG = `<svg viewBox="0 0 64 56" aria-hidden="true" focusable="false">
 </svg>`;
 
 const SPOTS = [
-  { sel: '#what-i-did .others', cls: 'is-tr' },
-  { sel: '#in-60-seconds .pillar:nth-child(2)', cls: 'is-br' },
+  { sel: '#my-part .wb-team', cls: 'is-tr' },
+  { sel: '#process .wb-loop-row:nth-child(2) .wb-loop-res', cls: 'is-br' },
   { sel: '#dive-feel .decision:nth-child(3)', cls: 'is-tr' },
-  { sel: '#jobs .job-board > li:nth-child(10)', cls: 'is-br' }, // the Moon Base card: its duck hides at camp
-  { sel: '#results .gallery .media:nth-child(5) .media-frame', cls: 'is-tl' }, // next to the duck-hint picture
+  { sel: '#levels .job-board > li:nth-child(14)', cls: 'is-br' }, // the Moon Base card: its duck hides at camp
+  { sel: '#the-game .gallery .media:nth-child(3) .media-frame', cls: 'is-tl' }, // the garage hub
 ];
-const FALLBACKS = ['#dive-economy .callout', '#dive-moon .decision:nth-child(2)', '.case-next', '#dive-momiji .stats', '.facts-grid'];
+const FALLBACKS = ['#dive-economy .callout', '#dive-coop .wb-comment:nth-child(2)', '.case-next', '#levels .compare', '.facts-grid'];
 
 const read = (k) => { try { return JSON.parse(sessionStorage.getItem(k) || 'null'); } catch { return null; } };
 const write = (k, v) => { try { sessionStorage.setItem(k, JSON.stringify(v)); } catch { /* ignore */ } };

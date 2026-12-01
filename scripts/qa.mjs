@@ -22,7 +22,11 @@ for (const mode of modes) {
     const errors = [];
     page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
     page.on('pageerror', (e) => errors.push(`pageerror: ${e.message}`));
-    page.on('requestfailed', (r) => { if (!r.url().includes('favicon')) errors.push(`failed: ${r.url()}`); });
+    page.on('requestfailed', (r) => {
+      // Browsers cancel media range requests as a matter of course; only a real error counts.
+      if (r.resourceType() === 'media' && /ERR_ABORTED/.test(r.failure()?.errorText || '')) return;
+      if (!r.url().includes('favicon')) errors.push(`failed: ${r.url()} (${r.failure()?.errorText || ''})`);
+    });
     await page.goto(base + route, { waitUntil: 'networkidle', timeout: 60000 });
     // scroll through so lazy images and demos load
     await page.evaluate(async () => {

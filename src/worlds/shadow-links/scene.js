@@ -147,7 +147,7 @@ export default function createWorld(ctx) {
 
   // Click the dark (not the page's content) to fire a Burst: a single flash, at most once a second.
   // It stuns the Killer if it's close, and the watchers' eyes flinch shut.
-  const CONTENT = 'a, button, input, textarea, select, label, summary, details, .sheet, .reel-card, .reel-drum, .case-role, figure, .demo, .chrome, .pager, .facts, .toc, .stats, .breather-inner, .case-hero-text, .site-footer, .contact-inner, .sl-hud';
+  const CONTENT = 'a, button, input, textarea, select, label, summary, details, .sheet, .reel-card, .reel-drum, .case-role, figure, .chrome, .pager, .facts, .toc, .stats, .breather-inner, .case-hero-text, .site-footer, .contact-inner, .sl-hud';
   let lastBurst = -1e9, offPointer = null;
   const onPointerDown = (pt) => {
     if (ctx.stage.current?.id !== 'shadow-links' || ctx.reducedMotion) return;

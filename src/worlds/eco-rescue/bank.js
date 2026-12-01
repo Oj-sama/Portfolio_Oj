@@ -1,5 +1,5 @@
 // One wallet for the whole Eco Rescue world, like the game's Bank: the scene's animals,
-// the HUD and the "Craft it" demo all read and write the same balance and parts.
+// the HUD all read and write the same balance and parts.
 const PARTS = ['main-rotor', 'tail-rotor', 'left-door', 'right-door'];
 const listeners = new Set();
 

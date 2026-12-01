@@ -32,13 +32,13 @@ Every page is a real HTML file, so links like `/work/dafoor/` work on any host a
 | New screenshots | add them to `D:\Portfolio\intake\<project>\media\`, run `npm run media`, then use the file name (without extension) in a `figure` block |
 | Gameplay clips | put an `.mp4` in `public/video/` and add `{ t: 'video', src: 'video/name.mp4', poster: 'image-name', caption: '…' }` to a page |
 
-The block types a page can use (paragraphs, figures, galleries, diagrams, charts, tables, demos, video…) are listed in `site/blocks.js`.
+The block types a page can use (paragraphs, figures, galleries, diagrams, charts, tables, video…) are listed in `site/blocks.js`.
 
 ## How it's built
 
 - **Vite + plain JavaScript**. Pages are rendered from the content files by `site/render.js` (in dev on each request, at build time to static HTML).
 - **three.js** draws the animated world behind each page (`src/worlds/<project>/scene.js`). **GSAP** and **Lenis** handle motion and smooth scrolling.
-- Each world also has a page-change cinematic (`transition.js`) and extras for its case page (`page.js`). The playable system demos are in `src/demos/`.
+- Each world also has a page-change cinematic (`transition.js`) and extras for its case page (`page.js`).
 - Colours and fonts per world are design tokens in `src/styles/tokens.css`; world decoration lives in `src/styles/worlds/`.
 
 ## Checks

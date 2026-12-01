@@ -19,6 +19,103 @@
   ],
   "alpha": false
  },
+ "cleaning-simulator-vr/clip-cs-giants-breakfast": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/clip-cs-graphics-before-after": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/clip-cs-leaves-stuck": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/clip-cs-moon-base": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/clip-cs-moon-lander": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/clip-cs-prototype-feb": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/clip-cs-reel-every-job": {
+  "w": 540,
+  "h": 960,
+  "widths": [
+   480,
+   540
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/clip-cs-reel-lido": {
+  "w": 540,
+  "h": 960,
+  "widths": [
+   480,
+   540
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/clip-cs-reel-tools": {
+  "w": 540,
+  "h": 960,
+  "widths": [
+   480,
+   540
+  ],
+  "alpha": false
+ },
+ "cleaning-simulator-vr/clip-cs-washer-before-after": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
  "cleaning-simulator-vr/concept-clean-rush-leaderboard": {
   "w": 1230,
   "h": 1278,
@@ -349,6 +446,46 @@
    960,
    1600,
    2078
+  ],
+  "alpha": false
+ },
+ "work-at-heights/clip-wah-boom-lift": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "work-at-heights/clip-wah-hub": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "work-at-heights/clip-wah-locker-room": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "work-at-heights/clip-wah-roof-lifeline": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
   ],
   "alpha": false
  },
@@ -941,6 +1078,77 @@
    256
   ],
   "alpha": true
+ },
+ "shadow-links/cast-lineup-3d": {
+  "w": 2648,
+  "h": 1066,
+  "widths": [
+   480,
+   960,
+   1600,
+   2400
+  ],
+  "alpha": false
+ },
+ "shadow-links/clip-sl-killer-near": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "shadow-links/clip-sl-light-link": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "shadow-links/clip-sl-menu": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "shadow-links/clip-sl-mire-mother": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "shadow-links/clip-sl-shade-rise": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "shadow-links/clip-sl-skirmish": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
  },
  "shadow-links/concept-fighter": {
   "w": 404,

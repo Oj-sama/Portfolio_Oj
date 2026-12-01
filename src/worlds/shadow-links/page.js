@@ -1,5 +1,5 @@
 // Case-page extras for Shadow Links:
-// - a HUD where the Killer's 10 HP drain as you read (gold segments on #26262B);
+// - a HUD where the Killer's 1,400 HP (10 segments) drain as you read (gold segments on #26262B);
 // - a soft warm Lantern glow that follows the cursor over the page;
 // - while you read the combat section, the Killer gets closer: the header glow flickers
 //   gently (small, low-contrast) and the eyes in the scene come forward;
@@ -14,7 +14,7 @@ export function mount(app, { root, page }) {
   const hud = document.createElement('div');
   hud.className = 'sl-hud is-hidden';
   hud.setAttribute('aria-hidden', 'true');
-  hud.innerHTML = `<div class="sl-hud-row"><span class="sl-hud-label">Killer <b data-hp>10</b> / 10 HP</span></div>
+  hud.innerHTML = `<div class="sl-hud-row"><span class="sl-hud-label">Killer <b data-hp>1,400</b> / 1,400 HP</span></div>
     <div class="sl-hud-bar">${'<span class="sl-hud-seg is-on"></span>'.repeat(10)}</div>`;
   (app.hud || document.body).appendChild(hud);
   const segs = [...hud.querySelectorAll('.sl-hud-seg')];
@@ -31,7 +31,7 @@ export function mount(app, { root, page }) {
       if (lost && motion) { const hit = segs[next]; hit.classList.add('is-hit'); setTimeout(() => hit.classList.remove('is-hit'), 380); }
       hp = next;
       if (hp === 0) label.innerHTML = '<b>Killer down</b> · the sun rises';
-      else label.innerHTML = `Killer <b data-hp>${hp}</b> / 10 HP`;
+      else label.innerHTML = `Killer <b data-hp>${(hp * 140).toLocaleString('en-US')}</b> / 1,400 HP`;
     }
     hud.classList.toggle('is-hidden', scrollY < innerHeight * 0.6);
   };

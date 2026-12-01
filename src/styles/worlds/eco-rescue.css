@@ -74,7 +74,7 @@ html.eco-loot-hover, html.eco-loot-hover body, html.eco-loot-hover main, html.ec
 }
 [data-world="eco-rescue"] .block-kicker { font-family: var(--font-label); letter-spacing: .1em; font-weight: 400; font-size: .86rem; }
 [data-world="eco-rescue"] .block-goal-label { background: var(--leather); color: var(--leather-ink); font-family: var(--font-label); font-weight: 400; }
-[data-world="eco-rescue"] .constraints-label, [data-world="eco-rescue"] .others-title, [data-world="eco-rescue"] .callout-label, [data-world="eco-rescue"] .contrib-group-title, [data-world="eco-rescue"] .fact dt, [data-world="eco-rescue"] .demo-kicker, [data-world="eco-rescue"] .card-meta, [data-world="eco-rescue"] .devlog-meta, [data-world="eco-rescue"] .case-role-label, [data-world="eco-rescue"] .table thead th {
+[data-world="eco-rescue"] .constraints-label, [data-world="eco-rescue"] .others-title, [data-world="eco-rescue"] .callout-label, [data-world="eco-rescue"] .contrib-group-title, [data-world="eco-rescue"] .fact dt, [data-world="eco-rescue"] .card-meta, [data-world="eco-rescue"] .devlog-meta, [data-world="eco-rescue"] .case-role-label, [data-world="eco-rescue"] .table thead th {
   font-family: var(--font-label); font-weight: 400; letter-spacing: .08em;
 }
 [data-world="eco-rescue"] .chips li { background: rgba(255, 250, 238, .55); border-color: var(--panel-line); color: var(--panel-ink-2); }
@@ -189,18 +189,6 @@ html.eco-loot-hover, html.eco-loot-hover body, html.eco-loot-hover main, html.ec
 /* Cards in "What it added up to" */
 [data-world="eco-rescue"] .eco-hooks .card-foot { font-family: var(--font-mono); color: #8f5a12; }
 
-/* Demo box: the satchel */
-[data-world="eco-rescue"] .demo {
-  background: linear-gradient(180deg, #7a5532, var(--leather) 40%, var(--leather-lo));
-  border: 1px solid rgba(0, 0, 0, .55);
-  outline: 1.5px dashed var(--stitch); outline-offset: -7px;
-  border-radius: 20px;
-  color: var(--leather-ink);
-  box-shadow: inset 0 1px 0 rgba(255, 220, 170, .2), 0 30px 60px -30px rgba(0, 0, 0, .9);
-}
-[data-world="eco-rescue"] .demo-kicker { color: var(--gold); }
-[data-world="eco-rescue"] .demo-intro, [data-world="eco-rescue"] .demo-fallback { color: #ecdcc2; }
-
 /* Next world + home card in leather */
 [data-world="eco-rescue"] .case-next, .reel-card[data-world="eco-rescue"] {
   background:
@@ -294,62 +282,3 @@ html.eco-loot-hover, html.eco-loot-hover body, html.eco-loot-hover main, html.ec
 }
 .eco-tx-sub { position: absolute; left: 50%; top: calc(50% + clamp(2.4rem, 6vw, 5rem)); transform: translateX(-50%); margin: 0; font-family: 'Special Elite', monospace; color: #e8c9a2; font-size: clamp(.8rem, 1.6vw, 1rem); letter-spacing: .12em; white-space: nowrap; }
 
-/* ---------- demo: Craft it (eco-craft.js) ---------- */
-.ecc { --s: 44px; padding: 0 clamp(14px, 3vw, 30px) clamp(18px, 3vw, 30px); color: #f8eddd; font-size: .92rem; }
-.ecc-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 18px; align-items: start; }
-.ecc-panel { border-radius: 14px; padding: 14px; background: linear-gradient(180deg, #ae865f, #9c7550); box-shadow: inset 0 0 0 2px #bf9a72, inset 0 2px 10px rgba(0, 0, 0, .25), 0 10px 24px -14px rgba(0, 0, 0, .8); color: #231a10; }
-.ecc-panel h4 { font-family: 'Special Elite', monospace; font-weight: 400; font-size: .95rem; letter-spacing: .04em; margin: 0 0 8px; color: #2a1d10; }
-.ecc-tabs { display: flex; gap: 4px; margin-bottom: 8px; }
-.ecc-tab { flex: 1; padding: 7px 8px; border: 0; border-radius: 8px 8px 4px 4px; background: #8a6440; color: #f8eddd; font-weight: 700; font-size: .84rem; cursor: pointer; box-shadow: inset 0 -2px 0 rgba(0, 0, 0, .25); }
-.ecc-tab[aria-selected="true"] { background: #e8c9a2; color: #231a10; box-shadow: inset 0 0 0 2px #d6bf9f; }
-.ecc-tab .ecc-count { opacity: .7; font-weight: 600; }
-.ecc-bag { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 4px; }
-.ecc-slot {
-  position: relative; aspect-ratio: 1; min-width: 0; padding: 0; border: 0; border-radius: 6px; cursor: pointer;
-  background: linear-gradient(180deg, #ceb187, #c3a478 60%, #b8986b);
-  box-shadow: inset 0 0 0 2px #d6bf9f, inset 0 2px 6px rgba(0, 0, 0, .25);
-  color: #231a10;
-}
-.ecc-slot:disabled { cursor: default; }
-.ecc-slot img { position: absolute; inset: 3px; width: calc(100% - 6px); height: calc(100% - 6px); object-fit: cover; border-radius: 4px; pointer-events: none; }
-.ecc-slot .ecc-n { position: absolute; right: 2px; bottom: 1px; font-family: 'Bitter Variable', serif; font-weight: 800; font-size: .74rem; color: #fff; text-shadow: 0 1px 2px #000, 0 0 3px #000; pointer-events: none; }
-.ecc-slot.is-selected { box-shadow: inset 0 0 0 3px #ffcf5a, 0 0 0 2px #ffcf5a, 0 0 14px rgba(255, 190, 60, .7); }
-.ecc-slot.is-new { animation: ecc-new 1.2s ease-out; }
-@keyframes ecc-new { 0%, 40% { box-shadow: inset 0 0 0 3px #7dff9a, 0 0 18px rgba(125, 255, 154, .9); } }
-.ecc-slot:focus-visible { outline: 3px solid #ffcf5a; outline-offset: 1px; }
-.ecc-craft { margin-top: 12px; display: grid; gap: 8px; }
-.ecc-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-.ecc-row .ecc-slot { width: var(--s); height: var(--s); flex: none; }
-.ecc-row .ecc-slot.is-empty::after { content: attr(data-n); position: absolute; inset: 0; display: grid; place-items: center; color: rgba(60, 40, 20, .4); font-weight: 800; font-size: .8rem; }
-.ecc-arrow, .ecc-btn {
-  border: 0; border-radius: 8px; cursor: pointer; font-weight: 800; font-size: .86rem; padding: 0 12px; height: 36px;
-  background: linear-gradient(180deg, #f3b856, #eaa33b 50%, #cf8a24); color: #231a10;
-  box-shadow: inset 0 1px 0 rgba(255, 245, 210, .6), inset 0 -2px 0 rgba(90, 50, 10, .35);
-}
-.ecc-arrow { width: 40px; padding: 0; font-size: 1.1rem; }
-.ecc-btn--ghost { background: #8a6440; color: #f8eddd; box-shadow: inset 0 -2px 0 rgba(0, 0, 0, .3); }
-.ecc-btn:disabled, .ecc-arrow:disabled { opacity: .45; cursor: not-allowed; }
-.ecc-result { box-shadow: inset 0 0 0 2px #f3b856, inset 0 2px 6px rgba(0, 0, 0, .25) !important; }
-.ecc-hint { font-size: .8rem; color: #24180c; }
-.ecc-hint kbd { font-family: 'JetBrains Mono', monospace; font-size: .74rem; padding: 0 .3em; border-radius: 4px; background: rgba(255, 255, 255, .35); }
-.ecc-wallet { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
-.ecc-money { font-family: 'Bitter Variable', serif; font-weight: 800; font-size: 1.4rem; color: #5a3a08; font-variant-numeric: tabular-nums; }
-.ecc-money::before { content: ''; display: inline-block; width: .8em; height: .8em; margin-right: .35em; border-radius: 50%; vertical-align: -.06em; background: radial-gradient(circle at 35% 30%, #fff1b0, #e9b949 55%, #9c6d16); }
-.ecc-shop { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
-.ecc-shop .ecc-slot .ecc-price { position: absolute; left: 0; right: 0; bottom: -1px; font-size: .62rem; font-weight: 800; text-align: center; color: #fff; text-shadow: 0 1px 2px #000, 0 0 3px #000; pointer-events: none; }
-.ecc-shop .ecc-slot .ecc-stock { position: absolute; top: 2px; right: 3px; font-size: .62rem; font-weight: 800; color: #fff; text-shadow: 0 1px 2px #000; pointer-events: none; }
-.ecc-shop .ecc-slot.is-dim { opacity: .3; cursor: default; }
-.ecc-buy { margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: #e8c9a2; box-shadow: inset 0 0 0 1.5px #bf9a72; min-height: 92px; }
-.ecc-buy-title { font-weight: 800; }
-.ecc-buy-meta { font-size: .82rem; color: #4a3826; margin: 2px 0 8px; }
-.ecc-buy-save { font-size: .8rem; color: #6a3a0a; margin-top: 8px; }
-.ecc-buy-save b { color: #8f2a10; }
-.ecc-status { min-height: 1.5em; margin-top: 12px; padding: 8px 12px; border-radius: 10px; background: rgba(0, 0, 0, .25); color: #f8eddd; font-size: .9rem; }
-.ecc-status b { color: #ffcf5a; }
-.ecc-status.is-bad b { color: #ff9b8a; }
-.ecc-credit { margin-top: 8px; font-size: .74rem; color: #e2cfb2; font-style: italic; }
-.ecc-sheet { margin-top: 8px; }
-.ecc-sheet summary { cursor: pointer; font-weight: 700; font-size: .84rem; color: #231a10; }
-.ecc-sheet ol { margin: 8px 0 0; padding-left: 1.3em; font-size: .78rem; color: #2a1d10; display: grid; gap: 3px; }
-@media (max-width: 900px) { .ecc-grid { grid-template-columns: 1fr; } }
-@media (max-width: 420px) { .ecc { --s: 38px; } .ecc-bag { gap: 3px; } }

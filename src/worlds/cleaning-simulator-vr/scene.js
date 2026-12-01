@@ -839,7 +839,7 @@ export default function createWorld(ctx) {
   };
 
   // ------------------------------------------------ pointer: hold on empty background to spray, click a bubble to pop it
-  const BLOCK = 'a,button,input,select,textarea,label,summary,details,[role="button"],[tabindex]:not([tabindex="-1"]),h1,h2,h3,h4,p,li,dt,dd,figure,blockquote,table,.sheet,.facts,.case-role,.reel-card,.reel-drum,.reel-intro,.chrome,.pager,.toc,.demo,.case-next,.site-footer,.hud,.lightbox,.transition-layer,.contact-inner';
+  const BLOCK = 'a,button,input,select,textarea,label,summary,details,[role="button"],[tabindex]:not([tabindex="-1"]),h1,h2,h3,h4,p,li,dt,dd,figure,blockquote,table,.sheet,.facts,.case-role,.reel-card,.reel-drum,.reel-intro,.chrome,.pager,.toc,.case-next,.site-footer,.hud,.lightbox,.transition-layer,.contact-inner';
   const isBackground = (e) => !(e.target && e.target.closest && e.target.closest(BLOCK));
   let click = null;
   const onDown = (e) => {

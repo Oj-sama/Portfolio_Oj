@@ -1,5 +1,5 @@
-// Eco Rescue case page: the Bank HUD. Looting animals in the scene (only rabbits pay) and
-// buying in the "Craft it" demo move the same balance; finding all four helicopter parts
+// Eco Rescue case page: the Bank HUD. Looting animals in the scene (only rabbits pay) moves
+// the balance; finding all four helicopter parts
 // sends the helicopter flying off the island.
 import { bank, PART_IDS, ITEM_ART, ITEM_NAME } from './bank.js';
 

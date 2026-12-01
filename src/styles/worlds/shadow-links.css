@@ -149,10 +149,6 @@
 [data-world="shadow-links"] .dg-step circle { fill: var(--sl-lantern); }
 [data-world="shadow-links"] .dg-step text { fill: #1a1206; }
 
-/* Demo frame */
-[data-world="shadow-links"] .demo { background: #050608; border-color: rgba(255, 216, 138, .2); box-shadow: inset 0 0 120px rgba(0, 0, 0, .8); }
-[data-world="shadow-links"] .demo-kicker { color: var(--sl-lantern); }
-
 /* Concept art: lit like objects in lantern light */
 [data-world="shadow-links"] .concepts .media img { background: #050608; box-shadow: 0 0 0 1px rgba(255, 216, 138, .12); }
 
@@ -265,37 +261,3 @@
   color: rgba(233, 229, 211, .85); opacity: 0;
 }
 
-/* ---------- Demo: Hold the light ---------- */
-.sld { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(250px, 1fr); border-top: 1px solid rgba(255, 216, 138, .12); }
-.sld-arena { position: relative; background: #020304; min-width: 0; display: grid; align-content: center; }
-.sld-veil[hidden] { display: none; }
-.sld-canvas { display: block; width: 100%; touch-action: none; cursor: crosshair; outline-offset: -3px; }
-.sld-veil { position: absolute; inset: 0; display: grid; place-content: center; gap: .3rem; padding: 16px; text-align: center; background: radial-gradient(closest-side, rgba(2, 3, 4, .3), rgba(2, 3, 4, .72)); color: #f1e8d0; cursor: pointer; }
-.sld-veil-title { font-family: 'Cinzel', Georgia, serif; font-weight: 700; font-size: clamp(1rem, .9rem + .6vw, 1.35rem); letter-spacing: .08em; text-transform: uppercase; text-shadow: 0 0 24px rgba(255, 216, 138, .35); }
-.sld-veil-sub { font-size: .88rem; color: #bdb49d; }
-.sld-panel { padding: 18px 20px 20px; display: grid; gap: 11px; align-content: start; border-left: 1px solid rgba(255, 216, 138, .12); background: #07090c; }
-.sld-read { display: grid; gap: 2px; }
-.sld-k { font-family: var(--font-mono); font-size: .66rem; letter-spacing: .13em; text-transform: uppercase; color: #a1987f; }
-.sld-v { font-weight: 600; color: #efe7d2; font-size: .94rem; }
-.sld-v.is-warn { color: #ffd88a; }
-.sld-ring { display: inline-flex; align-items: center; gap: .6em; font-weight: 600; color: #efe7d2; font-size: .94rem; }
-.sld-ring svg { width: 24px; height: 24px; transform: rotate(-90deg); }
-.sld-ring-bg { fill: none; stroke: #26262b; stroke-width: 4; }
-.sld-ring-fg { fill: none; stroke: #ffd959; stroke-width: 4; stroke-dasharray: 1; stroke-dashoffset: 0; stroke-linecap: round; }
-.sld-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
-.sld-chip { padding: .12em .5em; border-radius: 3px; background: rgba(255, 217, 89, .14); color: #ffd959; font-family: var(--font-mono); font-size: .76rem; }
-.sld-chip.is-next { background: transparent; box-shadow: inset 0 0 0 1px rgba(255, 217, 89, .38); color: #dccb93; }
-.sld-arrow { color: #7d766a; font-size: .78rem; }
-.sld-hp { display: flex; gap: 4px; padding-top: 3px; }
-.sld-hp i { width: 24px; height: 10px; border-radius: 1px; background: #26262b; }
-.sld-hp i.is-on { background: #ffd14d; box-shadow: 0 0 6px rgba(255, 209, 77, .6); }
-.sld-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
-.sld-actions .btn:disabled { opacity: .45; cursor: not-allowed; transform: none; box-shadow: none; }
-.sld-actions kbd { font-size: .72em; padding: .06em .42em; border-radius: 4px; background: rgba(0, 0, 0, .22); }
-.btn--ghost.btn--small kbd { background: rgba(255, 216, 138, .1); }
-.sld-log { min-height: 3.3em; font-size: .84rem; color: #cdc4a9; line-height: 1.45; }
-@media (max-width: 860px) {
-  .sld { grid-template-columns: 1fr; }
-  .sld-panel { border-left: 0; border-top: 1px solid rgba(255, 216, 138, .12); grid-template-columns: 1fr 1fr; }
-  .sld-actions, .sld-log, .sld-read--stuns { grid-column: 1 / -1; }
-}

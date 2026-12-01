@@ -29,7 +29,7 @@ const HERDS = {
     { kinds: ['fox'], band: [0.4, -3] },
   ],
 };
-const BLOCK = 'a, button, input, select, textarea, label, summary, [role="button"], [tabindex]:not([tabindex="-1"]), .sheet, .reel-card, .reel-drum, .chrome, .pager, .hud, .demo, .case-role, .facts, .toc, figure, p, h1, h2, h3, h4, li, dd, dt, table, .stat, .case-next, .site-footer, .lightbox, .eco-hud';
+const BLOCK = 'a, button, input, select, textarea, label, summary, [role="button"], [tabindex]:not([tabindex="-1"]), .sheet, .reel-card, .reel-drum, .chrome, .pager, .hud, .case-role, .facts, .toc, figure, p, h1, h2, h3, h4, li, dd, dt, table, .stat, .case-next, .site-footer, .lightbox, .eco-hud';
 
 export function createFauna(THREE, ctx, shared, { isMobile, quality }) {
   const group = new THREE.Group();

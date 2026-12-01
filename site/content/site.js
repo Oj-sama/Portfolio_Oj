@@ -12,12 +12,12 @@ export const person = {
 
 export const home = {
   title: 'Oussama Jebri — Game Designer',
-  description: 'Game designer: systems, economy and level design. Lead Game Designer on Cleaning Simulator VR for Meta Quest; AI hazard recognition, progression and the web app for a VR safety trainer; quiz scoring for a mobile game; a solo 4v1 horror game in development.',
+  description: 'Game designer: systems, economy and level design. Lead Game Designer on Cleaning Simulator VR for Meta Quest (now with co-op); AI hazard recognition, progression and the web app for a VR safety trainer; quiz scoring for a mobile game; a solo 4v1 horror game in development.',
   eyebrow: 'Game designer',
   // Short and factual: what I do, then what I've done.
   points: [
     'Designs rules, numbers and levels',
-    'Shipped a Meta Quest game as Lead Game Designer',
+    'Lead Game Designer on a live Meta Quest game',
     'Built AI hazard recognition for VR safety training',
     'Designed the scoring of a mobile quiz game',
   ],
@@ -29,17 +29,17 @@ export const about = {
   description: 'About Oussama Jebri, game designer: what I design, the tools I build with, and how to reach me.',
   lede: 'I’m a game designer. I like the part of design that lives in rules and numbers: what a tool costs, when a job unlocks, how long a stun lasts, what a player earns for coming back. And I like proving those rules in a build, so I prototype in Unity when a team needs it.',
   bio: [
-    'I co-founded OneLight Interactive, an independent studio, and I was the Lead Game Designer on <a href="/work/cleaning-simulator-vr/">Cleaning Simulator VR</a>, our Meta Quest game on the Meta Horizon Store. I designed the loop, the career economy, the cleaning feel and all 20 jobs; my co-founder programmed it.',
-    'For my end-of-studies engineering internship (ESPRIT, minor in Gaming and Immersive eXperiences) at OneLight Interactive, I built everything around the seven training experiences of <a href="/work/work-at-heights/">Work at Heights</a>, a VR safety trainer: the AI hazard recognition, accounts, progression hub, all the third-party integrations and the web app, and I made the headset, the database and the web app work as one.',
-    'At Dannana Gaming Studio I designed the ten-question loop and the scoring of <a href="/work/dafoor/">Dafoor</a>, a mobile quiz game, and redesigned the gameplay flow, levels, pacing and progression of Kashtah, a horror game. With four friends I built the inventory, crafting, shop and money of <a href="/work/eco-rescue/">Eco Rescue</a>. Right now I’m designing and building <a href="/work/shadow-links/">Shadow Links</a>, a top-down 4v1 horror game, on my own.',
+    'I co-founded OneLight Interactive and I’m the Lead Game Designer on <a href="/work/cleaning-simulator-vr/">Cleaning Simulator VR</a>, live on the Meta Horizon Store: the loop, the economy, the cleaning feel, all 24 jobs and the co-op rules. My co-founder writes the code.',
+    'For my engineering internship (ESPRIT, GAMIX minor) I built everything around the seven scenes of <a href="/work/work-at-heights/">Work at Heights</a>, a VR safety trainer: AI hazard recognition, progression and the trainer web app.',
+    'At Dannana Gaming Studio I designed the loop and scoring of <a href="/work/dafoor/">Dafoor</a> and reworked the flow and pacing of Kashtah, a horror game. With four friends I made the inventory and economy of <a href="/work/eco-rescue/">Eco Rescue</a>. On my own, I’m making <a href="/work/shadow-links/">Shadow Links</a>, a 4v1 horror game.',
   ],
   skills: [
-    { title: 'Systems & economy', text: 'Career economies, prices, sources and sinks, progression gates, and no-soft-lock checks after every rebalance.', where: ['cleaning-simulator-vr', 'eco-rescue'] },
-    { title: 'Level design', text: 'Layouts, objectives, secrets and pacing for 20 VR jobs, from a living-room floor to a five-area Moon base.', where: ['cleaning-simulator-vr'] },
-    { title: 'Combat & abilities', text: 'Five character kits, 16 abilities, stun diminishing returns and the kill math behind them.', where: ['shadow-links'] },
-    { title: 'Scoring & progression', text: 'Points tables, rank ladders, hint economies and unlock chains that tell players what to do next.', where: ['dafoor', 'work-at-heights'] },
-    { title: 'VR interaction & feel', text: 'Tool feel, haptics and feedback timing, and UI that lives in the headset instead of in front of the eyes.', where: ['cleaning-simulator-vr', 'work-at-heights'] },
-    { title: 'Prototyping', text: 'Unity 6 and C#, from inventory code to an on-device image classifier, when a design needs proving in a build.', where: ['work-at-heights', 'eco-rescue', 'shadow-links'] },
+    { title: 'Systems & economy', text: 'Prices, sources and sinks, progression gates, and soft-lock checks after every rebalance.', where: ['cleaning-simulator-vr', 'eco-rescue'] },
+    { title: 'Level design', text: '24 VR jobs, each with a client, a twist and a secret, from a living room to a five-area Moon base.', where: ['cleaning-simulator-vr'] },
+    { title: 'Combat & multiplayer', text: 'Five 4v1 kits balanced with bot matches, and co-op rules that can’t break an economy.', where: ['shadow-links', 'cleaning-simulator-vr'] },
+    { title: 'Scoring & progression', text: 'Points tables, rank ladders, hint economies and unlock chains.', where: ['dafoor', 'work-at-heights'] },
+    { title: 'VR interaction & feel', text: 'Tool feel, haptics, feedback timing, and UI that lives in the headset.', where: ['cleaning-simulator-vr', 'work-at-heights'] },
+    { title: 'Prototyping', text: 'Unity 6 and C# when a design needs proving in a build.', where: ['work-at-heights', 'eco-rescue', 'shadow-links'] },
   ],
   facts: [
     ['Based in', 'Tunisia'],

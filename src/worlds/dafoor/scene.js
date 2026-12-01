@@ -463,7 +463,7 @@ export default function createWorld(ctx) {
   const v3 = new THREE.Vector3();
 
   function onPointerDown(e) {
-    if (e.button !== 0 || e.target.closest?.('a, button, input, select, textarea, label, summary, [data-demo], .sheet, .facts, .case-role, .reel-card, .chrome, .pager, .site-footer')) return;
+    if (e.button !== 0 || e.target.closest?.('a, button, input, select, textarea, label, summary, .sheet, .facts, .case-role, .reel-card, .chrome, .pager, .site-footer')) return;
     const p = toWorld(e.clientX / window.innerWidth, e.clientY / window.innerHeight, 2);
     burst(p.x, p.y, p.z, 70, 0.9, 0.6);
     pulse = 1;

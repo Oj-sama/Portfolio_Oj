@@ -4,6 +4,7 @@ import { esc, plain, cx, pad2 } from './util.js';
 import { mediaImg, mediaUrl } from './media.js';
 import { renderDiagram } from './diagram.js';
 import { renderChart } from './chart.js';
+import { workbench } from './workbench.js';
 
 const key = (src, ctx) => (src.includes('/') ? src : `${ctx.slug}/${src}`);
 
@@ -56,7 +57,7 @@ const renderers = {
   others: (b) => `<aside class="others"><p class="others-title">${b.title || 'Built by others'}</p>${(Array.isArray(b.html) ? b.html : [b.html]).map((h) => `<p>${h}</p>`).join('')}</aside>`,
   pillars: (b) => `<ol class="pillars">${b.items.map((p, i) => `<li class="pillar"><span class="pillar-n">${pad2(i + 1)}</span><h4>${p.title}</h4>${p.html ? `<p>${p.html}</p>` : ''}</li>`).join('')}</ol>`,
   figure: (b, ctx) => figure(b, ctx),
-  gallery: (b, ctx) => `<div class="${cx('gallery', `gallery--${b.cols || 3}`, b.cls)}">${b.items.map((f) => figure(f, ctx)).join('')}</div>`,
+  gallery: (b, ctx) => `<div class="${cx('gallery', `gallery--${b.cols || 3}`, b.cls)}">${b.items.map((f) => (f.t === 'placeholder' ? workbench.placeholder(f) : f.t === 'video' ? renderers.video(f, ctx) : figure(f, ctx))).join('')}</div>`,
   compare: (b, ctx) => `<figure class="compare" data-compare>
   <div class="compare-stage">
     <div class="compare-after">${mediaImg(ctx.base, key(b.after.src, ctx), { alt: b.after.alt, sizes: '(min-width: 1100px) 900px, 100vw' })}<span class="compare-tag compare-tag--after">${b.after.label || 'After'}</span></div>
@@ -80,10 +81,6 @@ const renderers = {
     source: b.source,
   }),
   code: (b) => `<figure class="code"><pre data-lenis-prevent tabindex="0"><code${b.lang ? ` class="lang-${esc(b.lang)}"` : ''}>${esc(b.code.trim())}</code></pre>${b.caption ? `<figcaption>${b.caption}</figcaption>` : ''}</figure>`,
-  demo: (b) => `<section class="demo" data-demo="${esc(b.id)}" aria-label="${esc(plain(b.title))}">
-  <header class="demo-head"><p class="demo-kicker">${b.kicker || 'Play the system'}</p><h3 class="demo-title">${b.title}</h3>${b.intro ? `<p class="demo-intro">${b.intro}</p>` : ''}</header>
-  <div class="demo-stage" data-demo-stage><div class="demo-fallback">${b.fallback || '<p>This interactive demo needs JavaScript.</p>'}</div></div>
-</section>`,
   cards: (b) => `<ul class="${cx('cards', `cards--${b.cols || 3}`, b.cls)}">${b.items.map((c) => `<li class="${cx('card', c.tone && `card--${c.tone}`)}"${c.data ? Object.entries(c.data).map(([k, v]) => ` data-${k}="${esc(v)}"`).join('') : ''}>${c.badge ? `<span class="card-badge">${c.badge}</span>` : ''}${c.meta ? `<p class="card-meta">${c.meta}</p>` : ''}<h4 class="card-title">${c.title}</h4>${c.html ? `<div class="card-body">${c.html}</div>` : ''}${c.foot ? `<p class="card-foot">${c.foot}</p>` : ''}</li>`).join('')}</ul>`,
   devlog: (b) => `<ol class="devlog">${b.entries.map((e) => `<li class="devlog-entry"><p class="devlog-meta"><span class="devlog-n">Update #${e.n}</span><time>${e.date}</time></p><h4 class="devlog-title">${e.title}</h4><ul>${e.items.map((i) => `<li>${i}</li>`).join('')}</ul></li>`).join('')}</ol>`,
   roadmap: (b) => `<ol class="roadmap">${b.items.map((r) => `<li class="${cx('roadmap-item', `is-${r.status}`)}"><span class="roadmap-id">${r.id}</span><span class="roadmap-name">${r.name}</span><span class="roadmap-status">${r.label || { done: 'Done', partial: 'Partly built', planned: 'Planned' }[r.status]}</span></li>`).join('')}</ol>`,
@@ -92,13 +89,14 @@ const renderers = {
   video: (b, ctx) => {
     const poster = b.poster ? mediaUrl(ctx.base, key(b.poster, ctx), 1600) : '';
     const src = '/' + String(b.src).replace(/^\//, '');
-    return `<figure class="${cx('media', 'media--video', b.size && `media--${b.size}`)}" data-video>
-  <div class="media-frame"><video src="${esc(src)}"${poster ? ` poster="${poster}"` : ''} muted loop playsinline preload="metadata" aria-label="${esc(b.alt || plain(b.caption) || 'Gameplay clip')}"></video>
+    return `<figure class="${cx('media', 'media--video', b.size && `media--${b.size}`, b.frame && 'media--framed')}" data-video>
+  <div class="${cx('media-frame', b.frame && `frame--${b.frame}`)}"><video src="${esc(src)}"${poster ? ` poster="${poster}"` : ''} muted loop playsinline preload="metadata" aria-label="${esc(b.alt || plain(b.caption) || 'Gameplay clip')}"></video>
   <button class="video-toggle" type="button" aria-pressed="false"><span class="sr-only">Play clip</span></button></div>
   ${b.caption ? `<figcaption>${b.caption}</figcaption>` : ''}
 </figure>`;
   },
   chips: (b) => `<ul class="chips">${b.items.map((c) => `<li>${c}</li>`).join('')}</ul>`,
+  ...workbench,
 };
 
 export function renderBlocks(blocks = [], ctx) {
